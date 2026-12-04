@@ -262,7 +262,7 @@ var RUTAS = [
     id: "garachico-pr-tf-43",
     nombre: "Garachico – Montaña Chinyero (PR-TF 43)",
     isla: "Tenerife", tipo: "Senderismo", dificultad: "Extrema",
-    duracion: "Día completo", distancia: 18.4,
+    duracion: "Día completo", distancia: 16.6,
     descripcion: "El PR-TF 43 completo, de Garachico a la Montaña Chinyero: 18,4 km y 1.556 m de subida desde el nivel del mar. Restos de lava volcánica, costa norte y pinar.",
     enlace: "https://www.alltrails.com/es/spain/tenerife",
     lat: 28.37308, lng: -16.76422
