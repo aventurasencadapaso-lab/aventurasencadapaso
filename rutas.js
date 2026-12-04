@@ -659,7 +659,7 @@ var RUTAS = [
     id: "santa-catalina-norte",
     nombre: "Ruta al Cráter de Santa Catalina",
     isla: "Lanzarote", tipo: "Senderismo", dificultad: "Fácil",
-    duracion: "2-4 horas", distancia: 8.1,
+    duracion: "2-4 horas", distancia: 7.4,
     descripcion: "Circular de acceso libre hasta la caldera de Santa Catalina, entre Mancha Blanca y Masdache, por el Parque Natural de Los Volcanes. Terreno de lapilli y coladas, sin sombra y con el perfil de Timanfaya siempre al lado.",
     enlace: "https://www.lanzarote.com/guia-viaje/excursiones/senderismo/",
     lat: 29.03096, lng: -13.686
@@ -2273,7 +2273,7 @@ var RUTAS = [
     id: "ciclismo-piconieves-gc",
     nombre: "Subida al Pico de las Nieves",
     isla: "Gran Canaria", tipo: "Ciclismo", dificultad: "Difícil",
-    duracion: "Más de 4h", distancia: 56.8,
+    duracion: "Más de 4h", distancia: 52.6,
     descripcion: "El gran clásico de subida de Gran Canaria, referencia de entrenamiento para ciclistas profesionales en pretemporada. Asciende hasta el punto más alto de la isla (1.949 m).",
     lat: 28.12732, lng: -15.45444
   },
@@ -2316,14 +2316,6 @@ var RUTAS = [
     duracion: "Día completo", distancia: 0,
     descripcion: "Vuelta completa a la isla en bicicleta de carretera, unos 110 km de carreteras tranquilas y con poco tráfico entre paisajes espectaculares. Exige buena forma física por el desnivel acumulado del recorrido circular.",
     lat: 28.0916, lng: -17.1133
-  },
-  {
-    id: "ciclismo-vueltaisla-gc",
-    nombre: "Vuelta a Gran Canaria",
-    isla: "Gran Canaria", tipo: "Ciclismo", dificultad: "Extrema",
-    duracion: "Más de 4h", distancia: 182.6,
-    descripcion: "La gran vuelta completa a la isla, recorriendo Puerto de Mogán, La Aldea de San Nicolás, Agaete, Las Palmas de Gran Canaria y el sureste, por las carreteras GC-1, GC-500, GC-200 y GC-2.",
-    lat: 28.13427, lng: -15.43717
   },
   {
     id: "cueva-belmaco-lapalma",
