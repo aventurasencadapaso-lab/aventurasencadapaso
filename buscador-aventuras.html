@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Buscador de 343 rutas y miradores outdoor en Canarias con GPS. Filtra por isla, deporte, dificultad y duración. Senderismo, trail, kayak, buceo y más.">
+  <meta name="description" content="Buscador de 402 rutas, miradores y despegues outdoor en Canarias con GPS. Filtra por isla, deporte, dificultad y duración. Senderismo, trail, kayak, buceo y más.">
   <title>Buscador de Rutas Outdoor en Canarias | Aventuras en Cada Paso</title>
   <link rel="canonical" href="https://aventurasencadapaso.com/buscador-aventuras.html">
   <link rel="icon" type="image/png" href="logo-aventuras.png">
@@ -361,15 +361,15 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
         <option>Senderismo</option><option>Ciclismo</option><option>MTB</option><option>Kayak</option>
         <option>Surf</option><option>Submarinismo</option><option>Fotografía</option>
         <option>Espeleología</option>
-      <option>Snorkel</option><option>Kitesurf</option><option>Patrimonio</option></select>
-      <select id="bus-dif">
+      <option>Snorkel</option><option>Kitesurf</option><option>Patrimonio</option><option>Parapente</option></select>
+      <select id="bus-alt" style="display:none"><option value="">Cualquier altitud</option><option value="0-300">Hasta 300 m</option><option value="300-800">300 &ndash; 800 m</option><option value="800-1500">800 &ndash; 1.500 m</option><option value="1500-9999">Más de 1.500 m</option></select><select id="bus-dif">
         <option value="">Todas las dificultades</option>
         <option>Fácil</option><option>Media</option><option>Difícil</option><option>Extrema</option>
       </select>
     </div>
     <div class="bus-panel__bar">
       <span id="bus-count" class="bus-panel__count"></span>
-      <button id="bus-clear" class="bus-panel__clear" onclick="document.getElementById('bus-q').value='';document.getElementById('bus-isla').value='';document.getElementById('bus-tipo').value='';document.getElementById('bus-dif').value='';document.getElementById('bus-q').dispatchEvent(new Event('input'));"><i class="fas fa-times"></i> Limpiar filtros</button>
+      <button id="bus-clear" class="bus-panel__clear" onclick="document.getElementById('bus-q').value='';document.getElementById('bus-isla').value='';document.getElementById('bus-tipo').value='';document.getElementById('bus-dif').value='';document.getElementById('bus-alt').value='';document.getElementById('bus-alt').style.display='none';document.getElementById('bus-q').dispatchEvent(new Event('input'));"><i class="fas fa-times"></i> Limpiar filtros</button>
     </div>
   </div>
   <!-- Banner ruleta -->
@@ -400,7 +400,7 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
   var qEl = document.getElementById('bus-q');
   var islaEl = document.getElementById('bus-isla');
   var tipoEl = document.getElementById('bus-tipo');
-  var difEl = document.getElementById('bus-dif');
+  var difEl = document.getElementById('bus-dif'); var altEl = document.getElementById('bus-alt');
 
   var countEl = document.getElementById('bus-count');
   var clearEl = document.getElementById('bus-clear');
@@ -413,14 +413,19 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
     var isla = islaEl.value;
     var tipo = tipoEl.value;
     var dif = difEl.value;
-
-    var hasFilter = q || isla || tipo || dif;
+      /* El filtro de altitud solo tiene sentido en Parapente: aparece al elegirlo. */
+      altEl.style.display = (tipo === 'Parapente') ? '' : 'none';
+      if (tipo !== 'Parapente') altEl.value = '';
+      var alt = altEl.value;
+      var hasFilter = q || isla || tipo || dif || alt;
     clearEl.style.display = hasFilter ? 'inline-flex' : 'none';
 
     var filtradas = RUTAS.filter(function(r){
       if(isla && r.isla !== isla) return false;
       if(tipo && r.tipo !== tipo) return false;
       if(dif && r.dificultad !== dif) return false;
+        if(alt){ var _p = alt.split('-'); if(r.altitud === undefined || r.altitud === null) return false;
+                 if(r.altitud < +_p[0] || r.altitud > +_p[1]) return false; }
       if(q && !r.nombre.toLowerCase().includes(q) && !r.isla.toLowerCase().includes(q)) return false;
       return true;
     });
@@ -434,9 +439,9 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
 
     grid.innerHTML = filtradas.map(function(r){
       var color = DIFCOLOR[r.dificultad] || '#ffc107';
-      var dist = r.distancia ? r.distancia + ' km' : '';
+      var dist = r.distancia ? r.distancia + ' km' : (r.altitud ? r.altitud + ' m' : '');
       var dur = r.duracion || '';
-      var icono = r.tipo === 'Fotografía' ? 'fa-camera' : r.tipo === 'Submarinismo' || r.tipo === 'Snorkel' ? 'fa-water' : r.tipo === 'Surf' || r.tipo === 'Kitesurf' ? 'fa-wind' : r.tipo === 'Kayak' ? 'fa-ship' : r.tipo === 'Ciclismo' ? 'fa-bicycle' : r.tipo === 'MTB' ? 'fa-person-biking' : r.tipo === 'Espeleología' ? 'fa-mountain-sun' : r.tipo === 'Patrimonio' ? 'fa-landmark' : 'fa-mountain';
+      var icono = r.tipo === 'Fotografía' ? 'fa-camera' : r.tipo === 'Submarinismo' || r.tipo === 'Snorkel' ? 'fa-water' : r.tipo === 'Surf' || r.tipo === 'Kitesurf' ? 'fa-wind' : r.tipo === 'Kayak' ? 'fa-ship' : r.tipo === 'Ciclismo' ? 'fa-bicycle' : r.tipo === 'MTB' ? 'fa-person-biking' : r.tipo === 'Espeleología' ? 'fa-mountain-sun' : r.tipo === 'Patrimonio' ? 'fa-landmark' : r.tipo === 'Parapente' ? 'fa-parachute-box' : 'fa-mountain';
       var thumb = r.distancia ? '<img src="imagenes/gpx-thumbs/' + r.id + '.svg" alt="" class="bus-card__img" loading="lazy" onerror="this.outerHTML=\'<div class=bus-card__img-placeholder><i class=fas\\ ' + icono + '></i></div>\'">' : '<div class="bus-card__img-placeholder"><i class="fas ' + icono + '"></i></div>';
       return '<a href="rutas/' + r.id + '.html" class="bus-card">' +
         thumb +
@@ -461,6 +466,7 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
     islaEl.value = params.get('isla') || '';
     tipoEl.value = params.get('tipo') || '';
     difEl.value  = params.get('dif')  || '';
+    altEl.value  = params.get('alt')  || '';
     qEl.value    = params.get('q')    || '';
   }
 
@@ -472,6 +478,7 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
     if(islaEl.value)     p.set('isla', islaEl.value);
     if(tipoEl.value)     p.set('tipo', tipoEl.value);
     if(difEl.value)      p.set('dif', difEl.value);
+    if(altEl.value)      p.set('alt', altEl.value);
     var qs = p.toString();
     try{ history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash); }catch(e){}
   }
@@ -484,6 +491,7 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
   islaEl.addEventListener('change', actualizar);
   tipoEl.addEventListener('change', actualizar);
   difEl.addEventListener('change', actualizar);
+    altEl.addEventListener('change', actualizar);
 
   render();
 

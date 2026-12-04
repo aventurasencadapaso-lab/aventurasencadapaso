@@ -3126,5 +3126,477 @@ var RUTAS = [
     descripcion: "9,3 km por el pinar seco y luminoso de la vertiente oeste de Tenerife, entre Guía de Isora y Santiago del Teide. La ruta BC más tranquila y la menos conocida de las cinco.",
     enlace: "https://www.webtenerife.co.uk/what-to-do/routes/mountainbiking/",
     lat: 28.25766, lng: -16.76946
+  },
+  {
+    id: "parapente-arafo-tf",
+    nombre: "Arafo – Despegue de parapente",
+    isla: "Tenerife", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 1255,
+    descripcion: "Punto de despegue de parapente en Tenerife, a 1.255 m y orientación SE, S, SO. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.37806, lng: -16.43071
+  },
+  {
+    id: "parapente-el-tanque-tf",
+    nombre: "El Tanque – Despegue de parapente",
+    isla: "Tenerife", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 635,
+    descripcion: "Punto de despegue de parapente en Tenerife, a 635 m y orientación NE. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.35993, lng: -16.7857
+  },
+  {
+    id: "parapente-fasnia-tf",
+    nombre: "Fasnia – Despegue de parapente",
+    isla: "Tenerife", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 371,
+    descripcion: "Punto de despegue de parapente en Tenerife, a 371 m y orientación E, SE, S, SO. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.22848, lng: -16.43223
+  },
+  {
+    id: "parapente-ifonche-tf",
+    nombre: "Ifonche – Despegue de parapente",
+    isla: "Tenerife", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 1000,
+    descripcion: "Punto de despegue de parapente en Tenerife (Adeje), a 1.000 m y orientación Oeste. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.12561, lng: -16.69219
+  },
+  {
+    id: "parapente-izana-norte-tf",
+    nombre: "Izaña Norte – Despegue de parapente",
+    isla: "Tenerife", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 2177,
+    descripcion: "Punto de despegue de parapente en Tenerife, a 2.177 m y orientación NO, N. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.32904, lng: -16.49144
+  },
+  {
+    id: "parapente-izana-sur-tf",
+    nombre: "Izaña Sur – Despegue de parapente",
+    isla: "Tenerife", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 2215,
+    descripcion: "Punto de despegue de parapente en Tenerife, a 2.215 m y orientación S, ES, E y NE. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.31916, lng: -16.4931
+  },
+  {
+    id: "parapente-la-corona-tf",
+    nombre: "La Corona – Despegue de parapente",
+    isla: "Tenerife", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 761,
+    descripcion: "Punto de despegue de parapente en Tenerife (Los Realejos), a 761 m y orientación NO, N. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.37855, lng: -16.60061
+  },
+  {
+    id: "parapente-ladera-de-guimar-tf",
+    nombre: "Ladera de Güímar – Despegue de parapente",
+    isla: "Tenerife", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 703,
+    descripcion: "Punto de despegue de parapente en Tenerife (Güímar), a 703 m y orientación N, NE. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.29145, lng: -16.41814
+  },
+  {
+    id: "parapente-las-teresitas-tf",
+    nombre: "Las Teresitas – Despegue de parapente",
+    isla: "Tenerife", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 70,
+    descripcion: "Punto de despegue de parapente en Tenerife, a 70 m y orientación S, SE. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.51045, lng: -16.18798
+  },
+  {
+    id: "parapente-taganana-tf",
+    nombre: "Taganana – Despegue de parapente",
+    isla: "Tenerife", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 400,
+    descripcion: "Punto de despegue de parapente en Tenerife (Anaga), a 400 m y orientación NE. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.55781, lng: -16.22685
+  },
+  {
+    id: "parapente-tamaimo-tf",
+    nombre: "Tamaimo – Despegue de parapente",
+    isla: "Tenerife", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 570,
+    descripcion: "Punto de despegue de parapente en Tenerife, a 570 m y orientación SO-NO. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.24904, lng: -16.81796
+  },
+  {
+    id: "parapente-taucho-tf",
+    nombre: "Taucho – Despegue de parapente",
+    isla: "Tenerife", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 760,
+    descripcion: "Punto de despegue de parapente en Tenerife (Adeje), a 760 m y orientación SE-O. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.14486, lng: -16.73612
+  },
+  {
+    id: "parapente-tejina-tf",
+    nombre: "Tejina – Despegue de parapente",
+    isla: "Tenerife", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 1030,
+    descripcion: "Punto de despegue de parapente en Tenerife, a 1.030 m y orientación S-NO. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.1914, lng: -16.75354
+  },
+  {
+    id: "parapente-el-amparo-tf",
+    nombre: "El Amparo – Despegue de parapente",
+    isla: "Tenerife", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en Tenerife. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.35507, lng: -16.72257
+  },
+  {
+    id: "parapente-puerto-naos-lp",
+    nombre: "Puerto Naos – Despegue de parapente",
+    isla: "La Palma", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en La Palma, a 1.300 m y orientación O - SO. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.5867, lng: -17.90218
+  },
+  {
+    id: "parapente-el-gallo-lp",
+    nombre: "El Gallo – Despegue de parapente",
+    isla: "La Palma", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 1345,
+    descripcion: "Punto de despegue de parapente en La Palma (El Paso), a 1.345 m y orientación NO, O, SO. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.61661, lng: -17.84902
+  },
+  {
+    id: "parapente-cumbre-de-san-andres-y-sauces-lp",
+    nombre: "Cumbre de San Andrés y Sauces – Despegue de parapente",
+    isla: "La Palma", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 2140,
+    descripcion: "Punto de despegue de parapente en La Palma, a 2.140 m y orientación NE, e y se. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.75135, lng: -17.83408
+  },
+  {
+    id: "parapente-torre-del-time-lp",
+    nombre: "Torre del Time – Despegue de parapente",
+    isla: "La Palma", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 1130,
+    descripcion: "Punto de despegue de parapente en La Palma, a 1.130 m y orientación NO, O, SO. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.69276, lng: -17.92432
+  },
+  {
+    id: "parapente-montana-trimaga-lp",
+    nombre: "Montaña Trimaga – Despegue de parapente",
+    isla: "La Palma", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 620,
+    descripcion: "Punto de despegue de parapente en La Palma (cerca del CTR del aeropuerto de Mazo), a 620 m y orientación E, SE. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.572, lng: -17.78409
+  },
+  {
+    id: "parapente-lomo-reventon-lp",
+    nombre: "Lomo Reventón – Despegue de parapente",
+    isla: "La Palma", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en La Palma, a 500 m y orientación NO, O, SO. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.75266, lng: -17.9341
+  },
+  {
+    id: "parapente-montana-grande-lp",
+    nombre: "Montaña Grande – Despegue de parapente",
+    isla: "La Palma", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 500,
+    descripcion: "Punto de despegue de parapente en La Palma, a 500 m y orientación N, E y O. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.84056, lng: -17.90957
+  },
+  {
+    id: "parapente-montana-del-loral-lp",
+    nombre: "Montaña del Loral – Despegue de parapente",
+    isla: "La Palma", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 435,
+    descripcion: "Punto de despegue de parapente en La Palma, a 435 m y orientación N, NE. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.74626, lng: -17.74417
+  },
+  {
+    id: "parapente-montana-la-centinela-lp",
+    nombre: "Montaña La Centinela – Despegue de parapente",
+    isla: "La Palma", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 300,
+    descripcion: "Punto de despegue de parapente en La Palma, a 300 m y orientación N, E y O. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.84921, lng: -17.9142
+  },
+  {
+    id: "parapente-costa-de-barlovento-lp",
+    nombre: "Costa de Barlovento – Despegue de parapente",
+    isla: "La Palma", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 250,
+    descripcion: "Punto de despegue de parapente en La Palma, a 250 m y orientación N, NE y no. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.8384, lng: -17.79435
+  },
+  {
+    id: "parapente-las-cabras-lp",
+    nombre: "Las Cabras – Despegue de parapente",
+    isla: "La Palma", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 180,
+    descripcion: "Punto de despegue de parapente en La Palma (Fuencaliente), a 180 m y orientación E, SE, s. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.47215, lng: -17.83183
+  },
+  {
+    id: "parapente-montana-las-tablas-lp",
+    nombre: "Montaña Las Tablas – Despegue de parapente",
+    isla: "La Palma", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en La Palma, a 180 m y orientación N, S, SO. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.48555, lng: -17.84413
+  },
+  {
+    id: "parapente-malpaso-norte-eh",
+    nombre: "Malpaso Norte – Despegue de parapente",
+    isla: "El Hierro", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 1500,
+    descripcion: "Punto de despegue de parapente en El Hierro, a 1.500 m y orientación Norte. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 27.72877, lng: -18.04456
+  },
+  {
+    id: "parapente-malpaso-sur-eh",
+    nombre: "Malpaso Sur – Despegue de parapente",
+    isla: "El Hierro", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 1500,
+    descripcion: "Punto de despegue de parapente en El Hierro, a 1.500 m y orientación Sur. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 27.72843, lng: -18.04128
+  },
+  {
+    id: "parapente-pino-verde-eh",
+    nombre: "Pino Verde – Despegue de parapente",
+    isla: "El Hierro", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 1400,
+    descripcion: "Punto de despegue de parapente en El Hierro, a 1.400 m y orientación Sur. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 27.72464, lng: -18.04616
+  },
+  {
+    id: "parapente-dos-hermanas-eh",
+    nombre: "Dos Hermanas – Despegue de parapente",
+    isla: "El Hierro", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 1300,
+    descripcion: "Punto de despegue de parapente en El Hierro, a 1.300 m y orientación Norte. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 27.73297, lng: -18.00667
+  },
+  {
+    id: "parapente-jable-san-salvador-eh",
+    nombre: "Jable San Salvador – Despegue de parapente",
+    isla: "El Hierro", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 1100,
+    descripcion: "Punto de despegue de parapente en El Hierro, a 1.100 m y orientación Norte. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 27.7312, lng: -18.01547
+  },
+  {
+    id: "parapente-montana-el-pico-eh",
+    nombre: "Montaña El Pico – Despegue de parapente",
+    isla: "El Hierro", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en El Hierro, a 800 m y orientación Norte. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 27.7452, lng: -18.0124
+  },
+  {
+    id: "parapente-montana-roja-eh",
+    nombre: "Montaña Roja – Despegue de parapente",
+    isla: "El Hierro", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 800,
+    descripcion: "Punto de despegue de parapente en El Hierro, a 800 m y orientación Norte. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 27.73978, lng: -18.0305
+  },
+  {
+    id: "parapente-la-pena-eh",
+    nombre: "La Peña – Despegue de parapente",
+    isla: "El Hierro", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 650,
+    descripcion: "Punto de despegue de parapente en El Hierro, a 650 m y orientación O - NO. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 27.80813, lng: -17.98092
+  },
+  {
+    id: "parapente-montana-quemada-eh",
+    nombre: "Montaña Quemada – Despegue de parapente",
+    isla: "El Hierro", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 450,
+    descripcion: "Punto de despegue de parapente en El Hierro, a 450 m y orientación Sur. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 27.67975, lng: -18.01194
+  },
+  {
+    id: "parapente-sabinosa-eh",
+    nombre: "Sabinosa – Despegue de parapente",
+    isla: "El Hierro", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 300,
+    descripcion: "Punto de despegue de parapente en El Hierro, a 300 m y orientación N - NE. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 27.74879, lng: -18.10004
+  },
+  {
+    id: "parapente-tacoron-eh",
+    nombre: "Tacorón – Despegue de parapente",
+    isla: "El Hierro", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 127,
+    descripcion: "Punto de despegue de parapente en El Hierro, a 127 m y orientación Sur. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 27.6735, lng: -18.02334
+  },
+  {
+    id: "parapente-picoviento-gc",
+    nombre: "PicoViento – Despegue de parapente",
+    isla: "Gran Canaria", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 729,
+    descripcion: "Punto de despegue de parapente en Gran Canaria, a 729 m y orientación Oeste. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.09741, lng: -15.66056
+  },
+  {
+    id: "parapente-silva-gc",
+    nombre: "Silva – Despegue de parapente",
+    isla: "Gran Canaria", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 245,
+    descripcion: "Punto de despegue de parapente en Gran Canaria, a 245 m y orientación Norte. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.14138, lng: -15.6025
+  },
+  {
+    id: "parapente-los-giles-gc",
+    nombre: "Los Giles – Despegue de parapente",
+    isla: "Gran Canaria", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 190,
+    descripcion: "Punto de despegue de parapente en Gran Canaria (cerca de Las Palmas), a 190 m y orientación NE. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.12737, lng: -15.47575
+  },
+  {
+    id: "parapente-las-coloradas-gc",
+    nombre: "Las Coloradas – Despegue de parapente",
+    isla: "Gran Canaria", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 60,
+    descripcion: "Punto de despegue de parapente en Gran Canaria (La Isleta), a 60 m y orientación Norte. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.16661, lng: -15.43596
+  },
+  {
+    id: "parapente-la-laja-gc",
+    nombre: "La Laja – Despegue de parapente",
+    isla: "Gran Canaria", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en Gran Canaria. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.06208, lng: -15.42246
+  },
+  {
+    id: "parapente-la-piconera-gc",
+    nombre: "La Piconera – Despegue de parapente",
+    isla: "Gran Canaria", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en Gran Canaria. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 27.99605, lng: -15.59574
+  },
+  {
+    id: "parapente-los-marteles-gc",
+    nombre: "Los Marteles – Despegue de parapente",
+    isla: "Gran Canaria", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en Gran Canaria. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 27.96174, lng: -15.52947
+  },
+  {
+    id: "parapente-los-pechos-gc",
+    nombre: "Los Pechos – Despegue de parapente",
+    isla: "Gran Canaria", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en Gran Canaria. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 27.95295, lng: -15.55291
+  },
+  {
+    id: "parapente-famara-a-lz",
+    nombre: "Famara A – Despegue de parapente",
+    isla: "Lanzarote", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 340,
+    descripcion: "Punto de despegue de parapente en Lanzarote (Risco de Famara), a 340 m y orientación NO. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 29.0651, lng: -13.57618
+  },
+  {
+    id: "parapente-famara-b-lz",
+    nombre: "Famara B – Despegue de parapente",
+    isla: "Lanzarote", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en Lanzarote (Risco de Famara). Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 29.08075, lng: -13.55719
+  },
+  {
+    id: "parapente-el-cuchillo-lz",
+    nombre: "El Cuchillo – Despegue de parapente",
+    isla: "Lanzarote", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en Lanzarote. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 29.08577, lng: -13.65504
+  },
+  {
+    id: "parapente-femes-lz",
+    nombre: "Femés – Despegue de parapente",
+    isla: "Lanzarote", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en Lanzarote. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.89837, lng: -13.78202
+  },
+  {
+    id: "parapente-la-asomada-lz",
+    nombre: "La Asomada – Despegue de parapente",
+    isla: "Lanzarote", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en Lanzarote. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.95371, lng: -13.71155
+  },
+  {
+    id: "parapente-mala-lz",
+    nombre: "Mala – Despegue de parapente",
+    isla: "Lanzarote", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en Lanzarote. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 29.11051, lng: -13.47729
+  },
+  {
+    id: "parapente-orzola-lz",
+    nombre: "Órzola – Despegue de parapente",
+    isla: "Lanzarote", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en Lanzarote. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 29.22086, lng: -13.46538
+  },
+  {
+    id: "parapente-papagayo-lz",
+    nombre: "Papagayo – Despegue de parapente",
+    isla: "Lanzarote", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en Lanzarote. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.86601, lng: -13.77909
+  },
+  {
+    id: "parapente-vallebron-fv",
+    nombre: "Vallebrón – Despegue de parapente",
+    isla: "Fuerteventura", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 345,
+    descripcion: "Punto de despegue de parapente en Fuerteventura, a 345 m y orientación N, NO. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.57965, lng: -13.95819
+  },
+  {
+    id: "parapente-la-goma-fv",
+    nombre: "La Goma – Despegue de parapente",
+    isla: "Fuerteventura", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 240,
+    descripcion: "Punto de despegue de parapente en Fuerteventura, a 240 m y orientación N, NO. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.36482, lng: -13.96992
+  },
+  {
+    id: "parapente-pozo-negro-fv",
+    nombre: "Pozo Negro – Despegue de parapente",
+    isla: "Fuerteventura", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 100,
+    descripcion: "Punto de despegue de parapente en Fuerteventura, a 100 m y orientación N, NE. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.31711, lng: -13.89656
+  },
+  {
+    id: "parapente-cotillo-fv",
+    nombre: "Cotillo – Despegue de parapente",
+    isla: "Fuerteventura", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 40,
+    descripcion: "Punto de despegue de parapente en Fuerteventura, a 40 m y orientación Oeste. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.64889, lng: -14.01995
+  },
+  {
+    id: "parapente-hermigua-lg",
+    nombre: "Hermigua – Despegue de parapente",
+    isla: "La Gomera", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0,
+    descripcion: "Punto de despegue de parapente en La Gomera (la única inventariada en la isla). Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.17493, lng: -17.17744
+  },
+  {
+    id: "parapente-el-rincon-los-giles-norte-gc",
+    nombre: "El Rincón (Los Giles Norte) – Despegue de parapente",
+    isla: "Gran Canaria", tipo: "Parapente", dificultad: "Difícil",
+    duracion: "—", distancia: 0, altitud: 190,
+    descripcion: "Punto de despegue de parapente en Gran Canaria, a 190 m y orientación Norte. Del inventario oficial de la Federación Canaria de Deportes Aéreos.",
+    lat: 28.12399, lng: -15.46477
   }
 ]; // ← No borres este corchete ni el punto y coma
