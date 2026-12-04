@@ -1,14 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<!-- Google Analytics 4 — reemplaza G-XXXXXXXXXX con tu ID -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>
-window.dataLayer=window.dataLayer||[];
-function gtag(){dataLayer.push(arguments);}
-gtag('js',new Date());
-gtag('config','G-XXXXXXXXXX',{anonymize_ip:true});
-</script>
+
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <meta name="description" content="Dónde comprar y alquilar material de montaña en Canarias: 29 tiendas por isla, qué alquila cada una (kayak, surf, escalada, buceo, senderismo) y qué conviene llevar de casa.">
@@ -444,6 +437,7 @@ body { overflow-x: hidden !important; }
 .badge.b-marca{background:rgba(138,143,160,.12);color:#8a8fa0;border:1px solid rgba(138,143,160,.3)}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Dónde comprar material de montaña en Canarias?", "acceptedAnswer": {"@type": "Answer", "text": "Casi toda la oferta especializada está en Tenerife y Gran Canaria, y sobre todo en el norte de las dos islas: Old Peak y Outdoor La Laguna en La Laguna, JaviSport y Basalto para escalada, Perojo y Lima Sport en Gran Canaria. En Lanzarote, Fuerteventura y las islas occidentales apenas hay tienda técnica de montaña."}}, {"@type": "Question", "name": "¿Se puede alquilar material de senderismo en Canarias?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, aunque menos de lo que la gente espera. Alquilan bastones, mochilas, frontales y material de vivac Adventure Capital en el norte de Tenerife y Outdoor El Médano en el sur. Para escalada y barranquismo, Tenerife Climbing House, Arico Climbing y Outdoor La Laguna."}}, {"@type": "Question", "name": "¿Dónde alquilar un kayak o una tabla de surf?", "acceptedAnswer": {"@type": "Answer", "text": "En el sur de Tenerife, Xplore Tenerife; en el sur de Gran Canaria, YUKAN Outdoor y Canarias Extreme Sport; en Lanzarote, Papagayo Watersports y Kayak & Walk, los dos en la zona de Playa Blanca; y en Corralejo, ProFuerte Sports Centre."}}, {"@type": "Question", "name": "¿Qué conviene alquilar y qué llevar de casa?", "acceptedAnswer": {"@type": "Answer", "text": "Alquila lo voluminoso: kayak, bici, neopreno, equipo de buceo y cuerdas. Lleva de casa lo que va ajustado a tu cuerpo, sobre todo botas, mochila y bastones: en una jornada larga eso pesa más que la marca del material alquilado, y de alquiler rara vez hay tu talla."}}, {"@type": "Question", "name": "¿Hay que reservar el material con antelación?", "acceptedAnswer": {"@type": "Answer", "text": "En temporada alta sí, sobre todo en el sur de Tenerife y en Corralejo durante el invierno europeo y Semana Santa. Con unos días de margen suele bastar; para grupos, más."}}]}</script>
+  <script src="analytics.js" defer></script>
 </head>
 <body>
 
@@ -606,37 +600,54 @@ body { overflow-x: hidden !important; }
 </div>
 <script>
 /* === BANNER DE COOKIES === */
-(function () {
+function iniciarBannerCookies() {
  var KEY = 'cookie_consent';
  var banner = document.getElementById('cookie-banner');
  if (!banner) return;
 
- // Si ya hay consentimiento guardado, ocultar
- if (localStorage.getItem(KEY)) {
+ // En toda la web se guarda lo mismo: {"funcionales":..,"analiticas":..}
+ // Antes este banner guardaba solo la palabra 'accepted' o 'rechazado' y el
+ // de las fichas guardaba el JSON, los dos bajo la misma llave: quien
+ // aceptaba en una pagina volvia a ver el aviso en la otra. Se sigue
+ // admitiendo el formato viejo para no preguntar otra vez a quien ya contesto.
+ function leerPrefs() {
+ var v;
+ try { v = localStorage.getItem(KEY); } catch (e) { return null; }
+ if (!v) return null;
+ if (v === 'accepted') return {funcionales:true, analiticas:true};
+ if (v === 'rejected') return {funcionales:false, analiticas:false};
+ try {
+ var p = JSON.parse(v);
+ return (p && typeof p === 'object') ? p : null;
+ } catch (e) { return null; }
+ }
+ function guardarPrefs(p) {
+ try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {}
+ }
+
+ var prefs = leerPrefs();
+ if (prefs) {
  banner.style.display = 'none';
- if (localStorage.getItem(KEY) === 'accepted') loadGoogleTranslate();
+ if (prefs.funcionales) loadGoogleTranslate();
  return;
  }
 
- // Mostrar banner
  banner.style.display = 'block';
 
- // Aceptar
  var btnAccept = document.getElementById('cookie-accept') ||
  document.getElementById('cookie-accept-all');
  if (btnAccept) {
  btnAccept.addEventListener('click', function () {
- localStorage.setItem(KEY, 'accepted');
+ guardarPrefs({funcionales:true, analiticas:true});
  banner.style.display = 'none';
  loadGoogleTranslate();
  });
  }
 
- // Rechazar
  var btnReject = document.getElementById('cookie-reject');
  if (btnReject) {
  btnReject.addEventListener('click', function () {
- localStorage.setItem(KEY, 'rejected');
+ guardarPrefs({funcionales:false, analiticas:false});
  banner.style.display = 'none';
  });
  }
@@ -648,7 +659,16 @@ body { overflow-x: hidden !important; }
  s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
  document.head.appendChild(s);
  }
-})();
+ window.loadGoogleTranslate = loadGoogleTranslate;
+}
+// El HTML del banner viene DESPUES de este script, asi que hay que
+// esperar a que el documento este montado: antes getElementById
+// devolvia null y el banner no se mostraba nunca.
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', iniciarBannerCookies);
+} else {
+  iniciarBannerCookies();
+}
 </script>
 <div id="cookie-banner" role="dialog" aria-live="polite" aria-label="Aviso de cookies">
  <div class="cookie-banner__inner">
@@ -1284,15 +1304,6 @@ function googleTranslateElementInit() {
  }, 600);
  }
 }
-// Cargar Google Translate siempre (es funcionalidad, no tracking)
-(function(){
- if (!window.googleTranslateLoaded) {
- window.googleTranslateLoaded = true;
- var s = document.createElement('script');
- s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
- document.head.appendChild(s);
- }
-})();
 </script>
 </body>
 </html>

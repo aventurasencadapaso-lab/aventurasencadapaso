@@ -153,7 +153,8 @@ iframe.goog-te-banner-frame{display:none!important;}
 .rp-sat-btn:hover{background:rgba(28,255,107,.15);}
 .rp-sat-btn.on{background:#1cff6b;color:#02070f;}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Todavía hay tortugas en El Puertito de Adeje?", "acceptedAnswer": {"@type": "Answer", "text": "Se ven, pero ya no de forma habitual ni en grupo. El grupo estable que vivía concentrado en la bahía se dispersó, y una de las causas señaladas es que durante años hubo gente que las alimentaba. Sigue siendo posible encontrarlas, pero no cuentes con ello. Si tu objetivo es ver tortugas con alta probabilidad, en el sur de Tenerife funcionan mejor La Arenita (Palm-Mar) y Las Galletas."}}, {"@type": "Question", "name": "¿Es ilegal tocar o dar de comer a una tortuga marina en Canarias?", "acceptedAnswer": {"@type": "Answer", "text": "La tortuga verde está en el Listado Español de Especies en Régimen de Protección Especial y en el Catálogo Canario de Especies Protegidas. La Ley 42/2007 tipifica como infracción capturarlas, perseguirlas, dañarlas o alterar su hábitat, con sanciones que arrancan en 3.001 € para infracciones graves. Darles de comer no solo es una mala práctica: altera su comportamiento y es lo que degradó este enclave."}}, {"@type": "Question", "name": "¿Vale para snorkel con niños?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Es una bahía abrigada del viento dominante, sin corrientes apreciables y con 6 metros de profundidad media, apta para todos los niveles y para familias. Lo que hay que vigilar no es el mar, es el tráfico de embarcaciones a media mañana. Por eso lo mejor es ir temprano."}}, {"@type": "Question", "name": "¿Cuál es la mejor hora para ir?", "acceptedAnswer": {"@type": "Answer", "text": "Primera hora de la mañana, por dos motivos: todavía no han llegado los barcos de excursión y tienes alguna opción de aparcar. A partir de media mañana la bahía se llena de embarcaciones y de buceadores."}}, {"@type": "Question", "name": "¿Hay aparcamiento?", "acceptedAnswer": {"@type": "Answer", "text": "No hay aparcamiento formal. En temporada alta es prácticamente imposible encontrar sitio; la gente aparca en terrenos yermos de los alrededores. Es, con diferencia, la parte más incómoda de la visita."}}, {"@type": "Question", "name": "¿Se puede entrar al agua desde la orilla o hace falta barco?", "acceptedAnswer": {"@type": "Answer", "text": "Desde la orilla. Es una inmersión de costa clásica, y esa es su gracia. También se bucea llegando en barco desde Puerto Colón o Los Cristianos, pero no hace ninguna falta."}}]}</script></head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Todavía hay tortugas en El Puertito de Adeje?", "acceptedAnswer": {"@type": "Answer", "text": "Se ven, pero ya no de forma habitual ni en grupo. El grupo estable que vivía concentrado en la bahía se dispersó, y una de las causas señaladas es que durante años hubo gente que las alimentaba. Sigue siendo posible encontrarlas, pero no cuentes con ello. Si tu objetivo es ver tortugas con alta probabilidad, en el sur de Tenerife funcionan mejor La Arenita (Palm-Mar) y Las Galletas."}}, {"@type": "Question", "name": "¿Es ilegal tocar o dar de comer a una tortuga marina en Canarias?", "acceptedAnswer": {"@type": "Answer", "text": "La tortuga verde está en el Listado Español de Especies en Régimen de Protección Especial y en el Catálogo Canario de Especies Protegidas. La Ley 42/2007 tipifica como infracción capturarlas, perseguirlas, dañarlas o alterar su hábitat, con sanciones que arrancan en 3.001 € para infracciones graves. Darles de comer no solo es una mala práctica: altera su comportamiento y es lo que degradó este enclave."}}, {"@type": "Question", "name": "¿Vale para snorkel con niños?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Es una bahía abrigada del viento dominante, sin corrientes apreciables y con 6 metros de profundidad media, apta para todos los niveles y para familias. Lo que hay que vigilar no es el mar, es el tráfico de embarcaciones a media mañana. Por eso lo mejor es ir temprano."}}, {"@type": "Question", "name": "¿Cuál es la mejor hora para ir?", "acceptedAnswer": {"@type": "Answer", "text": "Primera hora de la mañana, por dos motivos: todavía no han llegado los barcos de excursión y tienes alguna opción de aparcar. A partir de media mañana la bahía se llena de embarcaciones y de buceadores."}}, {"@type": "Question", "name": "¿Hay aparcamiento?", "acceptedAnswer": {"@type": "Answer", "text": "No hay aparcamiento formal. En temporada alta es prácticamente imposible encontrar sitio; la gente aparca en terrenos yermos de los alrededores. Es, con diferencia, la parte más incómoda de la visita."}}, {"@type": "Question", "name": "¿Se puede entrar al agua desde la orilla o hace falta barco?", "acceptedAnswer": {"@type": "Answer", "text": "Desde la orilla. Es una inmersión de costa clásica, y esa es su gracia. También se bucea llegando en barco desde Puerto Colón o Los Cristianos, pero no hace ninguna falta."}}]}</script>  <script src="../analytics.js" defer></script>
+</head>
 <body><a href="#cp" class="skip-link">Saltar al contenido principal</a><header class="site-header" role="banner">
   <div class="site-header__inner">
 
@@ -306,20 +307,28 @@ iframe.goog-te-banner-frame{display:none!important;}
   </div><!-- /site-header__inner -->
 </header><script>
 /* === BANNER DE COOKIES === */
-(function () {
+function iniciarBannerCookies() {
  var KEY = 'cookie_consent';
  var banner = document.getElementById('cookie-banner');
  if (!banner) return;
 
  function leerPrefs(){
- try { return JSON.parse(localStorage.getItem(KEY)); } catch(e){ return null; }
+ var v;
+ try { v = localStorage.getItem(KEY); } catch(e){ return null; }
+ if (!v) return null;
+ // formato viejo del otro banner, para no preguntar dos veces
+ if (v === 'accepted') return {funcionales:true, analiticas:true};
+ if (v === 'rejected') return {funcionales:false, analiticas:false};
+ try {
+ var p = JSON.parse(v);
+ return (p && typeof p === 'object') ? p : null;
+ } catch(e){ return null; }
  }
  function guardarPrefs(p){
  localStorage.setItem(KEY, JSON.stringify(p));
  }
  function aplicarPrefs(p){
  if (p.funcionales) loadGoogleTranslate();
- if (p.analiticas) loadGoogleAnalytics();
  }
 
  var prefsGuardadas = leerPrefs();
@@ -381,18 +390,17 @@ iframe.goog-te-banner-frame{display:none!important;}
  document.head.appendChild(s);
  }
 
- function loadGoogleAnalytics() {
- if (window.googleAnalyticsLoaded) return;
- window.googleAnalyticsLoaded = true;
- var s = document.createElement('script');
- s.async = true;
- s.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.GA_ID;
- document.head.appendChild(s);
- if (window.gtag) window.gtag('config', window.GA_ID, {anonymize_ip:true});
- }
 
  window.loadGoogleTranslate = loadGoogleTranslate;
-})();
+}
+// El HTML del banner viene DESPUES de este script, asi que hay que
+// esperar a que el documento este montado: antes getElementById
+// devolvia null y el banner no se mostraba nunca.
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', iniciarBannerCookies);
+} else {
+  iniciarBannerCookies();
+}
 </script><div id="cookie-banner" role="dialog" aria-live="polite" aria-label="Aviso de cookies">
   <div class="cookie-banner__inner">
     <div class="cookie-banner__text">
@@ -586,7 +594,7 @@ if(satBtn){
   else{mp.removeLayer(capaSatelite);capaMapa.addTo(mp);}
  });
 }
-})();</script><script>document.getElementById("bs").addEventListener("click",function(){var u="https://aventurasencadapaso.com/rutas/buceo-puertito-adeje.html",t="Snorkel – El Puertito de Adeje en Tenerife | Aventuras en Cada Paso";if(navigator.share){navigator.share({title:"Snorkel – El Puertito de Adeje",text:t,url:u}).catch(function(){});return;}var o=document.getElementById("sp");if(o)o.remove();var d=document.createElement("div");d.id="sp";d.style.cssText="position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:9999;background:#0c1624;border:1px solid rgba(28,255,107,.3);border-radius:16px;padding:20px 24px;min-width:280px;max-width:90vw;box-shadow:0 12px 40px rgba(0,0,0,.6)";d.innerHTML="<p style='font-family:Orbitron,sans-serif;font-size:10px;color:#1cff6b;letter-spacing:2px;margin:0 0 12px'>COMPARTIR</p><div style='display:flex;flex-wrap:wrap;gap:8px'>"+"<a href='https://wa.me/?text="+encodeURIComponent(t+" "+u)+"' target='_blank' style='padding:9px 14px;background:#25d366;color:#fff;border-radius:10px;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:6px'><i class='fab fa-whatsapp'></i>WhatsApp</a>"+"<a href='https://twitter.com/intent/tweet?text="+encodeURIComponent(t)+"&url="+encodeURIComponent(u)+"' target='_blank' style='padding:9px 14px;background:#1da1f2;color:#fff;border-radius:10px;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:6px'><i class='fab fa-twitter'></i>Twitter</a>"+"<button onclick='navigator.clipboard.writeText(\"https://aventurasencadapaso.com/rutas/buceo-puertito-adeje.html\").then(function(){this.textContent=\"✓ OK\";}.bind(this))' style='padding:9px 14px;background:rgba(28,255,107,.15);color:#1cff6b;border:1px solid rgba(28,255,107,.3);border-radius:10px;font-size:12px;cursor:pointer'><i class='fas fa-link'></i>Copiar</button>"+"<button onclick='document.getElementById(\"sp\").remove()' style='padding:9px 12px;background:rgba(255,255,255,.06);color:#8a8fa0;border:1px solid rgba(255,255,255,.1);border-radius:10px;font-size:12px;cursor:pointer'>✕</button></div>";document.body.appendChild(d);});if(!window.googleTranslateLoaded){window.googleTranslateLoaded=true;window.googleTranslateElementInit=function(){if(typeof google!=="undefined"&&google.translate){new google.translate.TranslateElement({pageLanguage:"es",includedLanguages:"en,de,fr,it,pt",autoDisplay:false},"google_translate_element");}};var s=document.createElement("script");s.src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";document.head.appendChild(s);}(function(){var t=localStorage.getItem("aventuras-theme");if(t==="light")document.body.classList.add("light-mode");})();</script><script>
+})();</script><script>document.getElementById("bs").addEventListener("click",function(){var u="https://aventurasencadapaso.com/rutas/buceo-puertito-adeje.html",t="Snorkel – El Puertito de Adeje en Tenerife | Aventuras en Cada Paso";if(navigator.share){navigator.share({title:"Snorkel – El Puertito de Adeje",text:t,url:u}).catch(function(){});return;}var o=document.getElementById("sp");if(o)o.remove();var d=document.createElement("div");d.id="sp";d.style.cssText="position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:9999;background:#0c1624;border:1px solid rgba(28,255,107,.3);border-radius:16px;padding:20px 24px;min-width:280px;max-width:90vw;box-shadow:0 12px 40px rgba(0,0,0,.6)";d.innerHTML="<p style='font-family:Orbitron,sans-serif;font-size:10px;color:#1cff6b;letter-spacing:2px;margin:0 0 12px'>COMPARTIR</p><div style='display:flex;flex-wrap:wrap;gap:8px'>"+"<a href='https://wa.me/?text="+encodeURIComponent(t+" "+u)+"' target='_blank' style='padding:9px 14px;background:#25d366;color:#fff;border-radius:10px;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:6px'><i class='fab fa-whatsapp'></i>WhatsApp</a>"+"<a href='https://twitter.com/intent/tweet?text="+encodeURIComponent(t)+"&url="+encodeURIComponent(u)+"' target='_blank' style='padding:9px 14px;background:#1da1f2;color:#fff;border-radius:10px;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:6px'><i class='fab fa-twitter'></i>Twitter</a>"+"<button onclick='navigator.clipboard.writeText(\"https://aventurasencadapaso.com/rutas/buceo-puertito-adeje.html\").then(function(){this.textContent=\"✓ OK\";}.bind(this))' style='padding:9px 14px;background:rgba(28,255,107,.15);color:#1cff6b;border:1px solid rgba(28,255,107,.3);border-radius:10px;font-size:12px;cursor:pointer'><i class='fas fa-link'></i>Copiar</button>"+"<button onclick='document.getElementById(\"sp\").remove()' style='padding:9px 12px;background:rgba(255,255,255,.06);color:#8a8fa0;border:1px solid rgba(255,255,255,.1);border-radius:10px;font-size:12px;cursor:pointer'>✕</button></div>";document.body.appendChild(d);});window.googleTranslateElementInit=function(){if(typeof google!=="undefined"&&google.translate){new google.translate.TranslateElement({pageLanguage:"es",includedLanguages:"en,de,fr,it,pt",autoDisplay:false},"google_translate_element");}};(function(){var t=localStorage.getItem("aventuras-theme");if(t==="light")document.body.classList.add("light-mode");})();</script><script>
 document.addEventListener('DOMContentLoaded', function(){
   var link = document.getElementById('btn-buscar-link') ||
              document.querySelector('[aria-controls="panel-buscar"]') ||
@@ -853,15 +861,6 @@ function googleTranslateElementInit() {
  }, 600);
  }
 }
-// Cargar Google Translate siempre (es funcionalidad, no tracking)
-(function(){
- if (!window.googleTranslateLoaded) {
- window.googleTranslateLoaded = true;
- var s = document.createElement('script');
- s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
- document.head.appendChild(s);
- }
-})();
 </script>
 <script>
 (function(){

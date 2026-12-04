@@ -296,6 +296,7 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
 }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Senderismo en Invierno en Canarias: Las Mejores Rutas de Octubre a Marzo", "description": "Canarias en invierno es perfecta para el senderismo. 20°C mientras el resto de Europa está bajo cero. Las mejores rutas de temporada baja con consejos de equipamiento.", "datePublished": "2026-07-01", "dateModified": "2026-07-01", "author": {"@type": "Organization", "name": "Aventuras en Cada Paso"}, "publisher": {"@type": "Organization", "name": "Aventuras en Cada Paso", "url": "https://aventurasencadapaso.com"}, "mainEntityOfPage": "https://aventurasencadapaso.com/blog/senderismo-invernal-canarias.html"}</script>
+  <script src="../analytics.js" defer></script>
 </head>
 <body>
 <header class="site-header" role="banner">
@@ -753,15 +754,6 @@ function googleTranslateElementInit() {
  }, 600);
  }
 }
-// Cargar Google Translate siempre (es funcionalidad, no tracking)
-(function(){
- if (!window.googleTranslateLoaded) {
- window.googleTranslateLoaded = true;
- var s = document.createElement('script');
- s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
- document.head.appendChild(s);
- }
-})();
 </script>
 <div aria-label="Aviso de cookies" aria-live="polite" id="cookie-banner" role="dialog">
 <div class="cookie-banner__inner">
@@ -783,47 +775,65 @@ function googleTranslateElementInit() {
 <script>
 /* === BANNER DE COOKIES === */
 (function () {
- var KEY = 'cookie_consent';
- var banner = document.getElementById('cookie-banner');
- if (!banner) return;
+  var KEY = 'cookie_consent';
+  var banner = document.getElementById('cookie-banner');
+  if (!banner) return;
 
- // Si ya hay consentimiento guardado, ocultar
- if (localStorage.getItem(KEY)) {
- banner.style.display = 'none';
- if (localStorage.getItem(KEY) === 'accepted') loadGoogleTranslate();
- return;
- }
+  // En toda la web se guarda lo mismo: {"funcionales":..,"analiticas":..}
+  // Antes este banner guardaba solo la palabra 'accepted' o 'rejected' y el de
+  // las fichas guardaba el JSON, los dos bajo la misma llave: quien aceptaba
+  // en una pagina volvia a ver el aviso en la otra. Se sigue admitiendo el
+  // formato viejo para no preguntar otra vez a quien ya contesto.
+  function leerPrefs() {
+    var v;
+    try { v = localStorage.getItem(KEY); } catch (e) { return null; }
+    if (!v) return null;
+    if (v === 'accepted') return {funcionales:true, analiticas:true};
+    if (v === 'rejected') return {funcionales:false, analiticas:false};
+    try {
+      var p = JSON.parse(v);
+      return (p && typeof p === 'object') ? p : null;
+    } catch (e) { return null; }
+  }
+  function guardarPrefs(p) {
+    try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {}
+  }
 
- // Mostrar banner
- banner.style.display = 'block';
+  var prefs = leerPrefs();
+  if (prefs) {
+    banner.style.display = 'none';
+    if (prefs.funcionales) loadGoogleTranslate();
+    return;
+  }
 
- // Aceptar
- var btnAccept = document.getElementById('cookie-accept') ||
- document.getElementById('cookie-accept-all');
- if (btnAccept) {
- btnAccept.addEventListener('click', function () {
- localStorage.setItem(KEY, 'accepted');
- banner.style.display = 'none';
- loadGoogleTranslate();
- });
- }
+  banner.style.display = 'block';
 
- // Rechazar
- var btnReject = document.getElementById('cookie-reject');
- if (btnReject) {
- btnReject.addEventListener('click', function () {
- localStorage.setItem(KEY, 'rejected');
- banner.style.display = 'none';
- });
- }
+  var btnAccept = document.getElementById('cookie-accept') ||
+                  document.getElementById('cookie-accept-all');
+  if (btnAccept) {
+    btnAccept.addEventListener('click', function () {
+      guardarPrefs({funcionales:true, analiticas:true});
+      banner.style.display = 'none';
+      loadGoogleTranslate();
+    });
+  }
 
- function loadGoogleTranslate() {
- if (window.googleTranslateLoaded) return;
- window.googleTranslateLoaded = true;
- var s = document.createElement('script');
- s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
- document.head.appendChild(s);
- }
+  var btnReject = document.getElementById('cookie-reject');
+  if (btnReject) {
+    btnReject.addEventListener('click', function () {
+      guardarPrefs({funcionales:false, analiticas:false});
+      banner.style.display = 'none';
+    });
+  }
+
+  function loadGoogleTranslate() {
+    if (window.googleTranslateLoaded) return;
+    window.googleTranslateLoaded = true;
+    var s = document.createElement('script');
+    s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+    document.head.appendChild(s);
+  }
+  window.loadGoogleTranslate = loadGoogleTranslate;
 })();
 </script>
 </body>

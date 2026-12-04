@@ -1,14 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<!-- Google Analytics 4 — reemplaza G-XXXXXXXXXX con tu ID -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>
-window.dataLayer=window.dataLayer||[];
-function gtag(){dataLayer.push(arguments);}
-gtag('js',new Date());
-gtag('config','G-XXXXXXXXXX',{anonymize_ip:true});
-</script>
 <meta charset="utf-8"/>
 <link href="logo-aventuras.png" rel="icon" type="image/png"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
@@ -577,6 +569,7 @@ a:hover { color:#00e05a; }
 .ih-btn--out:hover { border-color:#1cff6b; background:rgba(28,255,107,.1); }
 .isla-hero__btns { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
 </style>
+  <script src="analytics.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
@@ -887,6 +880,79 @@ a:hover { color:#00e05a; }
  </div>
  </div>
 </div>
+<script>
+/* === BANNER DE COOKIES === */
+function iniciarBannerCookies() {
+  var KEY = 'cookie_consent';
+  var banner = document.getElementById('cookie-banner');
+  if (!banner) return;
+
+  // En toda la web se guarda lo mismo: {"funcionales":..,"analiticas":..}
+  // Antes este banner guardaba solo la palabra 'accepted' o 'rejected' y el de
+  // las fichas guardaba el JSON, los dos bajo la misma llave: quien aceptaba
+  // en una pagina volvia a ver el aviso en la otra. Se sigue admitiendo el
+  // formato viejo para no preguntar otra vez a quien ya contesto.
+  function leerPrefs() {
+    var v;
+    try { v = localStorage.getItem(KEY); } catch (e) { return null; }
+    if (!v) return null;
+    if (v === 'accepted') return {funcionales:true, analiticas:true};
+    if (v === 'rejected') return {funcionales:false, analiticas:false};
+    try {
+      var p = JSON.parse(v);
+      return (p && typeof p === 'object') ? p : null;
+    } catch (e) { return null; }
+  }
+  function guardarPrefs(p) {
+    try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {}
+  }
+
+  var prefs = leerPrefs();
+  if (prefs) {
+    banner.style.display = 'none';
+    if (prefs.funcionales) loadGoogleTranslate();
+    return;
+  }
+
+  banner.style.display = 'block';
+
+  var btnAccept = document.getElementById('cookie-accept') ||
+                  document.getElementById('cookie-accept-all');
+  if (btnAccept) {
+    btnAccept.addEventListener('click', function () {
+      guardarPrefs({funcionales:true, analiticas:true});
+      banner.style.display = 'none';
+      loadGoogleTranslate();
+    });
+  }
+
+  var btnReject = document.getElementById('cookie-reject');
+  if (btnReject) {
+    btnReject.addEventListener('click', function () {
+      guardarPrefs({funcionales:false, analiticas:false});
+      banner.style.display = 'none';
+    });
+  }
+
+  function loadGoogleTranslate() {
+    if (window.googleTranslateLoaded) return;
+    window.googleTranslateLoaded = true;
+    var s = document.createElement('script');
+    s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+    document.head.appendChild(s);
+  }
+  window.loadGoogleTranslate = loadGoogleTranslate;
+}
+// El HTML del banner viene DESPUES de este script, asi que hay que
+// esperar a que el documento este montado: antes getElementById
+// devolvia null y el banner no se mostraba nunca.
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', iniciarBannerCookies);
+} else {
+  iniciarBannerCookies();
+}
+</script>
+
 
 
 <section aria-label="Te puede interesar" class="related-links">

@@ -436,6 +436,7 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
  .rul-card__head, .rul-card__body { padding: 18px 18px; }
  }
  </style>
+  <script src="analytics.js" defer></script>
 </head>
 <body>
 <a href="#cp" class="skip-link">Saltar al contenido principal</a>
@@ -1173,7 +1174,7 @@ function compartir(nombre, id){
 /* Iniciar */
 actualizarContador();
 
-if(!window.googleTranslateLoaded){window.googleTranslateLoaded=true;window.googleTranslateElementInit=function(){if(typeof google!=='undefined'&&google.translate){new google.translate.TranslateElement({pageLanguage:'es',includedLanguages:'en,de,fr,it,pt',autoDisplay:false},'google_translate_element');}};var s=document.createElement('script');s.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';document.head.appendChild(s);}
+window.googleTranslateElementInit=function(){if(typeof google!=='undefined'&&google.translate){new google.translate.TranslateElement({pageLanguage:'es',includedLanguages:'en,de,fr,it,pt',autoDisplay:false},'google_translate_element');}};
 </script>
 
 <script>
@@ -1459,15 +1460,6 @@ function googleTranslateElementInit() {
  }, 600);
  }
 }
-// Cargar Google Translate siempre (es funcionalidad, no tracking)
-(function(){
- if (!window.googleTranslateLoaded) {
- window.googleTranslateLoaded = true;
- var s = document.createElement('script');
- s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
- document.head.appendChild(s);
- }
-})();
 </script>
 <div id="cookie-banner" role="dialog" aria-live="polite" aria-label="Aviso de cookies">
  <div class="cookie-banner__inner">
@@ -1494,32 +1486,49 @@ function googleTranslateElementInit() {
  var banner = document.getElementById('cookie-banner');
  if (!banner) return;
 
- // Si ya hay consentimiento guardado, ocultar
- if (localStorage.getItem(KEY)) {
+ // En toda la web se guarda lo mismo: {"funcionales":..,"analiticas":..}
+ // Antes este banner guardaba solo la palabra 'accepted' o 'rechazado' y el
+ // de las fichas guardaba el JSON, los dos bajo la misma llave: quien
+ // aceptaba en una pagina volvia a ver el aviso en la otra. Se sigue
+ // admitiendo el formato viejo para no preguntar otra vez a quien ya contesto.
+ function leerPrefs() {
+ var v;
+ try { v = localStorage.getItem(KEY); } catch (e) { return null; }
+ if (!v) return null;
+ if (v === 'accepted') return {funcionales:true, analiticas:true};
+ if (v === 'rejected') return {funcionales:false, analiticas:false};
+ try {
+ var p = JSON.parse(v);
+ return (p && typeof p === 'object') ? p : null;
+ } catch (e) { return null; }
+ }
+ function guardarPrefs(p) {
+ try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {}
+ }
+
+ var prefs = leerPrefs();
+ if (prefs) {
  banner.style.display = 'none';
- if (localStorage.getItem(KEY) === 'accepted') loadGoogleTranslate();
+ if (prefs.funcionales) loadGoogleTranslate();
  return;
  }
 
- // Mostrar banner
  banner.style.display = 'block';
 
- // Aceptar
  var btnAccept = document.getElementById('cookie-accept') ||
  document.getElementById('cookie-accept-all');
  if (btnAccept) {
  btnAccept.addEventListener('click', function () {
- localStorage.setItem(KEY, 'accepted');
+ guardarPrefs({funcionales:true, analiticas:true});
  banner.style.display = 'none';
  loadGoogleTranslate();
  });
  }
 
- // Rechazar
  var btnReject = document.getElementById('cookie-reject');
  if (btnReject) {
  btnReject.addEventListener('click', function () {
- localStorage.setItem(KEY, 'rejected');
+ guardarPrefs({funcionales:false, analiticas:false});
  banner.style.display = 'none';
  });
  }
@@ -1531,6 +1540,7 @@ function googleTranslateElementInit() {
  s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
  document.head.appendChild(s);
  }
+ window.loadGoogleTranslate = loadGoogleTranslate;
 })();
 </script>
 </body>
