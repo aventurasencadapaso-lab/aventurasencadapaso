@@ -4,7 +4,8 @@
    Offline page para cuando no hay red
 ============================================================ */
 
-var CACHE_NAME   = 'aventuras-v28';
+var CACHE_NAME   = 'aventuras-v29';
+var DESCARGAS    = 'aventuras-v3';   // tracks que la gente guarda para usar sin conexion
 var BASE         = '';   // la web vive en la raiz del dominio, no en /aventurasencadapaso
 
 var CACHE_CORE = [
@@ -58,7 +59,13 @@ self.addEventListener('activate', function(e) {
   e.waitUntil(
     caches.keys().then(function(keys) {
       return Promise.all(
-        keys.filter(function(k) { return k !== CACHE_NAME; })
+        keys.filter(function(k) {
+              // OJO: 'aventuras-v3' NO se borra. No es una version vieja de esta
+              // cache: es donde el boton "Disponible offline" de las fichas guarda
+              // los GPX que la gente se descarga para el monte. Borrarla al subir
+              // de version les dejaba sin sus tracks guardados.
+              return k !== CACHE_NAME && k !== DESCARGAS;
+            })
             .map(function(k)   { return caches.delete(k); })
       );
     }).then(function() { return self.clients.claim(); })
@@ -81,8 +88,10 @@ self.addEventListener('fetch', function(e) {
     return;
   }
 
-  // HTML — Network First con fallback offline
-  if (req.destination === 'document' || url.endsWith('.html')) {
+  // HTML y GPX — Network First con fallback offline.
+  // Los GPX van aqui a proposito: si cambiamos un track, la gente debe recibir
+  // el nuevo en cuanto haya red, sin depender de que subamos CACHE_NAME.
+  if (req.destination === 'document' || url.endsWith('.html') || url.endsWith('.gpx')) {
     e.respondWith(
       fetch(req)
         .then(function(res) {
@@ -93,7 +102,9 @@ self.addEventListener('fetch', function(e) {
         .catch(function() {
           return caches.match(req)
             .then(function(cached) {
-              return cached || caches.match(BASE + '/offline.html');
+              if (cached) return cached;
+              if (url.endsWith('.gpx')) return new Response('', { status: 504 });
+              return caches.match(BASE + '/offline.html');
             });
         })
     );
