@@ -1,7 +1,7 @@
 /* =====================================================================
    BANNERS – Aventuras en Cada Paso
    ---------------------------------------------------------------------
-   TODO EN UN SITIO: para cambiar los banners de las 342 paginas,
+   TODO EN UN SITIO: para cambiar los banners de todas las paginas,
    edita solo la lista BANNERS de abajo.
 
    Cada banner:
@@ -31,7 +31,7 @@ var BANNERS = [
     tipo: 'propio',
     icono: 'fa-dice',
     titulo: '¿No sabes a dónde ir?',
-    texto: 'Deja que la ruleta elija tu próxima aventura entre las 342 rutas y miradores del archipiélago.',
+    texto: 'Deja que la ruleta elija tu próxima aventura entre las 402 rutas, miradores y despegues del archipiélago.',
     cta: 'Girar la ruleta',
     url: 'ruleta.html',
     zonas: ['ruta', 'isla', 'home', 'herramienta'],
@@ -41,7 +41,7 @@ var BANNERS = [
     id: 'calendario',
     tipo: 'propio',
     icono: 'fa-calendar-alt',
-    titulo: '227 eventos outdoor en Canarias',
+    titulo: '181 eventos outdoor en Canarias',
     texto: 'Carreras, travesías y quedadas de las 9 islas, en un solo calendario.',
     cta: 'Ver el calendario',
     url: 'calendario.html',
@@ -63,7 +63,7 @@ var BANNERS = [
     id: 'buscador',
     tipo: 'propio',
     icono: 'fa-compass',
-    titulo: '342 rutas y miradores con GPS, gratis',
+    titulo: '402 rutas, miradores y despegues con GPS, gratis',
     texto: 'Filtra por isla, deporte, dificultad y distancia, y descarga el track.',
     cta: 'Buscar mi ruta',
     url: 'buscador-aventuras.html',

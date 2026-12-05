@@ -316,7 +316,7 @@ var RUTAS = [
     id: "roque-nublo-degollada",
     nombre: "Degollada Becerra – Roque Nublo",
     isla: "Gran Canaria", tipo: "Senderismo", dificultad: "Extrema",
-    duracion: "Día completo", distancia: 17.1,
+    duracion: "Día completo", distancia: 19.4,
     descripcion: "Acceso al Roque Nublo desde la Degollada Becerra pasando por el Roque de La Rana y El Fraile. Vistas a Artenara y Acusa.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/hard",
     permiso: true,
@@ -811,7 +811,7 @@ var RUTAS = [
     id: "santa-barbara-teguise",
     nombre: "Castillo de Santa Bárbara – Teguise",
     isla: "Lanzarote", tipo: "Senderismo", dificultad: "Fácil",
-    duracion: "2-4 horas", distancia: 3.4,
+    duracion: "2-4 horas", distancia: 4.1,
     descripcion: "Subida al Castillo de Santa Bárbara en lo alto de la Montaña de Guanapay. Vistas panorámicas a Teguise, la antigua capital, y la costa este.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/teguise",
     lat: 29.05916, lng: -13.56012
@@ -959,7 +959,7 @@ var RUTAS = [
     id: "sendero-costa-fuerte",
     nombre: "Costa de Gran Tarajal – Ruta Costera",
     isla: "Fuerteventura", tipo: "Senderismo", dificultad: "Extrema",
-    duracion: "Día completo", distancia: 23.3,
+    duracion: "Día completo", distancia: 27.0,
     descripcion: "Paseo costero por el sur entre playas tranquilas y acantilados de colores ocres. Zona alejada del turismo masivo con vistas al océano Atlántico.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/tuineje",
     lat: 28.21333, lng: -14.02282
@@ -1343,7 +1343,7 @@ var RUTAS = [
     id: "jedey-los-llanos-lp",
     nombre: "Jedey – Los Llanos de Aridane",
     isla: "La Palma", tipo: "Senderismo", dificultad: "Media",
-    duracion: "2-4 horas", distancia: 8.4,
+    duracion: "2-4 horas", distancia: 11.2,
     descripcion: "Ruta por los barrancos del Valle de Aridane con vistas a las coladas del Tajogaite 2021. Plataneras, senderos históricos y paisaje en regeneración volcánica.",
     enlace: "https://visitlapalma.es/senderos-la-palma/",
     lat: 28.66115, lng: -17.91880
@@ -1567,7 +1567,7 @@ var RUTAS = [
     id: "drago-milenario-gomera",
     nombre: "Drago de Agulo – Circular",
     isla: "La Gomera", tipo: "Senderismo", dificultad: "Media",
-    duracion: "4-8 horas", distancia: 5.4,
+    duracion: "4-8 horas", distancia: 6.5,
     descripcion: "Ruta desde Agulo por senderos entre plataneras y dragos hasta miradores con vistas al Teide. El pueblo más fotogénico de La Gomera con arquitectura única.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/agulo",
     lat: 28.18670, lng: -17.19611
@@ -2112,7 +2112,7 @@ var RUTAS = [
     id: "cuevas-volcanicas-lobos",
     nombre: "Cuevas Volcánicas – Lobos",
     isla: "Isla de Lobos", tipo: "Espeleología", dificultad: "Fácil",
-    duracion: "Menos de 2h", distancia: 2.0,
+    duracion: "Menos de 2h", distancia: 0,
     descripcion: "Exploración de pequeñas cuevas y tubos volcánicos en el interior del islote. Formaciones de lava solidificada únicas con fauna rupícola protegida.",
     enlace: "https://guiaislascanarias.com/fuerteventura/rutas-senderos-fuerteventura/",
     permiso: true,
