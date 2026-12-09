@@ -257,7 +257,7 @@ var RUTAS = [
     nombre: "Rambla de Castro – Costa Norte",
     isla: "Tenerife", tipo: "Senderismo", dificultad: "Media",
     duracion: "2-4 horas", distancia: 8.4,
-    descripcion: "Espacio protegido con bancales agrícolas históricos sobre los acantilados del norte. Playas de arena negra y vistas únicas al Atlántico.",
+    descripcion: "Espacio protegido sobre los acantilados del norte, con bancales agrícolas históricos, un palmeral, el elevador de agua de Gordejuela y el fortín de San Pedro.",
     enlace: "https://www.alltrails.com/es/spain/tenerife/moderate",
     altmax: 142, altmin: 54, amb: ["mirador", "barranco", "costa"],
     lat: 28.40438, lng: -16.57185
