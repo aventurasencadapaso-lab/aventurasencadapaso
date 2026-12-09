@@ -4,7 +4,7 @@
    Offline page para cuando no hay red
 ============================================================ */
 
-var CACHE_NAME   = 'aventuras-v32';
+var CACHE_NAME   = 'aventuras-v34';
 var DESCARGAS    = 'aventuras-v3';   // tracks que la gente guarda para usar sin conexion
 var BASE         = '';   // la web vive en la raiz del dominio, no en /aventurasencadapaso
 
@@ -21,6 +21,8 @@ var CACHE_CORE = [
   BASE + '/calendario.html',
   BASE + '/comparador.html',
   BASE + '/ruleta.html',
+  BASE + '/recomiendame.html',
+  BASE + '/test-canarias.html',
   BASE + '/tenerife.html',
   BASE + '/grancanaria.html',
   BASE + '/lanzarote.html',

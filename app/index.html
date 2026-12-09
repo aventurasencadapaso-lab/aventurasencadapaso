@@ -40,6 +40,29 @@
 .cookie-btn--reject,.cookie-btn--info{background:transparent;
   border:1px solid rgba(255,255,255,.3);color:#c8ccd8}
 .cookie-btn--reject:hover,.cookie-btn--info:hover{border-color:#1cff6b;color:#1cff6b}
+    /* cookie-modal: mismo aviso, centrado y tapando la app hasta que se elige.
+       Aceptar y rechazar, mismo tamano y mismo contraste (guia AEPD). */
+    #cookie-banner{position:fixed;inset:0;bottom:auto;height:100%;
+      background:rgba(2,7,15,.88);backdrop-filter:blur(6px);
+      border-top:none;padding:0;overflow-y:auto}
+    #cookie-banner .cookie-banner__inner{position:relative;max-width:520px;margin:0 auto;
+      top:50%;transform:translateY(-50%);background:#080e1a;
+      border:1px solid rgba(28,255,107,.3);border-radius:18px;padding:28px 26px;
+      display:block;box-shadow:0 24px 70px rgba(0,0,0,.6)}
+    #cookie-banner .cookie-banner__text{display:block;margin-bottom:20px;min-width:0}
+    #cookie-banner .cookie-banner__text p{font-size:.95rem;line-height:1.65}
+    #cookie-banner .cookie-banner__actions{display:grid;gap:10px;grid-template-columns:1fr 1fr;width:100%}
+    #cookie-banner .cookie-btn{width:100%;text-align:center;padding:13px 10px;
+      display:inline-flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:1px}
+    #cookie-banner .cookie-btn--accept{background:#1cff6b;color:#02070f;border:1px solid #1cff6b}
+    #cookie-banner .cookie-btn--reject{background:#111c2e;color:#e8eaf0;border:1px solid rgba(255,255,255,.55)}
+    #cookie-banner .cookie-btn--reject:hover{border-color:#e8eaf0;color:#e8eaf0}
+    #cookie-banner .cookie-btn--info{grid-column:1 / -1;background:transparent;border:none;
+      color:#6b7687;text-decoration:underline;font-size:10.5px;padding:4px}
+    #cookie-banner .cookie-btn--info:hover{color:#c8ccd8;border:none}
+    @media (max-width:420px){#cookie-banner .cookie-banner__inner{margin:0 14px;padding:24px 20px}
+      #cookie-banner .cookie-banner__actions{grid-template-columns:1fr}}
+    @media (max-height:520px){#cookie-banner .cookie-banner__inner{top:0;transform:none;margin:18px auto}}
 </style>
 </head>
 <body>

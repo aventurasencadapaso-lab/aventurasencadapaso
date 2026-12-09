@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.min.css?v=31">
+  <link rel="stylesheet" href="style.min.css?v=33">
   <script>
 if('serviceWorker' in navigator){
  window.addEventListener('load',function(){
@@ -146,6 +146,22 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
  .btn-reset-cookies:hover { background:#1cff6b; color:#02070f; }
  </style>
   <script src="analytics.js" defer></script>
+<style>
+/* En las paginas legales el aviso NO tapa el contenido: la persona tiene que
+   poder leer la politica de cookies (segunda capa) antes de decidir. Aqui
+   vuelve a ser la barra de abajo de siempre. */
+#cookie-banner{position:fixed;inset:auto 0 0 0;height:auto;background:rgba(8,14,26,.97);
+  border-top:2px solid #1cff6b;padding:16px 24px;backdrop-filter:blur(10px);overflow:visible}
+#cookie-banner .cookie-banner__inner{position:static;transform:none;max-width:1200px;
+  background:transparent;border:none;border-radius:0;padding:0;box-shadow:none;
+  display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+#cookie-banner .cookie-banner__text{display:flex;align-items:flex-start;gap:12px;flex:1;min-width:260px;margin:0}
+#cookie-banner .cookie-banner__icon{display:inline-block;margin:2px 0 0;font-size:1.6rem}
+#cookie-banner .cookie-banner__text p{font-size:.9rem;line-height:1.5}
+#cookie-banner .cookie-banner__actions{display:flex;gap:10px;width:auto;flex-shrink:0}
+#cookie-banner .cookie-btn{width:auto;padding:9px 20px}
+#cookie-banner .cookie-btn--info{grid-column:auto;font-size:11px;padding:9px 20px}
+</style>
 </head>
 <body>
 <a href="index.html" class="skip-link">Saltar al contenido</a>
@@ -186,7 +202,7 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
           <ul class="nav-main__submenu" role="list">
             <li><a href="buscador-aventuras.html" style="color:#1cff6b;font-weight:600;"><i class="fas fa-compass" style="margin-right:6px;"></i> Buscador de Rutas</a></li>
             <li><a href="calendario.html" style="color:#ffc107;font-weight:600;"><i class="fas fa-calendar-alt" style="margin-right:6px;"></i> Calendario de Eventos</a></li>
-            <li><a href="ruleta.html" style="color:#ff6f00;font-weight:600;"><i class="fas fa-compass" style="margin-right:6px;"></i> Ruleta de Aventuras</a></li>
+            <li><a href="ruleta.html" style="color:#ff6f00;font-weight:600;"><i class="fas fa-compass" style="margin-right:6px;"></i> Ruleta de Aventuras</a></li><li><a href="recomiendame.html" style="color:#00bcd4;font-weight:600;"><i class="fas fa-star" style="margin-right:6px;"></i> Recomi&eacute;ndame una ruta</a></li><li><a href="test-canarias.html" style="color:#7c4dff;font-weight:600;"><i class="fas fa-circle-question" style="margin-right:6px;"></i> &iquest;Cu&aacute;nto sabes de Canarias?</a></li><li><a href="ir-con-guia.html" style="color:#1cff6b;font-weight:600;"><i class="fas fa-person-hiking" style="margin-right:6px;"></i> Ir con gu&iacute;a</a></li>
             <li style="border-top:1px solid rgba(28,255,107,0.15);margin-top:6px;padding-top:6px;"><a href="tenerife.html">Tenerife</a></li>
             <li><a href="grancanaria.html">Gran Canaria</a></li>
             <li><a href="lanzarote.html">Lanzarote</a></li>

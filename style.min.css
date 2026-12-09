@@ -111,3 +111,62 @@
 .idx-btn--s{background:rgba(28,255,107,.08);border:1px solid rgba(28,255,107,.25);color:#1cff6b!important;}
 .idx-btn--s:hover{background:rgba(28,255,107,.15);transform:translateY(-2px);}
 @media (max-width:640px){.idx-btn{width:100%;max-width:280px;justify-content:center;}}
+
+/* === BANNER DE COOKIES EN MODAL CENTRADO ===================================
+   Tapa la pagina hasta que la persona elige. Aceptar y rechazar estan al mismo
+   nivel y con el mismo tamano, y quien rechaza sigue navegando igual: eso es
+   lo que pide la guia de cookies de la AEPD. No es un muro de cookies. */
+#cookie-banner{
+  position:fixed; inset:0; bottom:auto; height:100%;
+  background:rgba(2,7,15,.88); backdrop-filter:blur(6px);
+  border-top:none; padding:0; z-index:999999; overflow-y:auto;
+}
+#cookie-banner .cookie-banner__inner{
+  position:relative; max-width:520px; margin:0 auto;
+  top:50%; transform:translateY(-50%);
+  background:#080e1a; border:1px solid rgba(28,255,107,.3);
+  border-radius:18px; padding:28px 26px;
+  display:block; box-shadow:0 24px 70px rgba(0,0,0,.6);
+}
+#cookie-banner .cookie-banner__text{display:block; margin-bottom:20px; min-width:0}
+#cookie-banner .cookie-banner__icon{display:block; margin:0 0 12px; font-size:2rem}
+#cookie-banner .cookie-banner__text p{font-size:.95rem; line-height:1.65}
+#cookie-banner .cookie-banner__actions{
+  display:grid; gap:10px; grid-template-columns:1fr 1fr; width:100%;
+}
+#cookie-banner .cookie-btn{width:100%; text-align:center; padding:13px 10px;
+  display:inline-flex; align-items:center; justify-content:center;
+  font-size:11px; letter-spacing:1px}
+/* Mismo tamano y mismo peso visual para las dos opciones. El de rechazar no es
+   mas pequeno ni mas gris: solo cambia el color de fondo, con contraste de
+   sobra, porque la AEPD pone como ejemplo de lo que NO se debe hacer un boton
+   de rechazar que apenas se lee. */
+#cookie-banner .cookie-btn--accept{background:#1cff6b !important; color:#02070f !important; border:1px solid #1cff6b !important}
+#cookie-banner .cookie-btn--reject{background:#111c2e !important; color:#e8eaf0 !important; border:1px solid rgba(255,255,255,.55) !important}
+#cookie-banner .cookie-btn--reject:hover{border-color:#e8eaf0 !important}
+#cookie-banner .cookie-btn--info{grid-column:1 / -1; background:transparent;
+  border:none; color:#6b7687; text-decoration:underline; font-size:10.5px; padding:4px}
+@media (max-width:420px){
+  #cookie-banner .cookie-banner__inner{margin:0 14px; padding:24px 20px}
+  #cookie-banner .cookie-banner__actions{grid-template-columns:1fr}
+}
+@media (max-height:520px){
+  #cookie-banner .cookie-banner__inner{top:0; transform:none; margin:18px auto}
+}
+
+/* === LETRA BASE DE TODA LA WEB ============================================
+   El body no tenia font-family, asi que todo el texto al que nadie le ponia
+   fuente expresamente salia en Times New Roman (la letra por defecto del
+   navegador). Afectaba a mas del 80% del texto de las fichas y los
+   articulos. Con esto hereda Roboto, que es la que ya usa el resto. */
+body{font-family:'Roboto',Helvetica,Arial,sans-serif}
+
+/* === BANNER DE PUBLICIDAD EN MOVIL ========================================
+   El boton y el texto llevan width:100% y relleno a los lados, y como no
+   hay box-sizing:border-box en la web, el relleno se sumaba POR FUERA del
+   100% y se salian unos 29 px por la derecha. Afectaba a las 7 paginas que
+   usan este banner (ruleta, calendario, aventureros, colaboradores y las
+   tres nuevas). Se arregla solo aqui, sin tocar el resto de la web. */
+.pub-banner,.pub-banner *{box-sizing:border-box}
+.pub-banner__inner{max-width:100%}
+.pub-banner__txt{min-width:0}
