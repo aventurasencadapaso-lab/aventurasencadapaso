@@ -39,7 +39,7 @@ var RUTAS = [
     descripcion: "La ruta más icónica de España: de Montaña Blanca (2.300 m) a La Rambleta (3.555 m) y, si llevas el segundo permiso, hasta el cráter por el sendero Telesforo Bravo. Son dos autorizaciones distintas y las dos se reservan antes.",
     enlace: "https://www.alltrails.com/es/sendero/spain/santa-cruz-de-tenerife/montana-blanca-pico-del-teide",
     permiso: true,
-    altmax: 3538, altmin: 2355, amb: ["barranco"],
+    altmax: 3538, altmin: 2355, subida: 1182, bajada: 0, amb: ["barranco"],
     lat: 28.25940, lng: -16.60342
   },
   {
@@ -49,7 +49,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 3.5,
     descripcion: "Circular por las formaciones volcánicas más espectaculares del Teide: Roque Cinchado, El Torrotito y el Llano de Ucanca. Apta para familias.",
     enlace: "https://www.alltrails.com/es/spain/tenerife/moderate",
-    altmax: 2188, altmin: 2023, amb: ["seco", "mirador", "barranco"],
+    altmax: 2188, altmin: 2023, subida: 163, bajada: 162, amb: ["seco", "mirador", "barranco"],
     lat: 28.22328, lng: -16.63091
   },
   {
@@ -60,7 +60,7 @@ var RUTAS = [
     descripcion: "Travesía de altura que arranca en La Rambleta (3.555 m), cruza hacia Pico Viejo y baja hasta la zona del Parador. Casi todo es descenso, pero se hace por encima de los 2.100 m y con el terreno suelto de las coladas.",
     enlace: "https://www.alltrails.com/es/spain/tenerife/moderate",
     permiso: true,
-    altmax: 3555, altmin: 2135, amb: ["seco", "barranco"],
+    altmax: 3555, altmin: 2135, subida: 29, bajada: 1431, amb: ["seco", "barranco"],
     lat: 28.26990, lng: -16.63904
   },
   {
@@ -71,7 +71,7 @@ var RUTAS = [
     descripcion: "Del nivel del mar en Playa del Socorro a la cima del Teide y vuelta al mar por el mismo camino. 55,9 km y 4.389 m de subida: la ruta más extrema de Canarias.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/santa-cruz-de-tenerife",
     permiso: true,
-    altmax: 3692, altmin: 29, amb: ["playa", "barranco"],
+    altmax: 3692, altmin: 29, subida: 3891, bajada: 3891, amb: ["playa", "barranco"],
     lat: 28.39369, lng: -16.60360
   },
   {
@@ -81,7 +81,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 13.1,
     descripcion: "Circular desde Vilaflor por pinares hasta el Paisaje Lunar, formaciones de piedra pómez erosionada que parecen de otro planeta. Impresionante.",
     enlace: "https://www.alltrails.com/es/spain/tenerife/long",
-    altmax: 1963, altmin: 1377, amb: ["verde", "barranco"],
+    altmax: 1963, altmin: 1377, subida: 715, bajada: 715, amb: ["verde", "barranco"],
     lat: 28.15967, lng: -16.63697
   },
   {
@@ -91,7 +91,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 8.2,
     descripcion: "Sendero 20 del Parque Nacional del Teide, en la dorsal de Pedro Gil. Circular desde el Mirador del Corral del Niño (TF-24) entre los conos de la erupción de 1705, con retamas, codesos y lava oscura.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/fasnia",
-    altmax: 2326, altmin: 2180, amb: ["seco", "mirador", "barranco"],
+    altmax: 2326, altmin: 2180, subida: 178, bajada: 176, amb: ["seco", "mirador", "barranco"],
     lat: 28.30257, lng: -16.52202
   },
   {
@@ -101,7 +101,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 16.9,
     descripcion: "Ruta por las coladas del último volcán en erupción de Tenerife (1909). Lava negra entre pinos centenarios. Ideal para familias y niños.",
     enlace: "https://www.alltrails.com/es/spain/tenerife/easy",
-    altmax: 1511, altmin: 1108, amb: ["seco", "barranco"],
+    altmax: 1511, altmin: 1108, subida: 430, bajada: 427, amb: ["seco", "barranco"],
     lat: 28.28467, lng: -16.76194
   },
 
@@ -113,7 +113,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 12.3,
     descripcion: "Una de las mejores rutas de Canarias. Laurisilva salvaje, barrancos profundos y la playa virgen del Tamadite. Joya del Macizo de Anaga.",
     enlace: "https://www.alltrails.com/es/spain/tenerife/long",
-    altmax: 599, altmin: 19, amb: ["verde", "playa", "barranco"],
+    altmax: 599, altmin: 19, subida: 682, bajada: 674, amb: ["verde", "playa", "barranco"],
     lat: 28.55510, lng: -16.24895
   },
   {
@@ -123,7 +123,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 5.2,
     descripcion: "Sendero corto pero espectacular hasta el Roque Taborno. No apto para vértigo. Vistas únicas al Atlántico Norte y la costa salvaje de Anaga.",
     enlace: "https://www.webtenerife.com/elblog/2026/02/cuales-son-las-mejores-rutas-de-senderismo-en-tenerife-para-descubrir-su-naturaleza",
-    altmax: 634, altmin: 447, amb: ["mirador", "barranco", "costa"],
+    altmax: 634, altmin: 447, subida: 328, bajada: 330, amb: ["mirador", "barranco", "costa"],
     lat: 28.55591, lng: -16.26497
   },
   {
@@ -133,7 +133,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 9.9,
     descripcion: "Ruta lineal desde el corazón de Anaga hasta la costa. Pasa por Chinamada, pueblo de casas-cueva habitadas y acantilados de Punta del Hidalgo.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/la-laguna",
-    altmax: 954, altmin: 15, amb: ["pueblo", "barranco", "costa"],
+    altmax: 954, altmin: 15, subida: 412, bajada: 1298, amb: ["pueblo", "barranco", "costa"],
     lat: 28.53145, lng: -16.27996
   },
   {
@@ -143,7 +143,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 4.8,
     descripcion: "Circular sencilla desde el Mirador de Zapata por laurisilva bien señalizada. Perfecta para familias. Llevar ropa de abrigo por la humedad.",
     enlace: "https://www.alltrails.com/es/spain/tenerife/moderate",
-    altmax: 975, altmin: 810, amb: ["verde", "mirador", "barranco"],
+    altmax: 975, altmin: 810, subida: 193, bajada: 190, amb: ["verde", "mirador", "barranco"],
     lat: 28.53061, lng: -16.2801
   },
   {
@@ -153,7 +153,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 6.4,
     descripcion: "La laurisilva más protegida de Tenerife. Reserva Natural Integral de El Pijaral. Requiere permiso del Cabildo. Experiencia única e irrepetible.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/santa-cruz-de-tenerife",
-    altmax: 887, altmin: 754, amb: ["verde", "barranco"],
+    altmax: 887, altmin: 754, subida: 508, bajada: 505, amb: ["verde", "barranco"],
     lat: 28.55622, lng: -16.1798
   },
   {
@@ -163,7 +163,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 5.0,
     descripcion: "Precioso recorrido con vistas a la costa de Anaga y al caserío del Draguillo. Iniciar pronto por el aparcamiento limitado. Arquitectura rural única.",
     enlace: "https://www.alltrails.com/es/spain/tenerife",
-    altmax: 471, altmin: 80, amb: ["pueblo", "mirador", "barranco", "costa"],
+    altmax: 471, altmin: 80, subida: 465, bajada: 462, amb: ["pueblo", "mirador", "barranco", "costa"],
     lat: 28.57445, lng: -16.18741
   },
 
@@ -176,7 +176,7 @@ var RUTAS = [
     descripcion: "Descenso por el barranco más famoso de Tenerife hasta la playa, con paredes de cientos de metros a ambos lados. El acceso está regulado: reserva previa de pago, casco obligatorio y vuelta en barco o andando.",
     enlace: "https://es.wikiloc.com/planet/discovery-es/rutas-senderismo-tenerife/",
     permiso: true,
-    altmax: 611, altmin: 8, amb: ["playa", "pueblo", "barranco"],
+    altmax: 611, altmin: 8, subida: 385, bajada: 988, amb: ["playa", "pueblo", "barranco"],
     lat: 28.30579, lng: -16.84036
   },
   {
@@ -186,7 +186,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 8.5,
     descripcion: "Laurisilva del Monte del Agua hasta los miradores únicos del Risco Verde. Vistas a Masca, Santiago del Teide y el Teide al fondo.",
     enlace: "https://www.alltrails.com/es/spain/tenerife/long",
-    altmax: 1266, altmin: 957, amb: ["verde", "mirador", "barranco"],
+    altmax: 1266, altmin: 957, subida: 442, bajada: 444, amb: ["verde", "mirador", "barranco"],
     lat: 28.31211, lng: -16.81584
   },
   {
@@ -196,7 +196,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.7,
     descripcion: "Agradable circular por el Parque Rural de Teno con dos paisajes distintos: bosque húmedo y zona más árida. Cruz de Gala con vistas panorámicas.",
     enlace: "https://www.alltrails.com/es/spain/tenerife/long",
-    altmax: 1226, altmin: 982, amb: ["verde", "mirador", "barranco"],
+    altmax: 1226, altmin: 982, subida: 356, bajada: 348, amb: ["verde", "mirador", "barranco"],
     lat: 28.32790, lng: -16.80632
   },
   {
@@ -206,7 +206,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 9.7,
     descripcion: "Circular por el Valle de El Palmar hasta Teno Alto por bosque de brezos y laurisilva única en altura. Vistas excepcionales al norte de la isla.",
     enlace: "https://www.tenerifeon.es/es/rutas/senderismo",
-    altmax: 956, altmin: 530, amb: ["verde", "mirador", "barranco"],
+    altmax: 956, altmin: 530, subida: 567, bajada: 564, amb: ["verde", "mirador", "barranco"],
     lat: 28.34076, lng: -16.85039
   },
 
@@ -229,7 +229,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 5.9,
     descripcion: "Ascenso al Roque del Conde (1.001 m) con vistas de la Caldera del Rey y en días despejados La Palma, La Gomera y El Hierro.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/arona",
-    altmax: 984, altmin: 613, amb: ["mirador", "barranco"],
+    altmax: 984, altmin: 613, subida: 383, bajada: 384, amb: ["mirador", "barranco"],
     lat: 28.10165, lng: -16.68715
   },
   {
@@ -239,7 +239,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 9.2,
     descripcion: "Reserva Natural Especial con paisaje desértico volcánico rojizo. Tubos y cuevas volcánicas, miradores y flora endémica. Muy fotografiable.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/guimar",
-    altmax: 264, altmin: 0, amb: ["seco", "mirador", "barranco"],
+    altmax: 264, altmin: 0, subida: 291, bajada: 286, amb: ["seco", "mirador", "barranco"],
     lat: 28.29849, lng: -16.37101
   },
   {
@@ -249,7 +249,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 8.1,
     descripcion: "Circular corta al volcán de 171 m que separa las mejores playas naturales del sur. Referente en el horizonte y vistas a Gran Canaria.",
     enlace: "https://www.alltrails.com/es/spain/tenerife/easy",
-    altmax: 145, altmin: 0, amb: ["playa", "mirador", "barranco"],
+    altmax: 145, altmin: 0, subida: 166, bajada: 164, amb: ["playa", "mirador", "barranco"],
     lat: 28.04528, lng: -16.53707
   },
   {
@@ -259,7 +259,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 8.4,
     descripcion: "Espacio protegido sobre los acantilados del norte, con bancales agrícolas históricos, un palmeral, el elevador de agua de Gordejuela y el fortín de San Pedro.",
     enlace: "https://www.alltrails.com/es/spain/tenerife/moderate",
-    altmax: 142, altmin: 54, amb: ["mirador", "barranco", "costa"],
+    altmax: 142, altmin: 54, subida: 433, bajada: 430, amb: ["mirador", "barranco", "costa"],
     lat: 28.40438, lng: -16.57185
   },
   {
@@ -269,7 +269,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 11.2,
     descripcion: "Espectacular circular por la Caldera y Los Órganos, columnas basálticas únicas. Gran variedad de paisajes, flora y desnivel considerable.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/la-orotava",
-    altmax: 1584, altmin: 1153, amb: ["barranco"],
+    altmax: 1584, altmin: 1153, subida: 668, bajada: 665, amb: ["barranco"],
     lat: 28.35767, lng: -16.50224
   },
   {
@@ -279,7 +279,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 8.8,
     descripcion: "Triple ruta desde Cruz del Carmen con experiencia sensorial única entre laurisilva. Une Anaga con La Laguna. Muy didáctica y bien señalizada.",
     enlace: "https://www.alltrails.com/es/spain/tenerife/moderate",
-    altmax: 975, altmin: 820, amb: ["verde", "barranco"],
+    altmax: 975, altmin: 820, subida: 340, bajada: 379, amb: ["verde", "barranco"],
     lat: 28.53175, lng: -16.28185
   },
   {
@@ -289,7 +289,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 16.6,
     descripcion: "El PR-TF 43 completo, de Garachico a la Montaña Chinyero: 18,4 km y 1.556 m de subida desde el nivel del mar. Restos de lava volcánica, costa norte y pinar.",
     enlace: "https://www.alltrails.com/es/spain/tenerife",
-    altmax: 1539, altmin: 14, amb: ["verde", "seco", "barranco", "costa"],
+    altmax: 1539, altmin: 14, subida: 1546, bajada: 113, amb: ["verde", "seco", "barranco", "costa"],
     lat: 28.37308, lng: -16.76422
   },
   {
@@ -299,7 +299,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 12.9,
     descripcion: "Agradable ruta por el bosque de Las Esperanzas en la Corona Forestal. Pino canario y eucalipto en la zona donde Franco planificó el alzamiento.",
     enlace: "https://www.alltrails.com/es/spain/tenerife/easy",
-    altmax: 1426, altmin: 1027, amb: ["verde", "barranco"],
+    altmax: 1426, altmin: 1027, subida: 518, bajada: 515, amb: ["verde", "barranco"],
     lat: 28.42341, lng: -16.37991
   },
   {
@@ -309,7 +309,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 11.1,
     descripcion: "Circular completa por el corazón de Anaga: Taborno, Carboneras, Chinamada, Llano Frío y vuelta por el PR-TF 2. Exige orientación y buen calzado.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/santa-cruz-de-tenerife",
-    altmax: 898, altmin: 472, amb: ["barranco"],
+    altmax: 898, altmin: 472, subida: 661, bajada: 664, amb: ["barranco"],
     lat: 28.55619, lng: -16.26497
   },
   {
@@ -319,7 +319,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 8.7,
     descripcion: "Circular corta al Monumento Natural de Montaña Amarilla. Capas de colores volcánicos entre la montaña y el océano. Puesta de sol espectacular.",
     enlace: "https://www.alltrails.com/es/spain/tenerife/easy",
-    altmax: 39, altmin: 1, amb: ["seco", "barranco", "costa"],
+    altmax: 39, altmin: 1, subida: 79, bajada: 82, amb: ["seco", "barranco", "costa"],
     lat: 28.00940, lng: -16.63987
   },
 
@@ -338,7 +338,7 @@ var RUTAS = [
     descripcion: "La ruta más emblemática de Gran Canaria. Desde Tejeda al monolito volcánico de 1.813 m. Desde 2025 requiere reserva previa en la web oficial.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria",
     permiso: true,
-    altmax: 1745, altmin: 1224, amb: ["seco"],
+    altmax: 1745, altmin: 1224, subida: 523, bajada: 521, amb: ["seco"],
     lat: 27.97660, lng: -15.60040
   },
   {
@@ -349,7 +349,7 @@ var RUTAS = [
     descripcion: "Acceso al Roque Nublo desde la Degollada Becerra pasando por el Roque de La Rana y El Fraile. Vistas a Artenara y Acusa.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/hard",
     permiso: true,
-    altmax: 1707, altmin: 1210, amb: ["mirador"],
+    altmax: 1707, altmin: 1210, subida: 711, bajada: 711, amb: ["mirador"],
     lat: 27.98865, lng: -15.59332
   },
   {
@@ -360,7 +360,7 @@ var RUTAS = [
     descripcion: "Circular por las cumbres de GC desde el área recreativa de Llanos de la Pez. Pico de las Nieves (1.949 m) y Roque Nublo en una sola ruta.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/long",
     permiso: true,
-    altmax: 1940, altmin: 1341, amb: [],
+    altmax: 1940, altmin: 1341, subida: 877, bajada: 882, amb: [],
     lat: 27.97467, lng: -15.58365
   },
   {
@@ -370,7 +370,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.9,
     descripcion: "Subida al techo de Gran Canaria (1.949 m) desde el área recreativa de Tamadaba por pinar antiguo. Vistas al Roque Nublo, Bentayga y el Teide.",
     enlace: "https://www.s-cape.es/blog/gran-canaria-rutas-senderismo",
-    altmax: 1942, altmin: 1637, amb: ["verde", "mirador"],
+    altmax: 1942, altmin: 1637, subida: 472, bajada: 465, amb: ["verde", "mirador"],
     lat: 27.96605, lng: -15.58368
   },
   {
@@ -380,7 +380,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 8.9,
     descripcion: "Circular desde Artenara, el pueblo más alto de Gran Canaria. Bosques, crestas y las cuevas guanches del Caballero con leyendas locales.",
     enlace: "https://www.s-cape.es/blog/gran-canaria-rutas-senderismo",
-    altmax: 1633, altmin: 1240, amb: ["verde", "pueblo"],
+    altmax: 1633, altmin: 1240, subida: 645, bajada: 641, amb: ["verde", "pueblo"],
     lat: 28.02018, lng: -15.64666
   },
   {
@@ -390,7 +390,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 7.8,
     descripcion: "Sendero hasta el lugar sagrado de los aborígenes canarios. Almogarenes, grabados rupestres y vistas al Roque Nublo y a la cuenca de Tejeda.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/tejeda",
-    altmax: 1310, altmin: 935, amb: ["mirador"],
+    altmax: 1310, altmin: 935, subida: 159, bajada: 455, amb: ["mirador"],
     lat: 27.98956, lng: -15.63827
   },
   {
@@ -400,7 +400,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 11.6,
     descripcion: "Circular oficial SL-1 por la Caldera de Los Marteles con vistas al Pico de las Nieves. Almendros en flor en enero–febrero, paisaje único.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/valsequillo-de-gran-canaria",
-    altmax: 1533, altmin: 800, amb: ["mirador"],
+    altmax: 1533, altmin: 800, subida: 810, bajada: 812, amb: ["mirador"],
     lat: 27.96098, lng: -15.53502
   },
 
@@ -412,7 +412,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 6.4,
     descripcion: "Circular desde Cueva Bermeja, en el Barranco de Guayadeque, subiendo por Cueva Labrada hasta la cumbre del barranco. Monumento Natural entre Agüimes e Ingenio, con cientos de cuevas aborígenes excavadas en la roca.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria",
-    altmax: 1115, altmin: 576, amb: ["barranco"],
+    altmax: 1115, altmin: 576, subida: 572, bajada: 568, amb: ["barranco"],
     lat: 27.93314, lng: -15.48222
   },
   {
@@ -422,7 +422,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 9.3,
     descripcion: "Una de las rutas más salvajes de Gran Canaria. Desciende al Barranco de Güigüi hasta una playa virgen inaccesible por carretera. Llevar mucha agua.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/hard",
-    altmax: 549, altmin: 30, amb: ["playa", "barranco"],
+    altmax: 549, altmin: 30, subida: 904, bajada: 901, amb: ["playa", "barranco"],
     lat: 27.92250, lng: -15.80840
   },
   {
@@ -432,7 +432,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.1,
     descripcion: "El barranco más húmedo de Gran Canaria. Cascadas, helechos gigantes y cernícalos sobrevolando el cauce. Muy verde y fresco todo el año.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/valsequillo-de-gran-canaria",
-    altmax: 955, altmin: 451, amb: ["verde", "barranco", "agua"],
+    altmax: 955, altmin: 451, subida: 565, bajada: 562, amb: ["verde", "barranco", "agua"],
     lat: 27.98042, lng: -15.47313
   },
   {
@@ -440,9 +440,9 @@ var RUTAS = [
     nombre: "Caldera de Bandama – Circular",
     isla: "Gran Canaria", tipo: "Senderismo", dificultad: "Media",
     duracion: "2-4 horas", distancia: 7.5,
-    descripcion: "Borde e interior de la Caldera de Bandama, cráter de 200 m de profundidad y 1 km de diámetro. Viñedos históricos en el fondo del cráter.",
+    descripcion: "Borde e interior de la Caldera de Bandama, cráter de 200 m de profundidad y 1 km de diámetro. Abajo quedan una antigua bodega y un arbusto que no crece en ningún otro sitio.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria",
-    altmax: 557, altmin: 233, amb: [],
+    altmax: 557, altmin: 233, subida: 477, bajada: 381, amb: [],
     lat: 28.03587, lng: -15.46011
   },
   {
@@ -452,7 +452,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.1,
     descripcion: "Ruta por zona semidesértica hasta la Presa de las Niñas. Cuando llueve se forma una cascada espectacular. Casi sin sombra, llevar protección solar.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/long",
-    altmax: 963, altmin: 631, amb: ["agua"],
+    altmax: 963, altmin: 631, subida: 490, bajada: 499, amb: ["agua"],
     lat: 27.91133, lng: -15.66876
   },
   {
@@ -462,7 +462,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.6,
     descripcion: "Por el Parque Natural de Ayagaures en los alrededores del barranco de Fataga. Paisaje de palmeras canarias y acantilados ocres en el sur.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/easy",
-    altmax: 484, altmin: 300, amb: ["barranco", "costa"],
+    altmax: 484, altmin: 300, subida: 451, bajada: 574, amb: ["barranco", "costa"],
     lat: 27.86162, lng: -15.56673
   },
   {
@@ -472,7 +472,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 15.1,
     descripcion: "Circular por el Parque Natural de Pilancones desde la Presa de la Angostura. Pino canario centenario y paisajes volcánicos del sur interior.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/long",
-    altmax: 950, altmin: 307, amb: ["verde", "seco"],
+    altmax: 950, altmin: 307, subida: 548, bajada: 717, amb: ["verde", "seco"],
     lat: 27.83605, lng: -15.61286
   },
 
@@ -484,7 +484,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 9.7,
     descripcion: "Circular completa por el macizo de Tamadaba: pinos centenarios, Montaña Bibique, Presa de los Pérez y el Valle de Agaete. Impresionante.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/hard",
-    altmax: 1293, altmin: 1039, amb: [],
+    altmax: 1293, altmin: 1039, subida: 369, bajada: 367, amb: [],
     lat: 28.05688, lng: -15.68911
   },
   {
@@ -494,7 +494,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 12.9,
     descripcion: "Ascenso desde Agaete al pinar de Tamadaba por el Camino de los Romeros. Perfecta para hacer solo ida y volver en guagua. Vistas al océano.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/hard",
-    altmax: 1425, altmin: 43, amb: ["verde", "mirador"],
+    altmax: 1425, altmin: 43, subida: 1473, bajada: 283, amb: ["verde", "mirador"],
     lat: 28.09890, lng: -15.70124
   },
   {
@@ -504,7 +504,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 16.2,
     descripcion: "Por el Valle de Agaete hasta el barrio de El Sao y el Hornillo por caminos históricos. Frutales, riscos y el pinar de Tamadaba al fondo.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/agaete",
-    altmax: 1293, altmin: 206, amb: ["verde"],
+    altmax: 1293, altmin: 206, subida: 1267, bajada: 1314, amb: ["verde"],
     lat: 28.07732, lng: -15.67166
   },
   {
@@ -514,7 +514,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 18.4,
     descripcion: "Ruta por las rocas multicolores de Los Azulejos hasta la Reserva Natural Integral de Inagua. Paisaje único de colores volcánicos amarillos y verdes.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/hard",
-    altmax: 1380, altmin: 464, amb: ["seco"],
+    altmax: 1380, altmin: 464, subida: 384, bajada: 1048, amb: ["seco"],
     lat: 27.95538, lng: -15.64910
   },
 
@@ -526,7 +526,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 23.1,
     descripcion: "Gran travesía norte–sur por el corazón volcánico de Gran Canaria. Barrancos, cumbres y bosques encadenados. Una de las mejores de Canarias.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/las-palmas-de-gran-canaria",
-    altmax: 1712, altmin: 11, amb: ["verde", "seco", "barranco"],
+    altmax: 1712, altmin: 11, subida: 313, bajada: 1821, amb: ["verde", "seco", "barranco"],
     lat: 28.00600, lng: -15.59961
   },
   {
@@ -536,7 +536,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 30.6,
     descripcion: "Primera etapa del Camino de Santiago por Gran Canaria. Cruza la isla por pueblos históricos y paisajes volcánicos únicos de norte a sur.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias",
-    altmax: 955, altmin: 6, amb: ["seco", "pueblo"],
+    altmax: 955, altmin: 6, subida: 1149, bajada: 258, amb: ["seco", "pueblo"],
     lat: 27.73533, lng: -15.59726
   },
 
@@ -548,7 +548,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 12.1,
     descripcion: "Reserva Natural con dunas de hasta 10 m y laguna salobre. 8 km de senderos oficiales delimitados. Prohibido salirse del camino marcado.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/easy",
-    altmax: 27, altmin: -3, amb: ["seco"],
+    altmax: 27, altmin: -3, subida: 62, bajada: 58, amb: ["seco"],
     lat: 27.75988, lng: -15.56474
   },
   {
@@ -558,7 +558,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 6.4,
     descripcion: "Ruta costera por el litoral del este. Paisaje volcánico con tonos rojizos y turquesas. Ideal para combinar con baño en playas poco frecuentadas.",
     enlace: "https://welikecanarias.com/senderismo-en-gran-canaria-rutas/",
-    altmax: 41, altmin: 7, amb: ["seco", "playa", "costa"],
+    altmax: 41, altmin: 7, subida: 110, bajada: 99, amb: ["seco", "playa", "costa"],
     lat: 27.86583, lng: -15.38793
   },
   {
@@ -568,7 +568,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 11.1,
     descripcion: "Paseo costero entre Arguineguín y Anfi del Mar, por la playa de Las Marañuelas y Patalavaca, en el suroeste de Gran Canaria. Acantilados rojizos, calas y paseo marítimo.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/easy",
-    altmax: 49, altmin: 5, amb: ["seco", "playa", "mirador", "costa"],
+    altmax: 49, altmin: 5, subida: 155, bajada: 154, amb: ["seco", "playa", "mirador", "costa"],
     lat: 27.75781, lng: -15.68242
   },
   {
@@ -578,7 +578,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 4.1,
     descripcion: "Agradable paseo por el puerto histórico de Mogán, sus playas y acantilados. El pueblo más pintoresco del suroeste de Gran Canaria.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/easy",
-    altmax: 18, altmin: 4, amb: ["playa", "pueblo", "costa"],
+    altmax: 18, altmin: 4, subida: 22, bajada: 22, amb: ["playa", "pueblo", "costa"],
     lat: 27.82036, lng: -15.76225
   },
   {
@@ -588,7 +588,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 19.1,
     descripcion: "Sendero urbano–natural desde Las Palmas hasta casi el Jardín Canario. El barranco más accesible de la isla, rehabilitado y bien señalizado.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/las-palmas-de-gran-canaria",
-    altmax: 340, altmin: 23, amb: ["barranco"],
+    altmax: 340, altmin: 23, subida: 372, bajada: 365, amb: ["barranco"],
     lat: 28.09903, lng: -15.42205
   },
   {
@@ -598,7 +598,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 6.7,
     descripcion: "Circular técnica por los alrededores de Firgas con tramos estrechos, expuestos y embarrados. Descargar mapa antes de salir. Paisaje muy variado.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/hard",
-    altmax: 953, altmin: 609, amb: [],
+    altmax: 953, altmin: 609, subida: 380, bajada: 370, amb: [],
     lat: 28.09034, lng: -15.55373
   },
   {
@@ -608,7 +608,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 8.7,
     descripcion: "Ruta corta por el yacimiento arqueológico de La Fortaleza. Plantaciones de almendros y el lugar donde se conmemora la conquista de la isla.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/easy",
-    altmax: 683, altmin: 404, amb: [],
+    altmax: 683, altmin: 404, subida: 278, bajada: 287, amb: [],
     lat: 27.90921, lng: -15.54069
   },
   {
@@ -618,7 +618,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 12.2,
     descripcion: "Ruta de trail muy expuesta con escaleras y piedra suelta desde Puerto Rico. Buenas vistas al mar y al interior de la isla. Apta para corredores.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/long",
-    altmax: 319, altmin: 21, amb: ["mirador"],
+    altmax: 319, altmin: 21, subida: 550, bajada: 549, amb: ["mirador"],
     lat: 27.77712, lng: -15.70051
   },
   {
@@ -628,7 +628,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 9.7,
     descripcion: "Paseo costero accesible entre Playa del Inglés y el Balcón de San Agustín. Vistas al Atlántico, bares con terraza y ambiente playero.",
     enlace: "https://www.alltrails.com/es/spain/gran-canaria/long",
-    altmax: 26, altmin: 0, amb: ["playa", "mirador", "costa"],
+    altmax: 26, altmin: 0, subida: 50, bajada: 53, amb: ["playa", "mirador", "costa"],
     lat: 27.77096, lng: -15.54048
   },
 
@@ -644,7 +644,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 12.1,
     descripcion: "Ida y vuelta de 12,1 km desde Mancha Blanca hasta el borde de la Caldera Blanca, uno de los mayores cráteres de Lanzarote.",
     enlace: "https://www.alltrails.com/es/spain/lanzarote/views",
-    altmax: 388, altmin: 147, amb: ["seco"],
+    altmax: 388, altmin: 147, subida: 354, bajada: 356, amb: ["seco"],
     lat: 29.04392, lng: -13.69194
   },
   {
@@ -655,7 +655,7 @@ var RUTAS = [
     descripcion: "Recorrido por el interior de las Montañas del Fuego, entre cráteres y coladas. Se hace en la guagua del parque: por dentro de Timanfaya no se puede caminar por libre.",
     enlace: "https://www.miteco.gob.es/es/red-parques-nacionales/nuestros-parques/timanfaya/",
     permiso: true,
-    altmax: 348, altmin: 348, amb: ["seco", "costa"],
+    altmax: 348, altmin: 348, subida: 332, bajada: 343, amb: ["seco", "costa"],
     lat: 29.00573, lng: -13.75309
   },
   {
@@ -665,7 +665,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 11.8,
     descripcion: "Sendero lineal desde El Golfo hasta la Playa del Paso por la costa de lava solidificada. Ruta guiada oficial del PN de Timanfaya (miércoles).",
     enlace: "https://www.alltrails.com/es/spain/lanzarote/views",
-    altmax: 45, altmin: 5, amb: ["seco", "playa", "costa"],
+    altmax: 45, altmin: 5, subida: 105, bajada: 106, amb: ["seco", "playa", "costa"],
     lat: 28.98549, lng: -13.83188
   },
 
@@ -677,7 +677,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 4.6,
     descripcion: "Ida y vuelta desde Yé por la base del Monte Corona (609 m), el volcán del túnel de la Atlántida. Vistas a La Graciosa.",
     enlace: "https://www.alltrails.com/es/spain/lanzarote",
-    altmax: 484, altmin: 368, amb: ["mirador"],
+    altmax: 484, altmin: 368, subida: 195, bajada: 196, amb: ["mirador"],
     lat: 29.19581, lng: -13.48080
   },
   {
@@ -687,7 +687,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 8.2,
     descripcion: "Ascenso al macizo de Famara, junto al punto más alto de Lanzarote (670 m). Vistas espectaculares al acantilado de Famara y a La Graciosa. Sin sombra, llevar agua.",
     enlace: "https://www.alltrails.com/es/spain/lanzarote/views",
-    altmax: 631, altmin: 577, amb: ["mirador", "costa"],
+    altmax: 631, altmin: 577, subida: 186, bajada: 184, amb: ["mirador", "costa"],
     lat: 29.1275, lng: -13.51429
   },
   {
@@ -697,7 +697,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 14.1,
     descripcion: "Bajada desde el Mirador del Río hasta las Salinas del Río, al nivel del mar, y vuelta por el mismo camino. Sendero muy técnico por el Risco de Famara, con La Graciosa enfrente todo el rato.",
     enlace: "https://www.alltrails.com/es/spain/lanzarote/views",
-    altmax: 463, altmin: 1, amb: ["mirador"],
+    altmax: 463, altmin: 1, subida: 518, bajada: 519, amb: ["mirador"],
     lat: 29.17674, lng: -13.51098
   },
   {
@@ -707,7 +707,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 8.2,
     descripcion: "Valle de las Mil Palmeras hasta El Bosquecillo, uno de los pocos bosques naturales de Lanzarote. Contraste total: palmeras, pinos y volcán.",
     enlace: "https://www.los-jameos.com/es/blog/rutas-de-senderismo-en-lanzarote",
-    altmax: 641, altmin: 578, amb: ["verde", "mirador"],
+    altmax: 641, altmin: 578, subida: 151, bajada: 156, amb: ["verde", "mirador"],
     lat: 29.12563, lng: -13.51512
   },
   {
@@ -717,7 +717,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 11.2,
     descripcion: "Subida desde Caleta de Famara por la playa y la Cueva de las Cabras hasta el filo del risco, con el mirador sobre el acantilado, La Graciosa y el archipiélago Chinijo enfrente.",
     enlace: "https://www.alltrails.com/es/spain/lanzarote/easy",
-    altmax: 625, altmin: 4, amb: ["playa", "mirador", "costa"],
+    altmax: 625, altmin: 4, subida: 636, bajada: 349, amb: ["playa", "mirador", "costa"],
     lat: 29.11664, lng: -13.56398
   },
   {
@@ -727,7 +727,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 7.4,
     descripcion: "Circular de acceso libre hasta la caldera de Santa Catalina, entre Mancha Blanca y Masdache, por el Parque Natural de Los Volcanes. Terreno de lapilli y coladas, sin sombra y con el perfil de Timanfaya siempre al lado.",
     enlace: "https://www.lanzarote.com/guia-viaje/excursiones/senderismo/",
-    altmax: 378, altmin: 305, amb: ["seco"],
+    altmax: 378, altmin: 305, subida: 160, bajada: 145, amb: ["seco"],
     lat: 29.03096, lng: -13.686
   },
 
@@ -739,7 +739,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 7.4,
     descripcion: "Ruta por la zona vinícola única en el mundo: uvas cultivadas en hoyos de ceniza volcánica negra. Combina senderismo y enoturismo en bodegas.",
     enlace: "https://www.elviajerofisgon.com/experiencias/guia-de-senderismo-en-lanzarote-rutas-senalizadas-y-consejos/",
-    altmax: 496, altmin: 296, amb: ["seco"],
+    altmax: 496, altmin: 296, subida: 259, bajada: 214, amb: ["seco"],
     lat: 28.96972, lng: -13.71274
   },
   {
@@ -749,7 +749,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 3.0,
     descripcion: "Circular bien señalizado alrededor del volcán de color rojizo por óxidos de hierro, con la Caldereta adyacente donde se cultivaron cereales. Sale del aparcamiento más cercano al volcán, sin tramo de carretera.",
     enlace: "https://www.otroviajeenlamochila.com/senderismo-lanzarote/",
-    altmax: 369, altmin: 347, amb: [],
+    altmax: 369, altmin: 347, subida: 31, bajada: 28, amb: [],
     lat: 29.00477, lng: -13.68374
   },
   {
@@ -759,7 +759,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.0,
     descripcion: "Vista única desde el interior del cráter de Los Cuervos. Bien conservado, rápido y con vistas panorámicas. Terreno polvoriento y seco.",
     enlace: "https://www.alltrails.com/es/spain/lanzarote/easy",
-    altmax: 370, altmin: 317, amb: ["seco", "mirador"],
+    altmax: 370, altmin: 317, subida: 70, bajada: 59, amb: ["seco", "mirador"],
     lat: 28.99628, lng: -13.68476
   },
   {
@@ -769,7 +769,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 8.4,
     descripcion: "Circular de 8,4 km desde la ermita de María Auxiliadora: Las Grietas, cañones volcánicos estrechos, y la cima de Montaña Blanca.",
     enlace: "https://www.alltrails.com/es/spain/lanzarote/easy",
-    altmax: 525, altmin: 259, amb: ["seco"],
+    altmax: 525, altmin: 259, subida: 470, bajada: 470, amb: ["seco"],
     lat: 28.98722, lng: -13.63914
   },
   {
@@ -779,7 +779,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 3.3,
     descripcion: "Circular de 3 km por el cráter de Montaña Roja en el sur. Vistas a Playa Blanca, Papagayo y Faro Pechiguera. Ruta en sentido antihorario.",
     enlace: "https://www.otroviajeenlamochila.com/senderismo-lanzarote/",
-    altmax: 178, altmin: 58, amb: ["playa", "mirador", "costa"],
+    altmax: 178, altmin: 58, subida: 115, bajada: 118, amb: ["playa", "mirador", "costa"],
     lat: 28.86905, lng: -13.84783
   },
 
@@ -791,7 +791,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 6.1,
     descripcion: "Subida a la Atalaya de Femés (608 m), el techo del macizo de Los Ajaches, desde el pueblo de Femés. Vistas a Playa Blanca, Papagayo y, con buen día, a Fuerteventura.",
     enlace: "https://www.otroviajeenlamochila.com/senderismo-lanzarote/",
-    altmax: 606, altmin: 354, amb: ["playa", "pueblo", "mirador"],
+    altmax: 606, altmin: 354, subida: 259, bajada: 261, amb: ["playa", "pueblo", "mirador"],
     lat: 28.91357, lng: -13.77967
   },
   {
@@ -801,7 +801,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 7.1,
     descripcion: "Por la zona más antigua de Lanzarote: barrancos, playas vírgenes y miradores sobre el macizo. Paisaje semiárido con flora endémica.",
     enlace: "https://www.elviajerofisgon.com/experiencias/guia-de-senderismo-en-lanzarote-rutas-senalizadas-y-consejos/",
-    altmax: 84, altmin: 8, amb: ["seco", "playa", "mirador", "barranco"],
+    altmax: 84, altmin: 8, subida: 259, bajada: 261, amb: ["seco", "playa", "mirador", "barranco"],
     lat: 28.90754, lng: -13.73433
   },
   {
@@ -811,7 +811,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 9.7,
     descripcion: "Bajada desde el acantilado hasta la solitaria Playa del Risco. Vistas a La Graciosa en el descenso. Pendiente considerable, buen calzado.",
     enlace: "https://www.alltrails.com/es/spain/lanzarote/views",
-    altmax: 359, altmin: 2, amb: ["playa", "mirador", "costa"],
+    altmax: 359, altmin: 2, subida: 378, bajada: 382, amb: ["playa", "mirador", "costa"],
     lat: 29.19646, lng: -13.49240
   },
   {
@@ -821,7 +821,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 6.4,
     descripcion: "Paseo costero desde Playa Blanca hasta las calas de Papagayo por acantilados volcánicos. Termina en la cala más espectacular del sur.",
     enlace: "https://www.alltrails.com/es/spain/lanzarote/easy",
-    altmax: 41, altmin: 4, amb: ["seco", "playa", "costa"],
+    altmax: 41, altmin: 4, subida: 102, bajada: 103, amb: ["seco", "playa", "costa"],
     lat: 28.86116, lng: -13.79708
   },
   {
@@ -831,7 +831,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 5.1,
     descripcion: "Ruta en kayak por las cristalinas calas de Papagayo con paradas para snorkel en fondos volcánicos. Una de las mejores experiencias acuáticas.",
     enlace: "https://kayakandwalkinlanzarote.com",
-    altmax: 13, altmin: -2, amb: ["seco", "playa"],
+    altmax: 13, altmin: -2, subida: 27, bajada: 24, amb: ["seco", "playa"],
     lat: 28.85896, lng: -13.80181
   },
 
@@ -843,7 +843,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 11.3,
     descripcion: "Circular costera desde Costa Teguise por Playa de las Cucharas, Los Charcos y Jabilillo. Zona turística con ambiente playero y accesos fáciles.",
     enlace: "https://www.alltrails.com/es/spain/lanzarote/easy",
-    altmax: 29, altmin: 0, amb: ["playa", "charco", "costa"],
+    altmax: 29, altmin: 0, subida: 74, bajada: 74, amb: ["playa", "charco", "costa"],
     lat: 29.00658, lng: -13.48578
   },
   {
@@ -853,7 +853,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 5.7,
     descripcion: "Agradable paseo por la capital: Parque Temático, Playa del Reducto, Castillo de San Gabriel y el encantador Charco de San Ginés.",
     enlace: "https://www.alltrails.com/es/spain/lanzarote/easy",
-    altmax: 21, altmin: 0, amb: ["playa", "charco"],
+    altmax: 21, altmin: 0, subida: 39, bajada: 36, amb: ["playa", "charco"],
     lat: 28.95805, lng: -13.56175
   },
   {
@@ -863,7 +863,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 13.6,
     descripcion: "Sendero costero desde Puerto Calero hasta Puerto del Carmen por el Mirador del Puerto, Barranco Quiquere y Playa Pila de la Barrilla.",
     enlace: "https://www.alltrails.com/es/spain/lanzarote",
-    altmax: 33, altmin: 4, amb: ["playa", "mirador", "barranco", "costa"],
+    altmax: 33, altmin: 4, subida: 96, bajada: 94, amb: ["playa", "mirador", "barranco", "costa"],
     lat: 28.92183, lng: -13.64214
   },
 
@@ -875,7 +875,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 12.0,
     descripcion: "Caminata guiada por los valles del norte de Lanzarote. Paisajes increíbles, fauna endémica y el mercado de Haría al finalizar. Traslados incluidos.",
     enlace: "https://www.lanzarote.com/guia-viaje/excursiones/senderismo/",
-    altmax: 592, altmin: 284, amb: [],
+    altmax: 592, altmin: 284, subida: 347, bajada: 353, amb: [],
     lat: 29.14740, lng: -13.49908
   },
   {
@@ -885,7 +885,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.2,
     descripcion: "Ruta guiada por la cara sur de Lanzarote: volcanes, fauna y vistas espectaculares. Nivel de dificultad 4. 5 horas de recorrido intenso.",
     enlace: "https://www.lanzarote.com/guia-viaje/excursiones/senderismo/",
-    altmax: 177, altmin: 9, amb: ["seco", "mirador", "costa"],
+    altmax: 177, altmin: 9, subida: 170, bajada: 174, amb: ["seco", "mirador", "costa"],
     lat: 29.11608, lng: -13.64003
   },
   {
@@ -895,7 +895,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 4.1,
     descripcion: "Subida al Castillo de Santa Bárbara en lo alto de la Montaña de Guanapay. Vistas panorámicas a Teguise, la antigua capital, y la costa este.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/teguise",
-    altmax: 438, altmin: 310, amb: ["mirador", "costa"],
+    altmax: 438, altmin: 310, subida: 123, bajada: 123, amb: ["mirador", "costa"],
     lat: 29.05916, lng: -13.56012
   },
   {
@@ -905,7 +905,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 12.4,
     descripcion: "Ida y vuelta por la costa volcánica de La Santa hasta el Caletón de las Ánimas, con acantilados y vistas al Atlántico. Tranquilidad total. Se puede alargar hasta Tenésar, pero eso es mucha más vuelta.",
     enlace: "https://www.lanzarote.com/guia-viaje/excursiones/senderismo/",
-    altmax: 58, altmin: 4, amb: ["seco", "mirador", "costa"],
+    altmax: 58, altmin: 4, subida: 159, bajada: 157, amb: ["seco", "mirador", "costa"],
     lat: 29.10644, lng: -13.66791
   },
   {
@@ -915,7 +915,7 @@ var RUTAS = [
     duracion: "Varios días", distancia: 70.9,
     descripcion: "El GR 131 completo de Lanzarote, de Órzola a Playa Blanca: 70,8 km en cinco etapas. Volcanes, malpaíses, viñedos y costas. La gran ruta de largo recorrido de la isla.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/lanzarote",
-    altmax: 620, altmin: 9, amb: ["seco", "playa", "costa"],
+    altmax: 620, altmin: 9, subida: 1552, bajada: 1547, amb: ["seco", "playa", "costa"],
     lat: 29.22333, lng: -13.45243
   },
 
@@ -930,7 +930,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 6.0,
     descripcion: "La ruta más popular de Fuerteventura. Cráter perfectamente dibujado (278 m) con vistas a Lobos, Lanzarote y el Atlántico. Bien señalizada.",
     enlace: "https://www.alltrails.com/es/spain/fuerteventura",
-    altmax: 209, altmin: 86, amb: ["mirador"],
+    altmax: 209, altmin: 86, subida: 162, bajada: 160, amb: ["mirador"],
     lat: 28.68920, lng: -13.93143
   },
   {
@@ -940,7 +940,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 17.9,
     descripcion: "Ascenso al punto más alto de Fuerteventura (807 m) con vistas a Cofete, las playas vírgenes y en días despejados hasta Gran Canaria.",
     enlace: "https://www.alltrails.com/es/spain/fuerteventura",
-    altmax: 800, altmin: 19, amb: ["seco", "playa", "mirador"],
+    altmax: 800, altmin: 19, subida: 895, bajada: 893, amb: ["seco", "playa", "mirador"],
     lat: 28.05434, lng: -14.32283
   },
   {
@@ -950,7 +950,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 11.3,
     descripcion: "Una de las mejores rutas de Fuerteventura. Desde Morro Jable, sube por el Gran Valle y baja a la playa salvaje de Cofete, 12 km de arena virgen. Solo ida: se puede volver por el mismo camino, pero entonces es el doble.",
     enlace: "https://www.komoot.com/es-es/guide/809/rutas-de-senderismo-en-fuerteventura",
-    altmax: 353, altmin: 3, amb: ["seco", "playa"],
+    altmax: 353, altmin: 3, subida: 435, bajada: 430, amb: ["seco", "playa"],
     lat: 28.05081, lng: -14.35969
   },
   {
@@ -959,7 +959,7 @@ var RUTAS = [
     isla: "Fuerteventura", tipo: "Senderismo", dificultad: "Media",
     duracion: "2-4 horas", distancia: 7.8,
     descripcion: "Subida al Morro Janana (672 m), el pico de las antenas del macizo de Betancuria, desde la antigua capital de la isla. Circular con vistas a la llanura de Antigua y al valle de Betancuria.",
-    altmax: 668, altmin: 373, amb: ["mirador"],
+    altmax: 668, altmin: 373, subida: 359, bajada: 359, amb: ["mirador"],
     lat: 28.42572, lng: -14.05695
   },
   {
@@ -969,7 +969,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 5.9,
     descripcion: "Sendero hasta el Arco de las Peñitas por el barranco de Malpaso. Escalar piedras grandes, vegetación idílica y la Ermita de la Peña.",
     enlace: "https://www.alltrails.com/es/spain/fuerteventura",
-    altmax: 248, altmin: 134, amb: ["barranco"],
+    altmax: 248, altmin: 134, subida: 204, bajada: 205, amb: ["barranco"],
     lat: 28.39359, lng: -14.08797
   },
   {
@@ -979,7 +979,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 6.8,
     descripcion: "Ruta patrimonial por el cauce del río Palmas hasta la Ermita de la Virgen de la Peña, patrona de Fuerteventura. Discurre sobre el Complejo Basal, los materiales más antiguos del archipiélago, de hasta unos 180 millones de años.",
     enlace: "https://www.alltrails.com/es/spain/fuerteventura",
-    altmax: 278, altmin: 192, amb: ["barranco"],
+    altmax: 278, altmin: 192, subida: 86, bajada: 88, amb: ["barranco"],
     lat: 28.39385, lng: -14.07246
   },
   {
@@ -989,7 +989,7 @@ var RUTAS = [
     duracion: "Varios días", distancia: 150.7,
     descripcion: "152 km atravesando toda la isla de norte a sur entre volcanes, viento y largas etapas sin sombra. La gran travesía de Fuerteventura.",
     enlace: "https://www.alltrails.com/es/spain/fuerteventura",
-    altmax: 630, altmin: 0, amb: [],
+    altmax: 630, altmin: 0, subida: 2810, bajada: 2806, amb: [],
     lat: 28.73760, lng: -13.82203
   },
   {
@@ -999,7 +999,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 6.0,
     descripcion: "La montaña sagrada de los majos, con grabados podomorfos únicos y Bien de Interés Cultural. Subir exige autorización de Patrimonio Histórico: se visita con guía y en grupos reducidos.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/la-oliva",
-    altmax: 190, altmin: 142, amb: ["mirador"],
+    altmax: 190, altmin: 142, subida: 48, bajada: 48, amb: ["mirador"],
     lat: 28.58648, lng: -13.97950
   },
   {
@@ -1009,7 +1009,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 7.5,
     descripcion: "Circular por el cono volcánico del Malpaís de la Arena rodeado de coladas de lava. Vistas hacia Corralejo y el Atlántico. Flora resistente al clima árido.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/la-oliva",
-    altmax: 405, altmin: 245, amb: ["seco", "mirador"],
+    altmax: 405, altmin: 245, subida: 332, bajada: 332, amb: ["seco", "mirador"],
     lat: 28.62302, lng: -13.91535
   },
   {
@@ -1019,7 +1019,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 6.6,
     descripcion: "Ascenso al volcán de Escanfraga con coladas basálticas y lavas solidificadas. Vistas al norte de la isla y contraste con las extensas llanuras.",
     enlace: "https://sendaecoway.com/blog/rutas-en-fuerteventura-5-mejores-senderismo/",
-    altmax: 522, altmin: 218, amb: ["seco", "mirador"],
+    altmax: 522, altmin: 218, subida: 305, bajada: 319, amb: ["seco", "mirador"],
     lat: 28.6326, lng: -13.89566
   },
   {
@@ -1029,7 +1029,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 6.1,
     descripcion: "Ruta costera a las cuevas marinas de Ajuy y los acantilados de Caleta Negra. Aquí afloran los materiales más antiguos de Canarias: corteza oceánica del Complejo Basal, con basaltos en pillow lavas de unos 180 millones de años, visibles a pie de playa.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/pajara",
-    altmax: 51, altmin: 9, amb: ["seco", "playa", "costa"],
+    altmax: 51, altmin: 9, subida: 131, bajada: 133, amb: ["seco", "playa", "costa"],
     lat: 28.39917, lng: -14.15458
   },
   {
@@ -1039,7 +1039,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 7.0,
     descripcion: "Sede del Mundial de Windsurf y Kitesurf. Laguna con aguas tranquilas y viento constante. Uno de los mejores spots de estos deportes en el mundo.",
     enlace: "https://profuerte.com",
-    altmax: 0, altmin: -130, amb: [],
+    altmax: 0, altmin: -130, subida: 206, bajada: 232, amb: [],
     lat: 28.12643, lng: -14.25066
   },
   {
@@ -1049,7 +1049,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 12.1,
     descripcion: "Sendero por las grandes dunas blancas del norte junto al Parque Natural de Corralejo. Paisaje desértico con vistas a Lobos y Lanzarote.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/la-oliva",
-    altmax: 31, altmin: -24, amb: ["seco", "mirador"],
+    altmax: 31, altmin: -24, subida: 240, bajada: 231, amb: ["seco", "mirador"],
     lat: 28.72618, lng: -13.84964
   },
   {
@@ -1059,7 +1059,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 27.0,
     descripcion: "Paseo costero por el sur entre playas tranquilas y acantilados de colores ocres. Zona alejada del turismo masivo con vistas al océano Atlántico.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/tuineje",
-    altmax: 57, altmin: 4, amb: ["playa", "mirador", "costa"],
+    altmax: 57, altmin: 4, subida: 386, bajada: 377, amb: ["playa", "mirador", "costa"],
     lat: 28.21333, lng: -14.02282
   },
   {
@@ -1069,7 +1069,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 9.3,
     descripcion: "Ruta hasta la Playa de Los Molinos con la Cueva Herminia visible solo en bajamar. Paisaje volcánico y tranquilidad absoluta en el noroeste.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/la-oliva",
-    altmax: 68, altmin: 10, amb: ["seco", "playa"],
+    altmax: 68, altmin: 10, subida: 116, bajada: 113, amb: ["seco", "playa"],
     lat: 28.54258, lng: -14.06315
   },
   {
@@ -1080,7 +1080,7 @@ var RUTAS = [
     descripcion: "Circular completa por Lobos: La Caldera, El Puertito, Faro Martiño y Playa de La Concha. Requiere permiso gratuito y ferry desde Corralejo.",
     enlace: "https://www.alltrails.com/es/spain/fuerteventura",
     permiso: true,
-    altmax: 98, altmin: 5, amb: ["playa", "costa"],
+    altmax: 98, altmin: 5, subida: 107, bajada: 104, amb: ["playa", "costa"],
     lat: 28.73675, lng: -13.82243
   },
 
@@ -1093,7 +1093,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.5,
     descripcion: "Ruta por el malpaís de lava del norte de Fuerteventura, formado por la alineación volcánica de Bayuyo hace decenas de miles de años. Vistas a Lanzarote, Lobos y el Atlántico desde los conos.",
     enlace: "https://www.alltrails.com/es/spain/fuerteventura",
-    altmax: 263, altmin: 88, amb: ["seco", "mirador"],
+    altmax: 263, altmin: 88, subida: 374, bajada: 377, amb: ["seco", "mirador"],
     lat: 28.72243, lng: -13.88987
   },
   {
@@ -1103,7 +1103,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 13.4,
     descripcion: "Circular por los barrancos del centro de la isla con 268 m de desnivel. Paisaje variado entre malpaíses, barrancos y llanuras volcánicas poco frecuentadas.",
     enlace: "https://www.senderosbtt.com/rutas-gps/rutas-de-senderismo/rutas-de-senderismo-en-fuerteventura/",
-    altmax: 344, altmin: -7, amb: ["seco", "barranco"],
+    altmax: 344, altmin: -7, subida: 535, bajada: 541, amb: ["seco", "barranco"],
     lat: 28.49487, lng: -13.86254
   },
   {
@@ -1113,7 +1113,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 8.6,
     descripcion: "Ruta con vistas panorámicas desde el Balcón de La Asomada. Paisaje desértico árido con vistas al Atlántico. Sendero poco frecuentado ideal para la tranquilidad.",
     enlace: "https://www.alltrails.com/es/spain/fuerteventura",
-    altmax: 226, altmin: 67, amb: ["seco", "mirador"],
+    altmax: 226, altmin: 67, subida: 169, bajada: 174, amb: ["seco", "mirador"],
     lat: 28.49849, lng: -13.87920
   },
   {
@@ -1123,7 +1123,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 23.5,
     descripcion: "Una de las rutas más largas y exigentes del centro de Fuerteventura con 520 m de desnivel. Atraviesa paisajes volcánicos remotos con gran sensación de aislamiento.",
     enlace: "https://www.senderosbtt.com/rutas-gps/rutas-de-senderismo/rutas-de-senderismo-en-fuerteventura/",
-    altmax: 480, altmin: 161, amb: ["seco"],
+    altmax: 480, altmin: 161, subida: 579, bajada: 580, amb: ["seco"],
     lat: 28.53160, lng: -13.93595
   },
   {
@@ -1133,7 +1133,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 14.3,
     descripcion: "Circular técnica no apta para vértigo por Atalayeja Grande, Morro del Rinconcillo y la Playa Barlovento. Ruinas guanchas y vistas al Atlántico sur.",
     enlace: "https://www.alltrails.com/es/spain/fuerteventura/hard",
-    altmax: 44, altmin: 2, amb: ["playa", "mirador"],
+    altmax: 44, altmin: 2, subida: 288, bajada: 263, amb: ["playa", "mirador"],
     lat: 28.11240, lng: -14.26529
   },
   {
@@ -1143,7 +1143,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 18.3,
     descripcion: "Larga circular desde Tindaya pasando por Vallebrón y Tefía. Montaña de Tindaya, Ermita de San Juan, Montaña de la Muda y vistas al norte de la isla.",
     enlace: "https://www.alltrails.com/es/spain/fuerteventura",
-    altmax: 500, altmin: 167, amb: ["mirador"],
+    altmax: 500, altmin: 167, subida: 462, bajada: 464, amb: ["mirador"],
     lat: 28.55933, lng: -13.95942
   },
   {
@@ -1153,7 +1153,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 9.4,
     descripcion: "Circular con subibajas constantes y vistas a la costa este. Paisaje volcánico rojizo, playas poco frecuentadas y la sensación de explorar el sur más tranquilo.",
     enlace: "https://www.alltrails.com/es/spain/fuerteventura",
-    altmax: 159, altmin: 4, amb: ["seco", "playa", "mirador", "costa"],
+    altmax: 159, altmin: 4, subida: 390, bajada: 393, amb: ["seco", "playa", "mirador", "costa"],
     lat: 28.22777, lng: -13.99255
   },
   {
@@ -1163,7 +1163,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 15.5,
     descripcion: "Circular por el arenal de la Playa de Sotavento en Costa Calma. Laguna natural, dunas y el entorno donde se celebran los mundiales de kitesurf y windsurf.",
     enlace: "https://www.alltrails.com/es/spain/fuerteventura/easy",
-    altmax: 52, altmin: 2, amb: ["seco", "playa", "costa"],
+    altmax: 52, altmin: 2, subida: 212, bajada: 210, amb: ["seco", "playa", "costa"],
     lat: 28.09043, lng: -14.28368
   },
   {
@@ -1173,7 +1173,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 10.0,
     descripcion: "Paseo junto a las antiguas salinas del Carmen en el este de la isla. Museo de la Sal y paisaje costero único con aves limícolas en las balsas salineras.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/fuerteventura",
-    altmax: 11, altmin: 0, amb: ["costa"],
+    altmax: 11, altmin: 0, subida: 16, bajada: 17, amb: ["costa"],
     lat: 28.39567, lng: -13.85571
   },
   {
@@ -1183,7 +1183,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 26.6,
     descripcion: "Ruta costera desde Corralejo por el GR-131 junto a las Dunas del Parque Natural, con vistas a Lobos y Lanzarote. Sendero de arena bien marcado.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/corralejo",
-    altmax: 25, altmin: 1, amb: ["seco", "mirador", "costa"],
+    altmax: 25, altmin: 1, subida: 89, bajada: 74, amb: ["seco", "mirador", "costa"],
     lat: 28.74077, lng: -13.87094
   },
   {
@@ -1193,7 +1193,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 6.0,
     descripcion: "Ruta circular desde La Oliva hasta la Montaña de Cardones. Paisaje semidesértico poco frecuentado con vistas a los pueblos blancos del norte.",
     enlace: "https://www.alltrails.com/es/spain/fuerteventura/easy",
-    altmax: 538, altmin: 240, amb: ["pueblo", "mirador"],
+    altmax: 538, altmin: 240, subida: 367, bajada: 374, amb: ["pueblo", "mirador"],
     lat: 28.63272, lng: -13.89578
   },
   {
@@ -1203,7 +1203,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 13.7,
     descripcion: "Circular desde Betancuria, la antigua capital, subiendo al Morro Janana y bajando a la Vega de Río Palmas por el barranco. Agua, palmeras y la Ermita de la Peña.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/betancuria",
-    altmax: 668, altmin: 276, amb: ["barranco"],
+    altmax: 668, altmin: 276, subida: 490, bajada: 491, amb: ["barranco"],
     lat: 28.42289, lng: -14.05779
   },
   {
@@ -1223,7 +1223,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 14.4,
     descripcion: "Sendero GR-131/SL-FV11 técnico con tramos de mucho desnivel hasta la Playa Barlovento. No apta para vértigo. Paisaje salvaje del Parque Natural de Jandía.",
     enlace: "https://www.alltrails.com/es/spain/fuerteventura/hard",
-    altmax: 247, altmin: 3, amb: ["playa", "barranco"],
+    altmax: 247, altmin: 3, subida: 374, bajada: 370, amb: ["playa", "barranco"],
     lat: 28.12713, lng: -14.28701
   },
 
@@ -1238,7 +1238,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 24.1,
     descripcion: "La travesía clásica de La Palma: 23,7 km por la dorsal de Cumbre Vieja desde el Refugio de El Pilar hasta el Faro de Fuencaliente, pasando por el Hoyo Negro, los volcanes de Fuencaliente y las Salinas. 2.195 m de bajada.",
     enlace: "https://www.senderosdelapalma.es/?p=17206",
-    altmax: 1922, altmin: 14, amb: ["costa"],
+    altmax: 1922, altmin: 14, subida: 630, bajada: 2074, amb: ["costa"],
     lat: 28.61372, lng: -17.83625
   },
   {
@@ -1248,7 +1248,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 9.0,
     descripcion: "Bajada de 8,2 km desde Los Canarios hasta el Faro de Fuencaliente por el tramo final del GR 131. Pasa junto al cráter del volcán de San Antonio, el Teneguía y las Salinas, y acaba en el mar.",
     enlace: "https://www.senderosdelapalma.es/",
-    altmax: 709, altmin: 8, amb: ["costa"],
+    altmax: 709, altmin: 8, subida: 18, bajada: 712, amb: ["costa"],
     lat: 28.49332, lng: -17.84317
   },
   {
@@ -1258,7 +1258,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 7.1,
     descripcion: "Circular por el entorno del cono del Tajogaite, el volcán que entró en erupción en 2021 y cambió el mapa del valle de Aridane. Lapilli, coladas recientes y la silueta del cono, con el Teide asomando al fondo en días claros.",
     enlace: "https://visitlapalma.es/senderos-la-palma/",
-    altmax: 1269, altmin: 1020, amb: ["seco"],
+    altmax: 1269, altmin: 1020, subida: 288, bajada: 289, amb: ["seco"],
     lat: 28.62265, lng: -17.84260
   },
   {
@@ -1269,7 +1269,7 @@ var RUTAS = [
     descripcion: "Descenso desde Los Brecitos (taxi 4x4) por el Parque Nacional hasta la Cascada de Colores y el Barranco de las Angustias. Espectacular.",
     enlace: "https://guiaislascanarias.com/la-palma/rutas-senderos-la-palma/",
     permiso: true,
-    altmax: 1130, altmin: 231, amb: ["barranco", "agua"],
+    altmax: 1130, altmin: 231, subida: 423, bajada: 1264, amb: ["barranco", "agua"],
     lat: 28.71166, lng: -17.90065
   },
   {
@@ -1289,7 +1289,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 17.0,
     descripcion: "Más de 2.400 m de ascenso continuo desde el mar hasta la cima de La Palma (2.426 m). Una de las rutas más duras de todo el archipiélago.",
     enlace: "https://visitlapalma.es/senderos-la-palma/",
-    altmax: 2417, altmin: 6, amb: ["playa"],
+    altmax: 2417, altmin: 6, subida: 2509, bajada: 98, amb: ["playa"],
     lat: 28.65184, lng: -17.94763
   },
   {
@@ -1299,7 +1299,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 9.6,
     descripcion: "Tramo del GR 131 por la cumbre (2.426 m) entre observatorios. Desde el Pico de la Cruz al Roque, con vistas a todas las islas del archipiélago.",
     enlace: "https://guiaislascanarias.com/la-palma/rutas-senderos-la-palma/",
-    altmax: 2416, altmin: 2265, amb: ["mirador"],
+    altmax: 2416, altmin: 2265, subida: 522, bajada: 520, amb: ["mirador"],
     lat: 28.75423, lng: -17.85323
   },
   {
@@ -1320,7 +1320,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 8.4,
     descripcion: "Circular por los picos del sur de la cumbre. Bosques de pinos y matorrales, vistas a Tenerife y La Gomera. Mejor en sentido antihorario.",
     enlace: "https://www.alltrails.com/es/spain/la-palma",
-    altmax: 2228, altmin: 1898, amb: ["verde", "mirador"],
+    altmax: 2228, altmin: 1898, subida: 402, bajada: 404, amb: ["verde", "mirador"],
     lat: 28.73338, lng: -17.82255
   },
   {
@@ -1331,7 +1331,7 @@ var RUTAS = [
     descripcion: "Travesía completa del Parque Nacional. Barrancos, cascadas, paredes de 2.000 m y uno de los paisajes más impresionantes de Canarias.",
     enlace: "https://visitlapalma.es/senderos-la-palma/",
     permiso: true,
-    altmax: 1130, altmin: 232, amb: ["barranco", "agua"],
+    altmax: 1130, altmin: 232, subida: 434, bajada: 1277, amb: ["barranco", "agua"],
     lat: 28.71181, lng: -17.90071
   },
   {
@@ -1341,7 +1341,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 8.7,
     descripcion: "Circular por los volcanes de Fuencaliente: el cráter del San Antonio, los Llanos del Azufre y el Teneguía, el que entró en erupción en 1971, con el mar y las salinas al fondo.",
     enlace: "https://visitlapalma.es/senderos-la-palma/",
-    altmax: 645, altmin: 381, amb: ["seco"],
+    altmax: 645, altmin: 381, subida: 323, bajada: 323, amb: ["seco"],
     lat: 28.49202, lng: -17.85591
   },
   {
@@ -1351,7 +1351,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 12.9,
     descripcion: "Sendero panorámico por las medianías del este conectando los pinares. Vistas al Atlántico y a los valles. Flora endémica de medianías.",
     enlace: "https://visitlapalma.es/senderos-la-palma/",
-    altmax: 1363, altmin: 499, amb: ["verde", "mirador"],
+    altmax: 1363, altmin: 499, subida: 896, bajada: 893, amb: ["verde", "mirador"],
     lat: 28.60599, lng: -17.78027
   },
 
@@ -1364,7 +1364,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 8.2,
     descripcion: "Sendero por el bosque más húmedo del noreste de La Palma. Laurisilva densa, helechos gigantes y el sonido constante del agua en el barranco de La Galga.",
     enlace: "https://www.alltrails.com/es/spain/la-palma",
-    altmax: 780, altmin: 350, amb: ["verde", "barranco"],
+    altmax: 780, altmin: 350, subida: 613, bajada: 644, amb: ["verde", "barranco"],
     lat: 28.76628, lng: -17.77174
   },
   {
@@ -1374,7 +1374,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 6.8,
     descripcion: "Ascenso al Pico Birigoyo (1.800 m) desde el Refugio del Pilar por el GR 131. Vistas a la Ruta de los Volcanes y a la Caldera de Taburiente desde la cima.",
     enlace: "https://www.alltrails.com/es/spain/la-palma",
-    altmax: 1796, altmin: 1460, amb: ["mirador"],
+    altmax: 1796, altmin: 1460, subida: 388, bajada: 370, amb: ["mirador"],
     lat: 28.61383, lng: -17.83625
   },
   {
@@ -1384,7 +1384,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 8.8,
     descripcion: "Ruta panorámica desde el Mirador de La Cumbrecita al borde de la Caldera de Taburiente. Vistas aéreas al interior del parque. Requiere reserva de aparcamiento.",
     enlace: "https://visitlapalma.es/senderos-la-palma/",
-    altmax: 1308, altmin: 802, amb: ["mirador"],
+    altmax: 1308, altmin: 802, subida: 53, bajada: 549, amb: ["mirador"],
     lat: 28.69764, lng: -17.85691
   },
   {
@@ -1394,7 +1394,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 2.9,
     descripcion: "Paseo corto hasta las piscinas naturales volcánicas de Charco Azul en el norte. Agua turquesa y tranquilidad absoluta rodeada de acantilados de lava.",
     enlace: "https://visitlapalma.es/senderos-la-palma/",
-    altmax: 55, altmin: 14, amb: ["seco", "charco", "costa"],
+    altmax: 55, altmin: 14, subida: 57, bajada: 60, amb: ["seco", "charco", "costa"],
     lat: 28.79912, lng: -17.75992
   },
   {
@@ -1404,7 +1404,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 25.6,
     descripcion: "Descenso por el cauce del Barranco de Las Angustias, salida de la Caldera de Taburiente. Cruzar el río varias veces sobre piedras. Tramo final muy exigente.",
     enlace: "https://guiaislascanarias.com/la-palma/rutas-senderos-la-palma/",
-    altmax: 458, altmin: 12, amb: ["barranco"],
+    altmax: 458, altmin: 12, subida: 1016, bajada: 1010, amb: ["barranco"],
     lat: 28.64993, lng: -17.94560
   },
   {
@@ -1414,7 +1414,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 7.6,
     descripcion: "Circular bien marcada por los picos del sur de la cumbre. Bosques de pinos, chovas piquirrojas y vistas a Tenerife y La Gomera en días despejados.",
     enlace: "https://www.alltrails.com/es/spain/la-palma",
-    altmax: 2222, altmin: 1898, amb: ["verde", "mirador"],
+    altmax: 2222, altmin: 1898, subida: 424, bajada: 388, amb: ["verde", "mirador"],
     lat: 28.73313, lng: -17.82216
   },
   {
@@ -1424,7 +1424,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 9.1,
     descripcion: "Costa norte salvaje entre barrancos, acantilados y caseríos remotos. Gran sensación de aislamiento. Hacer solo ida y volver en guagua desde Gallegos.",
     enlace: "https://www.s-cape.es/blog/la-palma-rutas-senderismo",
-    altmax: 482, altmin: 62, amb: ["pueblo", "barranco", "costa"],
+    altmax: 482, altmin: 62, subida: 716, bajada: 722, amb: ["pueblo", "barranco", "costa"],
     lat: 28.83188, lng: -17.87636
   },
   {
@@ -1434,7 +1434,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 26.2,
     descripcion: "Tramo central del GR 131 de La Palma, del Roque de los Muchachos al Refugio de El Pilar, pasando por el Pico de la Nieve y el Paso del Reventón. Cornisas con vistas espectaculares. No apta para vértigo. Llevar abrigo.",
     enlace: "https://www.s-cape.es/blog/la-palma-rutas-senderismo",
-    altmax: 2415, altmin: 1363, amb: ["mirador"],
+    altmax: 2415, altmin: 1363, subida: 818, bajada: 1771, amb: ["mirador"],
     lat: 28.75445, lng: -17.88504
   },
   {
@@ -1464,7 +1464,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 13.6,
     descripcion: "Paseo hasta la Playa de Puntalarga, pequeña bahía de arena negra volcánica en Fuencaliente. Aguas tranquilas perfectas para baño. Junto al Volcán de San Antonio.",
     enlace: "https://visitlapalma.es/senderos-la-palma/",
-    altmax: 641, altmin: 20, amb: ["seco", "playa"],
+    altmax: 641, altmin: 20, subida: 649, bajada: 646, amb: ["seco", "playa"],
     lat: 28.48775, lng: -17.84794
   },
   {
@@ -1474,7 +1474,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 9.8,
     descripcion: "Tramo central de la Ruta de los Volcanes con el imponente Cráter del Hoyo Negro. Colores negros y rojizos, lava solidificada y el silencio de los volcanes.",
     enlace: "https://www.alltrails.com/es/spain/la-palma",
-    altmax: 1898, altmin: 1468, amb: ["seco"],
+    altmax: 1898, altmin: 1468, subida: 476, bajada: 481, amb: ["seco"],
     lat: 28.61274, lng: -17.83595
   },
   {
@@ -1484,7 +1484,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 11.2,
     descripcion: "Ruta por los barrancos del Valle de Aridane con vistas a las coladas del Tajogaite 2021. Plataneras, senderos históricos y paisaje en regeneración volcánica.",
     enlace: "https://visitlapalma.es/senderos-la-palma/",
-    altmax: 631, altmin: 336, amb: ["seco", "mirador", "barranco"],
+    altmax: 631, altmin: 336, subida: 348, bajada: 78, amb: ["seco", "mirador", "barranco"],
     lat: 28.66115, lng: -17.91880
   },
   {
@@ -1494,7 +1494,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.9,
     descripcion: "Circular por el norte de La Palma entre plataneras, barrancos y el contraste entre vegetación exuberante y acantilados costeros. Sendero poco frecuentado.",
     enlace: "https://visitlapalma.es/senderos-la-palma/",
-    altmax: 988, altmin: 397, amb: ["barranco", "costa"],
+    altmax: 988, altmin: 397, subida: 634, bajada: 634, amb: ["barranco", "costa"],
     lat: 28.72439, lng: -17.75099
   },
   {
@@ -1504,7 +1504,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 4.5,
     descripcion: "Sendero con tramos junto a cornisas del borde de la Caldera de Taburiente hasta el Mirador de Los Roques. Precaución en este tramo por el acantilado.",
     enlace: "https://visitlapalma.es/senderos-la-palma/",
-    altmax: 1308, altmin: 1229, amb: ["mirador", "costa"],
+    altmax: 1308, altmin: 1229, subida: 174, bajada: 173, amb: ["mirador", "costa"],
     lat: 28.69732, lng: -17.85692
   },
   {
@@ -1514,7 +1514,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.3,
     descripcion: "Costa norte salvaje de La Palma desde Barlovento. Acantilados, cuevas marinas y el paisaje atlántico más bravo de la isla. Poco señalizado, descargar mapa GPS.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/la-palma",
-    altmax: 598, altmin: 62, amb: ["costa"],
+    altmax: 598, altmin: 62, subida: 572, bajada: 724, amb: ["costa"],
     lat: 28.82620, lng: -17.80605
   },
 
@@ -1529,7 +1529,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 9.9,
     descripcion: "Cima del Parque Nacional (1.487 m) entre laurisilva: un bosque relicto, superviviente de los que cubrían el Mediterráneo hace millones de años. En días claros se ven todas las islas occidentales.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/alajeró",
-    altmax: 1476, altmin: 1162, amb: ["verde", "mirador"],
+    altmax: 1476, altmin: 1162, subida: 359, bajada: 357, amb: ["verde", "mirador"],
     lat: 28.12596, lng: -17.25816
   },
   {
@@ -1539,7 +1539,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 19.9,
     descripcion: "Atraviesa el Parque Nacional de Garajonay y los barrancos más encajados de La Gomera. Jornada exigente por la joya verde del archipiélago, con la cumbre casi siempre entre niebla.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/san-sebastian-de-la-gomera",
-    altmax: 1316, altmin: 173, amb: ["verde", "barranco"],
+    altmax: 1316, altmin: 173, subida: 578, bajada: 1717, amb: ["verde", "barranco"],
     lat: 28.09912, lng: -17.25506
   },
   {
@@ -1549,7 +1549,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 9.1,
     descripcion: "Circular por la laurisilva del Monte del Agua, en el Parque Rural de Teno, saliendo de Las Portelas. Bosque de niebla, helechos y laureles en uno de los rincones más húmedos de Tenerife.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/vallehermoso",
-    altmax: 1106, altmin: 694, amb: ["verde"],
+    altmax: 1106, altmin: 694, subida: 452, bajada: 449, amb: ["verde"],
     lat: 28.32661, lng: -16.84557
   },
   {
@@ -1559,7 +1559,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 14.2,
     descripcion: "Descenso por el barranco más encajado y de mayor desarrollo de La Gomera, con paredes que superan los 800 m, hasta las playas de Valle Gran Rey. Roca vertical, palmeras y bancales a media ladera.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/valle-gran-rey",
-    altmax: 767, altmin: 4, amb: ["verde", "playa", "barranco"],
+    altmax: 767, altmin: 4, subida: 848, bajada: 848, amb: ["verde", "playa", "barranco"],
     lat: 28.08897, lng: -17.33897
   },
   {
@@ -1569,7 +1569,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.9,
     descripcion: "Ascenso hasta la formación basáltica que domina Vallehermoso. Vistas al norte de La Gomera y al océano Atlántico desde el roque.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/vallehermoso",
-    altmax: 763, altmin: 179, amb: ["verde", "mirador"],
+    altmax: 763, altmin: 179, subida: 704, bajada: 706, amb: ["verde", "mirador"],
     lat: 28.16416, lng: -17.26230
   },
   {
@@ -1589,7 +1589,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 12.8,
     descripcion: "Bajada de 12,8 km por el corazón de La Gomera, del Mirador de los Roques a Playa de Santiago, pasando junto al Roque de Agando.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/alajeró",
-    altmax: 1117, altmin: 3, amb: ["verde", "playa", "mirador", "barranco"],
+    altmax: 1117, altmin: 3, subida: 52, bajada: 1160, amb: ["verde", "playa", "mirador", "barranco"],
     lat: 28.10916, lng: -17.21457
   },
   {
@@ -1599,7 +1599,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 9.2,
     descripcion: "Ruta en kayak por la costa sur de La Gomera con acantilados, cuevas marinas y aguas cristalinas. Fauna marina abundante.",
     enlace: "https://adventurecapital.es",
-    altmax: 32, altmin: -5, amb: ["verde", "costa"],
+    altmax: 32, altmin: -5, subida: 218, bajada: 229, amb: ["verde", "costa"],
     lat: 28.02623, lng: -17.19757
   },
 
@@ -1612,7 +1612,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 6.0,
     descripcion: "El paraje de Las Creces por el bosque de laurisilva más pristino. Los vecinos venían a recolectar leña. Atmósfera de niebla, musgos y árboles centenarios.",
     enlace: "https://www.alltrails.com/es/spain/la-gomera",
-    altmax: 1108, altmin: 992, amb: ["verde"],
+    altmax: 1108, altmin: 992, subida: 153, bajada: 157, amb: ["verde"],
     lat: 28.14319, lng: -17.28545
   },
   {
@@ -1622,7 +1622,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 9.1,
     descripcion: "Paseo fácil por fayal-brezal y laurisilva desde el área recreativa del Raso de la Bruma. Ideal para familias. Árboles cubiertos de musgo y helechos gigantes.",
     enlace: "https://trotandomundos.com/los-mejores-senderos-de-la-gomera/",
-    altmax: 1108, altmin: 980, amb: ["verde"],
+    altmax: 1108, altmin: 980, subida: 269, bajada: 272, amb: ["verde"],
     lat: 28.14319, lng: -17.28545
   },
   {
@@ -1632,7 +1632,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 3.1,
     descripcion: "Sendero corto por fayal-brezal en la vertiente sur de Garajonay. Canal histórico de agua en el fondo del barranco. Complemento perfecto al Raso de la Bruma.",
     enlace: "https://trotandomundos.com/los-mejores-senderos-de-la-gomera/",
-    altmax: 1081, altmin: 980, amb: ["verde", "barranco"],
+    altmax: 1081, altmin: 980, subida: 99, bajada: 97, amb: ["verde", "barranco"],
     lat: 28.15036, lng: -17.29624
   },
   {
@@ -1642,7 +1642,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.4,
     descripcion: "Camino Natural de la Costa desde Alajeró hasta Playa de Santiago. Barrancos, acantilados y caseríos históricos. El sur más salvaje de La Gomera.",
     enlace: "https://trotandomundos.com/los-mejores-senderos-de-la-gomera/",
-    altmax: 841, altmin: 2, amb: ["verde", "playa", "pueblo", "mirador", "barranco", "costa"],
+    altmax: 841, altmin: 2, subida: 34, bajada: 872, amb: ["verde", "playa", "pueblo", "mirador", "barranco", "costa"],
     lat: 28.06410, lng: -17.23915
   },
   {
@@ -1652,7 +1652,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 3.2,
     descripcion: "Descenso técnico por el Barranco de Arure con trepadas y saltos entre piedras. El paisaje cambia de palmeras a laurisilva húmeda. Requiere buen calzado.",
     enlace: "https://www.alltrails.com/es/spain/la-gomera/short",
-    altmax: 357, altmin: 168, amb: ["verde", "barranco"],
+    altmax: 357, altmin: 168, subida: 168, bajada: 183, amb: ["verde", "barranco"],
     lat: 28.10625, lng: -17.32669
   },
   {
@@ -1662,7 +1662,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.4,
     descripcion: "Desde Imada (1.200 m) se baja al Barranco de Guarimiar entre bancales de piedra seca y laderas escarpadas, un ejemplo vivo de la arquitectura rural gomera.",
     enlace: "https://www.alltrails.com/es/spain/la-gomera",
-    altmax: 1002, altmin: 360, amb: ["verde", "barranco"],
+    altmax: 1002, altmin: 360, subida: 791, bajada: 838, amb: ["verde", "barranco"],
     lat: 28.08733, lng: -17.24072
   },
   {
@@ -1672,7 +1672,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 3.7,
     descripcion: "Corto paseo hasta el mirador del Roque Agando, el monolito basáltico más famoso de La Gomera. Vistas al sur de la isla y al barranco de Santiago.",
     enlace: "https://www.alltrails.com/es/spain/la-gomera",
-    altmax: 1148, altmin: 935, amb: ["verde", "mirador", "barranco"],
+    altmax: 1148, altmin: 935, subida: 105, bajada: 266, amb: ["verde", "mirador", "barranco"],
     lat: 28.10990, lng: -17.21423
   },
   {
@@ -1682,7 +1682,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 14.7,
     descripcion: "Circular completa por el corazón del Parque Nacional. Pajarito, Contadero, Mimbreras, Cedro, Reventón Oscuro y Tajaqué. La ruta más completa del parque.",
     enlace: "https://trotandomundos.com/los-mejores-senderos-de-la-gomera/",
-    altmax: 1478, altmin: 835, amb: ["verde"],
+    altmax: 1478, altmin: 835, subida: 718, bajada: 717, amb: ["verde"],
     lat: 28.10841, lng: -17.24197
   },
   {
@@ -1692,7 +1692,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 4.1,
     descripcion: "Ascenso al Alto de Garajonay desde Igualero por el GR 131 y el Camino de El Contadero. Vistas a La Palma, Tenerife y El Hierro desde la cima.",
     enlace: "https://www.alltrails.com/es/spain/la-gomera",
-    altmax: 1471, altmin: 1315, amb: ["verde", "mirador"],
+    altmax: 1471, altmin: 1315, subida: 158, bajada: 161, amb: ["verde", "mirador"],
     lat: 28.10207, lng: -17.25135
   },
   {
@@ -1702,7 +1702,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.9,
     descripcion: "Circular por los alrededores de Vallehermoso. Escaleras seminaturales talladas en roca, embalse de la Encantaderos y vegetación que invade los senderos.",
     enlace: "https://www.alltrails.com/es/spain/la-gomera",
-    altmax: 422, altmin: 10, amb: ["verde"],
+    altmax: 422, altmin: 10, subida: 669, bajada: 661, amb: ["verde"],
     lat: 28.20263, lng: -17.25321
   },
   {
@@ -1712,7 +1712,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 23.9,
     descripcion: "Ruta costera desde Playa de Santiago hacia el este. Acantilados volcánicos, playas de arena negra y el contraste árido del sur de la isla.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/la-gomera",
-    altmax: 518, altmin: 2, amb: ["verde", "seco", "playa", "costa"],
+    altmax: 518, altmin: 2, subida: 1151, bajada: 1144, amb: ["verde", "seco", "playa", "costa"],
     lat: 28.02858, lng: -17.19701
   },
   {
@@ -1722,7 +1722,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 17.6,
     descripcion: "Ascenso desde la capital San Sebastián hasta el Parque Nacional de Garajonay por caminos históricos. Aldeas, bancales y bosques en el camino a las nubes.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/san-sebastian-de-la-gomera",
-    altmax: 1478, altmin: 6, amb: ["verde", "pueblo"],
+    altmax: 1478, altmin: 6, subida: 1737, bajada: 266, amb: ["verde", "pueblo"],
     lat: 28.09126, lng: -17.11375
   },
   {
@@ -1743,7 +1743,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 8.3,
     descripcion: "Circular por la laurisilva en el corazón de Garajonay. El Chorro del Cedro es un salto de unos 150 m que mana todo el año y alimenta las presas de Hermigua: está considerado el mayor de Canarias con caudal permanente.",
     enlace: "https://www.alltrails.com/es/spain/la-gomera",
-    altmax: 990, altmin: 504, amb: ["verde"],
+    altmax: 990, altmin: 504, subida: 545, bajada: 501, amb: ["verde"],
     lat: 28.13926, lng: -17.20049
   },
   {
@@ -1753,7 +1753,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.0,
     descripcion: "Desde Chipude con vistas a La Fortaleza, bajada por La Matanza y El Cercado hasta el Barranco de Argaga y las playas de Valle Gran Rey.",
     enlace: "https://www.s-cape.es/blog/la-gomera-rutas-senderismo",
-    altmax: 1082, altmin: 2, amb: ["verde", "playa", "mirador", "barranco"],
+    altmax: 1082, altmin: 2, subida: 51, bajada: 1130, amb: ["verde", "playa", "mirador", "barranco"],
     lat: 28.10998, lng: -17.28183
   },
   {
@@ -1763,7 +1763,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 18.8,
     descripcion: "Conecta dos de los pueblos más bonitos del norte atravesando el Parque Nacional de Garajonay. Desnivel de 600 m, laurisilva densa y vistas al norte de la isla.",
     enlace: "https://www.s-cape.es/blog/la-gomera-rutas-senderismo",
-    altmax: 789, altmin: 6, amb: ["verde", "pueblo", "mirador"],
+    altmax: 789, altmin: 6, subida: 987, bajada: 1068, amb: ["verde", "pueblo", "mirador"],
     lat: 28.17855, lng: -17.26569
   },
   {
@@ -1773,7 +1773,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.4,
     descripcion: "Tramo del GR 131 por el norte de La Gomera con bajada por escaleras naturales talladas en la roca. Vistas a la Presa de la Encantadora y al océano.",
     enlace: "https://es.wikiloc.com/rutas-senderismo/la-gomera-gr-131-las-hayas-vallehermoso-21492518",
-    altmax: 1076, altmin: 179, amb: ["verde", "pueblo", "mirador"],
+    altmax: 1076, altmin: 179, subida: 249, bajada: 1076, amb: ["verde", "pueblo", "mirador"],
     lat: 28.12930, lng: -17.29275
   },
 
@@ -1788,7 +1788,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 12.9,
     descripcion: "Camino histórico de las mudadas estacionales entre El Golfo y la cumbre de El Hierro: unos 1.000 m de desnivel en los 4 km del tramo empinado, dentro de una circular más larga por el Mirador de Jinama.",
     enlace: "https://www.spain.info/es/descubrir-espana/canarias-rutas-senderismo/",
-    altmax: 1356, altmin: 353, amb: ["mirador"],
+    altmax: 1356, altmin: 353, subida: 1208, bajada: 1207, amb: ["mirador"],
     lat: 27.75498, lng: -18.00195
   },
   {
@@ -1798,7 +1798,7 @@ var RUTAS = [
     duracion: "Varios días", distancia: 38.3,
     descripcion: "Travesía que cruza la isla más pequeña y sostenible de Canarias. Bosques de sabinas milenarias, volcanes y costa salvaje impresionante.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/valverde",
-    altmax: 1492, altmin: 15, amb: ["verde", "costa"],
+    altmax: 1492, altmin: 15, subida: 1583, bajada: 1482, amb: ["verde", "costa"],
     lat: 27.82522, lng: -17.89616
   },
   {
@@ -1808,7 +1808,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.8,
     descripcion: "Ascenso al punto más alto de El Hierro (1.501 m). Bosques de pino canario y sabinas milenarias. Vistas a La Palma y La Gomera.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 1493, altmin: 1008, amb: ["verde", "mirador"],
+    altmax: 1493, altmin: 1008, subida: 491, bajada: 475, amb: ["verde", "mirador"],
     lat: 27.71451, lng: -17.99616
   },
   {
@@ -1818,7 +1818,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 28.9,
     descripcion: "Ruta de peregrinación histórica hasta la ermita de La Virgen de Los Reyes. Bosques de sabinas y laurisilva en entorno totalmente protegido.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 1495, altmin: 599, amb: ["verde"],
+    altmax: 1495, altmin: 599, subida: 947, bajada: 1045, amb: ["verde"],
     lat: 27.72995, lng: -18.12102
   },
   {
@@ -1838,7 +1838,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.4,
     descripcion: "Bajada desde el Mirador de Las Playas por el Camino de Isora hasta el Parador y el Roque de la Bonanza, el dique volcánico que emerge del mar frente a Las Playas; su estructura alcanza más de 200 m contando desde la base submarina, aunque lo que sobresale del agua es mucho menos.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 1055, altmin: 10, amb: ["seco", "playa", "mirador", "costa"],
+    altmax: 1055, altmin: 10, subida: 803, bajada: 1063, amb: ["seco", "playa", "mirador", "costa"],
     lat: 27.73092, lng: -17.97323
   },
   {
@@ -1858,7 +1858,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 14.2,
     descripcion: "Sendero entre sabinas milenarias retorcidas por el viento, uno de los árboles más longevos de Canarias. Paisaje mágico y único en el mundo.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 867, altmin: 292, amb: ["verde"],
+    altmax: 867, altmin: 292, subida: 874, bajada: 872, amb: ["verde"],
     lat: 27.74776, lng: -18.09830
   },
 
@@ -1871,7 +1871,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 5.3,
     descripcion: "Ruta naranja del sendero circular de La Llanía, en la cumbre de El Hierro: bosque de fayal-brezal y laurisilva, el cráter de la Hoya de Fileba y los miradores sobre el valle de El Golfo.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 1366, altmin: 1264, amb: ["verde", "mirador"],
+    altmax: 1366, altmin: 1264, subida: 144, bajada: 138, amb: ["verde", "mirador"],
     lat: 27.73617, lng: -17.99701
   },
   {
@@ -1881,7 +1881,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 10.1,
     descripcion: "Ruta costera por la Reserva Marina del Mar de Las Calmas hasta Punta Naos, en el sur de El Hierro. Piscinas naturales, acantilados volcánicos y una de las aguas con mejor visibilidad del Atlántico.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 225, altmin: 0, amb: ["seco", "charco", "costa"],
+    altmax: 225, altmin: 0, subida: 397, bajada: 395, amb: ["seco", "charco", "costa"],
     lat: 27.64035, lng: -17.98251
   },
   {
@@ -1891,7 +1891,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 9.8,
     descripcion: "Circular por el bosque de Los Alisios desde Tiñor. Laurisilva húmeda y bosque de hayas con los garoeos, árboles que capturan agua de las nubes.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/valverde",
-    altmax: 1105, altmin: 768, amb: ["verde"],
+    altmax: 1105, altmin: 768, subida: 374, bajada: 379, amb: ["verde"],
     lat: 27.78950, lng: -17.93382
   },
   {
@@ -1901,7 +1901,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 7.6,
     descripcion: "Circular desde El Mocanal bajando hasta el caserío del Pozo de las Calcosas, en la costa norte de El Hierro, con vuelta por otro camino. Casas de piedra con techo de paja, piscinas naturales y acantilados sobre el Atlántico.",
     enlace: "https://www.wikiloc.com/hiking-trails/mocanal-mirador-del-pozo-de-las-calcosas-el-hierro-77347251",
-    altmax: 504, altmin: 2, amb: ["charco", "pueblo", "costa"],
+    altmax: 504, altmin: 2, subida: 515, bajada: 516, amb: ["charco", "pueblo", "costa"],
     lat: 27.82047, lng: -17.94297
   },
   {
@@ -1911,7 +1911,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 11.1,
     descripcion: "Paseo desde Valverde al famoso Mirador de La Peña diseñado por César Manrique. Vistas aéreas al El Golfo y a toda la bahía desde 700 m de altura.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/valverde",
-    altmax: 1020, altmin: 577, amb: ["mirador"],
+    altmax: 1020, altmin: 577, subida: 493, bajada: 428, amb: ["mirador"],
     lat: 27.80754, lng: -17.91559
   },
   {
@@ -1921,7 +1921,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 2.1,
     descripcion: "Senda litoral de Las Puntas, en Frontera, con los Roques de Salmor enfrente: los islotes donde sobrevive el lagarto gigante de El Hierro. No se puede desembarcar en ellos, pero se ven de cerca.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 23, altmin: 10, amb: ["costa"],
+    altmax: 23, altmin: 10, subida: 18, bajada: 17, amb: ["costa"],
     lat: 27.79696, lng: -17.99122
   },
   
@@ -1932,7 +1932,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 7.9,
     descripcion: "Sendero de peregrinación hasta la ermita de la patrona de El Hierro. Bosque de sabinas y el silencio absoluto del extremo occidental de España.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 864, altmin: 574, amb: ["verde"],
+    altmax: 864, altmin: 574, subida: 292, bajada: 283, amb: ["verde"],
     lat: 27.73018, lng: -18.12108
   },
   {
@@ -1942,7 +1942,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 3.9,
     descripcion: "Ruta hasta el Faro de Orchilla, en el punto más occidental de España. Aquí situaron el meridiano cero muchos mapas desde la Antigüedad —Francia lo oficializó en 1634— hasta que en 1884 se adoptó Greenwich. Paisaje desértico y viento constante.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 145, altmin: 53, amb: ["costa"],
+    altmax: 145, altmin: 53, subida: 128, bajada: 135, amb: ["costa"],
     lat: 27.71195, lng: -18.1417
   },
   {
@@ -1952,7 +1952,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 1.3,
     descripcion: "Sendero por la zona de cría del lagarto gigante de El Hierro, especie endémica recuperada del borde de la extinción. Acantilados y costa norte salvaje.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 89, altmin: 86, amb: ["costa"],
+    altmax: 89, altmin: 86, subida: 0, bajada: 0, amb: ["costa"],
     lat: 27.77439, lng: -17.99897
   },
   {
@@ -1962,7 +1962,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 8.0,
     descripcion: "883 metros de desnivel en 4 km por el camino histórico de la mudada, y vuelta por el mismo sitio. Un 22% de pendiente media: esto es un reto de piernas, no un paseo.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 1237, altmin: 354, amb: ["mirador"],
+    altmax: 1237, altmin: 354, subida: 1030, bajada: 1029, amb: ["mirador"],
     lat: 27.75489, lng: -18.00208
   },
   {
@@ -1972,7 +1972,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 16.8,
     descripcion: "Tramo del GR 131 que baja de la cumbre al mar por el oeste de El Hierro, de la ermita de la Cruz de los Reyes a la costa del suroeste. Pinar canario, sabinas y 1.384 m de descenso.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 1493, altmin: 121, amb: ["verde", "costa"],
+    altmax: 1493, altmin: 121, subida: 143, bajada: 1384, amb: ["verde", "costa"],
     lat: 27.72698, lng: -18.02520
   },
   {
@@ -1982,7 +1982,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 14.9,
     descripcion: "El PR-EH 3 completo y circular: de Isora baja a Las Playas, en la costa este de El Hierro, y vuelve a subir. Mirador sobre el Mar de Las Calmas, el Roque de la Bonanza y el Parador.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 1110, altmin: 10, amb: ["playa", "mirador", "costa"],
+    altmax: 1110, altmin: 10, subida: 1177, bajada: 1179, amb: ["playa", "mirador", "costa"],
     lat: 27.73823, lng: -17.95138
   },
 
@@ -1993,7 +1993,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 12.7,
     descripcion: "Subida desde Tigaday, en Frontera, por el Camino del Golfo hasta la cumbre, junto a La Llanía. Antiguo camino empedrado que une el valle de El Golfo con la meseta, entre plataneras, viñedos y laurisilva.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 1366, altmin: 264, amb: ["verde"],
+    altmax: 1366, altmin: 264, subida: 1153, bajada: 1154, amb: ["verde"],
     lat: 27.75217, lng: -18.01310
   },
   {
@@ -2003,7 +2003,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 2.5,
     descripcion: "Sendero hasta la Punta de Orchilla, el extremo más occidental de España. Desde Ptolomeo buena parte de la cartografía situó aquí el meridiano cero, hasta que en 1884 se adoptó Greenwich como referencia internacional. Costa salvaje de lava y mar abierto.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 146, altmin: 62, amb: ["seco", "costa"],
+    altmax: 146, altmin: 62, subida: 78, bajada: 79, amb: ["seco", "costa"],
     lat: 27.71228, lng: -18.14203
   },
   {
@@ -2013,7 +2013,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 12.1,
     descripcion: "El camino del canal desde el Pozo de la Salud, en Sabinosa, hasta Frontera, cruzando el valle de El Golfo a media ladera. Es lineal: termina a 9 km de donde empieza, así que hay que organizar la vuelta.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 291, altmin: 11, amb: [],
+    altmax: 291, altmin: 11, subida: 398, bajada: 162, amb: [],
     lat: 27.75639, lng: -18.10458
   },
   {
@@ -2023,7 +2023,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 7.6,
     descripcion: "Paseo litoral por la costa de El Golfo, del Charco de los Sargos a las Salinas de las Puntas, pasando por la piscina natural de La Maceta. Pasarela de madera, charcos marinos, antiguos lavaderos y miradores con paneles sobre la flora y la fauna de la isla.",
     enlace: "https://www.wikiloc.com/hiking-trails/charco-de-la-maceta-sendero-litoral-de-las-puntas-el-charco-azul-y-el-pozo-de-la-salud-isla-de-el-h-87390562",
-    altmax: 38, altmin: 8, amb: ["seco", "charco", "mirador", "costa"],
+    altmax: 38, altmin: 8, subida: 121, bajada: 121, amb: ["seco", "charco", "mirador", "costa"],
     lat: 27.78330, lng: -18.01177
   },
   {
@@ -2033,7 +2033,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 14.7,
     descripcion: "Circular por La Dehesa que enlaza el Camino del Cres, el Mirador de Bascos y el Sabinar, con la mejor vista aérea sobre el valle de El Golfo y las sabinas retorcidas por el viento.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 876, altmin: 303, amb: ["mirador"],
+    altmax: 876, altmin: 303, subida: 871, bajada: 874, amb: ["mirador"],
     lat: 27.73018, lng: -18.12108
   },
   {
@@ -2043,7 +2043,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 16.6,
     descripcion: "Circular por el bosque de pinos centenarios de El Pinar en el sur de El Hierro. La mayor masa forestal de la isla con gran variedad de flora endémica.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 1425, altmin: 297, amb: ["verde"],
+    altmax: 1425, altmin: 297, subida: 1159, bajada: 1151, amb: ["verde"],
     lat: 27.74767, lng: -18.09809
   },
   {
@@ -2053,7 +2053,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 5.0,
     descripcion: "Bajada a la playa de Arenas Blancas, en la costa oeste de El Hierro, bajo el Sabinar. Arena clara de origen volcánico, acantilados y mar abierto, sin un alma alrededor.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 40, altmin: 2, amb: ["seco", "playa", "costa"],
+    altmax: 40, altmin: 2, subida: 45, bajada: 47, amb: ["seco", "playa", "costa"],
     lat: 27.76840, lng: -18.12293
   },
   {
@@ -2063,7 +2063,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 12.5,
     descripcion: "Sendero hasta el Árbol Garoé, el laurel que según la tradición bimbache abastecía de agua a la isla recogiendo la niebla. Recorre la zona de Los Dornajos y las charcas de la cumbre.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/el-hierro",
-    altmax: 1105, altmin: 761, amb: ["verde"],
+    altmax: 1105, altmin: 761, subida: 473, bajada: 474, amb: ["verde"],
     lat: 27.77802, lng: -17.95571
   },
 
@@ -2078,7 +2078,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 10.0,
     descripcion: "La ruta más popular de la isla, y la más fácil: bordea la costa sur desde Caleta de Sebo por Playa del Salado, Playa Francesa y Playa de la Cocina, al pie de Montaña Amarilla. Llana de principio a fin, solo hay que seguir la costa.",
     enlace: "https://www.visitlagraciosa.com/rutas-senderismo-la-graciosa/",
-    altmax: 16, altmin: 1, amb: ["seco", "playa", "costa"],
+    altmax: 16, altmin: 1, subida: 40, bajada: 41, amb: ["seco", "playa", "costa"],
     lat: 29.22999, lng: -13.50255
   },
   {
@@ -2088,7 +2088,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 12.9,
     descripcion: "Subida a la cima de Montaña Amarilla desde Caleta de Sebo, por toda la costa sur y con una rampa final corta y exigente. Vistas aéreas de la Playa de la Cocina, el Atlántico y los charcos naturales para snorkel.",
     enlace: "https://www.alltrails.com/es/spain/la-graciosa",
-    altmax: 171, altmin: 1, amb: ["seco", "playa", "charco", "mirador", "costa"],
+    altmax: 171, altmin: 1, subida: 218, bajada: 219, amb: ["seco", "playa", "charco", "mirador", "costa"],
     lat: 29.22999, lng: -13.50255
   },
   {
@@ -2098,7 +2098,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 12.9,
     descripcion: "La ruta más completa. Desde Caleta de Sebo por Agujas Grandes hasta Playa Las Conchas y Montaña Bermeja (157 m). Vistas a Montaña Clara y todo el Archipiélago Chinijo.",
     enlace: "https://lanzarote3.com/senderismo-en-la-graciosa-mejores-rutas/",
-    altmax: 116, altmin: 8, amb: ["playa", "mirador"],
+    altmax: 116, altmin: 8, subida: 229, bajada: 225, amb: ["playa", "mirador"],
     lat: 29.23172, lng: -13.50497
   },
   {
@@ -2108,7 +2108,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 11.5,
     descripcion: "Sendero costero entre los dos únicos pueblos de La Graciosa. Camino bien señalizado con postes numerados. Vistas al Risco de Famara y El Bufadero.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/caleta-de-sebo",
-    altmax: 76, altmin: 2, amb: ["playa", "pueblo", "mirador", "costa"],
+    altmax: 76, altmin: 2, subida: 130, bajada: 131, amb: ["playa", "pueblo", "mirador", "costa"],
     lat: 29.23006, lng: -13.50274
   },
   {
@@ -2118,7 +2118,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 13.7,
     descripcion: "Circular por el sur de La Graciosa desde Caleta de Sebo: costa hasta la Punta del Pobre, subida a Montaña Amarilla y vuelta por detrás de la montaña, cruzando el interior de la isla. Vistas a Montaña Clara, Roque del Oeste y Alegranza, con el Risco de Famara enfrente.",
     enlace: "https://lanzarote3.com/senderismo-en-la-graciosa-mejores-rutas/",
-    altmax: 171, altmin: 1, amb: ["playa", "mirador", "costa"],
+    altmax: 171, altmin: 1, subida: 277, bajada: 278, amb: ["playa", "mirador", "costa"],
     lat: 29.2301, lng: -13.50266
   },
   {
@@ -2128,7 +2128,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 8.8,
     descripcion: "Ruta poco conocida hacia la costa este por paisaje volcánico árido hasta una pequeña y solitaria cala. Ideal para desconectar y escapar de los senderos más transitados.",
     enlace: "https://guiaislascanarias.com/la-graciosa/rutas-senderismo-bici-la-graciosa/",
-    altmax: 79, altmin: 1, amb: ["seco", "playa", "barranco", "costa"],
+    altmax: 79, altmin: 1, subida: 75, bajada: 68, amb: ["seco", "playa", "barranco", "costa"],
     lat: 29.23062, lng: -13.50372
   },
   {
@@ -2138,7 +2138,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 30.3,
     descripcion: "La vuelta completa a toda la isla en un día: Majapalomas, Montaña Bermeja, Playa Las Conchas, Playa del Ámbar. Para senderistas experimentados con buen ritmo. Sin sombra ni agua.",
     enlace: "https://es.wikiloc.com/rutas-senderismo/integral-de-la-isla-la-graciosa-159757456",
-    altmax: 154, altmin: 1, amb: ["playa"],
+    altmax: 154, altmin: 1, subida: 412, bajada: 414, amb: ["playa"],
     lat: 29.23241, lng: -13.50260
   },
   {
@@ -2148,7 +2148,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 20.6,
     descripcion: "Ascenso a la Montaña Bermeja (157 m) en el norte de la isla. Vistas espectaculares a Montaña Clara, Alegranza, Playa Las Conchas y toda La Graciosa.",
     enlace: "https://www.alltrails.com/es/spain/la-graciosa",
-    altmax: 116, altmin: 4, amb: ["playa", "mirador"],
+    altmax: 116, altmin: 4, subida: 293, bajada: 299, amb: ["playa", "mirador"],
     lat: 29.23208, lng: -13.50428
   },
   {
@@ -2168,7 +2168,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 22.5,
     descripcion: "Circular de 22,5 km por el norte de La Graciosa: Playa de Las Conchas, La Lambra y Pedro Barba. La mejor opción para conocer la mitad norte de la isla en una jornada.",
     enlace: "https://www.alltrails.com/es/spain/la-graciosa",
-    altmax: 70, altmin: 2, amb: ["seco", "playa"],
+    altmax: 70, altmin: 2, subida: 213, bajada: 210, amb: ["seco", "playa"],
     lat: 29.23008, lng: -13.50266
   },
 
@@ -2179,7 +2179,7 @@ var RUTAS = [
     duracion: "Menos de 2h", distancia: 6.0,
     descripcion: "Sendero en bicicleta o a pie hasta la Playa Francesa, la más cercana a Caleta de Sebo. Aguas turquesas protegidas y arena dorada sin masificación turística.",
     enlace: "https://www.alltrails.com/es/spain/la-graciosa",
-    altmax: 8, altmin: 3, amb: ["playa"],
+    altmax: 8, altmin: 3, subida: 0, bajada: 0, amb: ["playa"],
     lat: 29.23038, lng: -13.5034
   },
   {
@@ -2189,7 +2189,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 26.0,
     descripcion: "Ruta hasta Las Agujas Grandes en el norte de La Graciosa. Formaciones volcánicas espectaculares y las vistas más salvajes de todo el Archipiélago Chinijo.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/la-graciosa",
-    altmax: 256, altmin: 1, amb: ["seco", "playa", "pueblo", "mirador"],
+    altmax: 256, altmin: 1, subida: 459, bajada: 456, amb: ["seco", "playa", "pueblo", "mirador"],
     lat: 29.22976, lng: -13.50250
   },
   {
@@ -2218,7 +2218,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 29.1,
     descripcion: "La forma más popular de explorar La Graciosa. Caminos de arena y tierra entre playas, volcanes y paisajes únicos. Bicicletas de alquiler en Caleta de Sebo.",
     enlace: "https://guiaislascanarias.com/la-graciosa/rutas-senderismo-bici-la-graciosa/",
-    altmax: 30, altmin: 1, amb: ["seco", "playa"],
+    altmax: 30, altmin: 1, subida: 135, bajada: 137, amb: ["seco", "playa"],
     lat: 29.23131, lng: -13.50216
   },
 
@@ -2234,7 +2234,7 @@ var RUTAS = [
     descripcion: "La vuelta completa por el Parque Natural: El Puertito, La Caldera, el faro de Martiño y la playa de La Concha. Hace falta la autorización gratuita del Cabildo, con un cupo de 400 personas al día repartidas en dos turnos de 200 (10:00-14:00 y 14:00-18:00).",
     enlace: "https://guiaislascanarias.com/fuerteventura/rutas-senderos-fuerteventura/",
     permiso: true,
-    altmax: 129, altmin: 4, amb: ["playa", "costa"],
+    altmax: 129, altmin: 4, subida: 214, bajada: 208, amb: ["playa", "costa"],
     lat: 28.73691, lng: -13.82228
   },
   {
@@ -2245,7 +2245,7 @@ var RUTAS = [
     descripcion: "Ascenso breve al volcán de La Caldera (127 m). Vistas panorámicas a Fuerteventura, Lanzarote y el Canal de La Bocaina. El punto más alto del islote.",
     enlace: "https://www.alltrails.com/es/spain/fuerteventura",
     permiso: true,
-    altmax: 91, altmin: 3, amb: ["mirador"],
+    altmax: 91, altmin: 3, subida: 101, bajada: 101, amb: ["mirador"],
     lat: 28.73738, lng: -13.82191
   },
   {
@@ -2267,7 +2267,7 @@ var RUTAS = [
     descripcion: "Travesía hasta el faro de Punta Martiño, en la punta norte del islote, con Lanzarote y el Río enfrente. Es el mejor sitio de Lobos para fotografiar, aunque no al amanecer: la autorización solo cubre de 10:00 a 18:00 y no se puede pernoctar.",
     enlace: "https://www.islalobos.es",
     permiso: true,
-    altmax: 23, altmin: 4, amb: ["costa"],
+    altmax: 23, altmin: 4, subida: 29, bajada: 26, amb: ["costa"],
     lat: 28.73718, lng: -13.82200
   },
   {
@@ -2278,7 +2278,7 @@ var RUTAS = [
     descripcion: "La playa más tranquila del islote. Arena volcánica fina y aguas cristalinas en el interior de la bahía protegida. Ideal para el baño y el descanso.",
     enlace: "https://www.alltrails.com/es/spain/fuerteventura",
     permiso: true,
-    altmax: 6, altmin: -9, amb: ["seco", "playa"],
+    altmax: 6, altmin: -9, subida: 16, bajada: 20, amb: ["seco", "playa"],
     lat: 28.74216, lng: -13.82647
   },
   {
@@ -2300,7 +2300,7 @@ var RUTAS = [
     descripcion: "Sendero por la costa norte del islote con vistas a Lanzarote. Coladas de lava negra, pequeñas calas y la soledad de uno de los rincones más salvajes del archipiélago.",
     enlace: "https://guiaislascanarias.com/fuerteventura/rutas-senderos-fuerteventura/",
     permiso: true,
-    altmax: 19, altmin: 2, amb: ["seco", "mirador", "costa"],
+    altmax: 19, altmin: 2, subida: 37, bajada: 43, amb: ["seco", "mirador", "costa"],
     lat: 28.76478, lng: -13.81556
   },
   {
@@ -2324,7 +2324,7 @@ var RUTAS = [
     descripcion: "Sendero por la costa este del islote con vistas a Lanzarote. Coladas de lava negra, pequeñas calas y la soledad de uno de los rincones más salvajes del archipiélago.",
     enlace: "https://www.islalobos.es",
     permiso: true,
-    altmax: 104, altmin: 4, amb: ["seco", "mirador", "costa"],
+    altmax: 104, altmin: 4, subida: 100, bajada: 99, amb: ["seco", "mirador", "costa"],
     lat: 28.73673, lng: -13.82239
   },
   {
@@ -2357,7 +2357,7 @@ var RUTAS = [
     descripcion: "Paseo por el pequeño puerto y las antiguas chozas de pescadores restauradas. Historia de los lobos de mar (focas monje) que dieron nombre al islote.",
     enlace: "https://www.islalobos.es",
     permiso: true,
-    altmax: 98, altmin: 5, amb: [],
+    altmax: 98, altmin: 5, subida: 107, bajada: 108, amb: [],
     lat: 28.73675, lng: -13.82243
   },
   {
@@ -2459,7 +2459,7 @@ var RUTAS = [
     isla: "Tenerife", tipo: "Ciclismo", dificultad: "Fácil",
     duracion: "1-2 horas", distancia: 12.1,
     descripcion: "Bucle corto que parte de San Cristóbal de La Laguna y se adentra en el Parque Rural de Anaga pasando por el Pico del Inglés. Con solo 11 km y un desnivel moderado, es una introducción perfecta al ciclismo de montaña en Anaga.",
-    altmax: 1007, altmin: 552, amb: ["mirador", "barranco"],
+    altmax: 1007, altmin: 552, subida: 149, bajada: 598, amb: ["mirador", "barranco"],
     lat: 28.53731, lng: -16.26832
   },
   {
@@ -2468,7 +2468,7 @@ var RUTAS = [
     isla: "Fuerteventura", tipo: "Ciclismo", dificultad: "Extrema",
     duracion: "Más de 4h", distancia: 115.1,
     descripcion: "Travesía completa de norte a sur de Fuerteventura, entre Corralejo y Costa Calma. Con 103 km reales y viento alisio constante, es una de las travesías más largas y exigentes del archipiélago en cuanto a resistencia.",
-    altmax: 593, altmin: 1, amb: ["barranco", "costa"],
+    altmax: 593, altmin: 1, subida: 1592, bajada: 1583, amb: ["barranco", "costa"],
     lat: 28.70722, lng: -13.84361
   },
   {
@@ -2477,7 +2477,7 @@ var RUTAS = [
     isla: "Tenerife", tipo: "Ciclismo", dificultad: "Extrema",
     duracion: "Más de 4h", distancia: 84.7,
     descripcion: "Ruta muy exigente de 79 km que conecta Garachico con el entorno de Masca pasando por el Puerto de Erjos. Con más de 3.100 m de desnivel acumulado, es una de las rutas más duras de Tenerife en distancia moderada.",
-    altmax: 1139, altmin: 1, amb: ["barranco"],
+    altmax: 1139, altmin: 1, subida: 2496, bajada: 2495, amb: ["barranco"],
     lat: 28.37527, lng: -16.76265
   },
   {
@@ -2486,7 +2486,7 @@ var RUTAS = [
     isla: "Gran Canaria", tipo: "Ciclismo", dificultad: "Media",
     duracion: "2-4 horas", distancia: 38.1,
     descripcion: "Una de las rutas cicloturistas más populares de Gran Canaria. Recorrido de 38 km por el Parque Natural de Pilancones, con terreno variado que combina zonas llanas con ascensos suaves.",
-    altmax: 1196, altmin: 37, amb: ["barranco"],
+    altmax: 1196, altmin: 37, subida: 1536, bajada: 698, amb: ["barranco"],
     lat: 27.76541, lng: -15.57844
   },
   {
@@ -2495,7 +2495,7 @@ var RUTAS = [
     isla: "Lanzarote", tipo: "Ciclismo", dificultad: "Media",
     duracion: "2-4 horas", distancia: 23.7,
     descripcion: "Pasa por el Mirador del Río, con vistas al Archipiélago Chinijo, e incluye el ascenso a Haría, conocido como el Valle de las Mil Palmeras. Este tramo forma parte del recorrido del Ironman Lanzarote.",
-    altmax: 533, altmin: 247, amb: ["mirador", "barranco"],
+    altmax: 533, altmin: 247, subida: 630, bajada: 627, amb: ["mirador", "barranco"],
     lat: 29.14748, lng: -13.49794
   },
   {
@@ -2504,7 +2504,7 @@ var RUTAS = [
     isla: "La Palma", tipo: "MTB", dificultad: "Media",
     duracion: "2-4 horas", distancia: 35.2,
     descripcion: "Recorrido en bicicleta de montaña o gravel por las pistas forestales y volcánicas de La Palma, alternando senderos entre pinares con tramos de carretera secundaria sin apenas tráfico.",
-    altmax: 1488, altmin: 1000, amb: ["verde", "seco", "barranco"],
+    altmax: 1488, altmin: 1000, subida: 799, bajada: 790, amb: ["verde", "seco", "barranco"],
     lat: 28.61419, lng: -17.83597
   },
   {
@@ -2513,7 +2513,7 @@ var RUTAS = [
     isla: "Gran Canaria", tipo: "Ciclismo", dificultad: "Difícil",
     duracion: "Más de 4h", distancia: 52.6,
     descripcion: "El gran clásico de subida de Gran Canaria, referencia de entrenamiento para ciclistas profesionales en pretemporada. Asciende hasta el punto más alto de la isla (1.949 m).",
-    altmax: 1945, altmin: 8, amb: ["barranco", "costa"],
+    altmax: 1945, altmin: 8, subida: 2832, bajada: 974, amb: ["barranco", "costa"],
     lat: 28.12732, lng: -15.45444
   },
   {
@@ -2522,7 +2522,7 @@ var RUTAS = [
     isla: "Tenerife", tipo: "Ciclismo", dificultad: "Media",
     duracion: "2-4 horas", distancia: 49.3,
     descripcion: "Recorrido de 45 km por el sur de Tenerife desde Costa Adeje hasta la zona de Granadilla, combinando tramos llanos junto a la costa con suaves ascensos hacia el interior.",
-    altmax: 174, altmin: 0, amb: ["barranco", "costa"],
+    altmax: 174, altmin: 0, subida: 449, bajada: 483, amb: ["barranco", "costa"],
     lat: 28.07626, lng: -16.72903
   },
   {
@@ -2540,7 +2540,7 @@ var RUTAS = [
     isla: "Lanzarote", tipo: "Ciclismo", dificultad: "Media",
     duracion: "2-4 horas", distancia: 50.0,
     descripcion: "Ruta imprescindible para explorar el corazón volcánico de Lanzarote, a través de campos de lava y las vistas lunares del Parque Nacional de Timanfaya.",
-    altmax: 359, altmin: 177, amb: ["seco", "mirador", "barranco"],
+    altmax: 359, altmin: 177, subida: 521, bajada: 520, amb: ["seco", "mirador", "barranco"],
     lat: 29.00124, lng: -13.61417
   },
   {
@@ -2549,7 +2549,7 @@ var RUTAS = [
     isla: "Lanzarote", tipo: "Ciclismo", dificultad: "Extrema",
     duracion: "Más de 4h", distancia: 133.6,
     descripcion: "Cruza la isla de sur a norte, desde Playa Blanca hasta Órzola y vuelta. Atraviesa prácticamente todos los paisajes de Lanzarote: campos de lava, viñedos de La Geria y costa volcánica.",
-    altmax: 585, altmin: 1, amb: ["seco", "playa", "barranco", "costa"],
+    altmax: 585, altmin: 1, subida: 1657, bajada: 1658, amb: ["seco", "playa", "barranco", "costa"],
     lat: 28.92645, lng: -13.64315
   },
   {
@@ -3329,7 +3329,7 @@ var RUTAS = [
     duracion: "1-2 horas", distancia: 13.8,
     descripcion: "13,6 km por el pinar canario más alto de Tenerife, entre los 1.582 y los 1.943 m. Señalizada por el Cabildo para bici, con poca exigencia física y sombra casi todo el recorrido.",
     enlace: "https://tenerifeon.es/en/routes/cycling-horse-riding/bc-5-pinares-de-vilaflor",
-    altmax: 1940, altmin: 1586, amb: ["verde", "pueblo"],
+    altmax: 1940, altmin: 1586, subida: 322, bajada: 476, amb: ["verde", "pueblo"],
     lat: 28.16525, lng: -16.63445
   },
   {
@@ -3349,7 +3349,7 @@ var RUTAS = [
     duracion: "2-4 horas", distancia: 14.7,
     descripcion: "14,5 km por las pistas de Arico, del área recreativa de El Contador a la zona de Volcanes Negros. Pinar seco del sur, picón suelto y mucha menos gente que en la vertiente norte.",
     enlace: "https://tenerifeon.es/en/routes/cycling-horse-riding/bc-4-pinares-del-sur-and-volcanes-negros",
-    altmax: 1961, altmin: 1247, amb: ["verde", "seco"],
+    altmax: 1961, altmin: 1247, subida: 764, bajada: 52, amb: ["verde", "seco"],
     lat: 28.20720, lng: -16.53874
   },
   {
@@ -3408,7 +3408,7 @@ var RUTAS = [
     isla: "La Palma", tipo: "MTB", dificultad: "Extrema",
     duracion: "2-4 horas", distancia: 17.2,
     descripcion: "El descenso más grande de Canarias: de los 2.426 m del Roque de los Muchachos al mar en Tazacorte, 16,5 km de singletrack y 2.618 m de bajada. Solo con shuttle y con nivel.",
-    altmax: 2409, altmin: 8, amb: [],
+    altmax: 2409, altmin: 8, subida: 83, bajada: 2481, amb: [],
     lat: 28.75476, lng: -17.88557
   },
   {
@@ -3428,7 +3428,7 @@ var RUTAS = [
     duracion: "Día completo", distancia: 145.1,
     descripcion: "La vuelta completa a El Hierro en BTT: 136,8 km circulares desde Valverde con 3.667 m de desnivel, por El Julan, La Restinga, La Dehesa de Sabinosa y el faro de La Orchilla.",
     enlace: "https://www.hellocanaryislands.com/mountain-biking/el-hierro/mtb-route-in-el-hierro/",
-    altmax: 1343, altmin: 6, amb: ["costa"],
+    altmax: 1343, altmin: 6, subida: 3869, bajada: 3868, amb: ["costa"],
     lat: 27.81338, lng: -17.91283
   },
   {
@@ -3437,7 +3437,7 @@ var RUTAS = [
     isla: "Gran Canaria", tipo: "MTB", dificultad: "Media",
     duracion: "4-8 horas", distancia: 34.5,
     descripcion: "Circular de 33,8 km desde Maspalomas hasta el oasis de Ayagaures y vuelta, con 1.200 m de desnivel. Sin tramos técnicos, pero con mucha subida y nada de sombra.",
-    altmax: 495, altmin: 38, amb: ["barranco", "costa"],
+    altmax: 495, altmin: 38, subida: 629, bajada: 629, amb: ["barranco", "costa"],
     lat: 27.76771, lng: -15.59584
   },
   {
@@ -3447,7 +3447,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 46.1,
     descripcion: "Circular de 44 km por el norte de Fuerteventura: Lajares, el malpaís de Corralejo, el camino de Majanicho y El Cotillo. La variante oficial añade el bucle de Tindaya.",
     enlace: "https://www.hellocanaryislands.com/mountain-biking/fuerteventura/mtb-route-in-the-northwest-of-fuerteventura/",
-    altmax: 193, altmin: 1, amb: ["seco", "costa"],
+    altmax: 193, altmin: 1, subida: 298, bajada: 293, amb: ["seco", "costa"],
     lat: 28.74151, lng: -13.87081
   },
   {
