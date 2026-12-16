@@ -158,6 +158,12 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
 <style id="guia">
 .ig-wrap{max-width:780px;margin:0 auto;padding:0 18px}
 .ig-hero{text-align:center;padding:28px 0 6px}
+.ig-hero{padding-top:92px}
+/* El boton dentro de una .ig-sec heredaba el verde de ".ig-sec a" y salia
+   verde sobre verde, invisible. */
+.ig-sec a.ig-btn{color:#02070f;border-bottom:none}
+.ig-sec a.ig-btn--ghost{color:#1cff6b}
+
 .ig-hero__label{display:inline-block;font-family:Orbitron,sans-serif;font-size:11px;letter-spacing:2px;
  text-transform:uppercase;color:#1cff6b;border:1px solid rgba(28,255,107,.35);border-radius:999px;padding:6px 14px;margin-bottom:14px}
 .ig-hero__h1{font-family:Orbitron,sans-serif;font-size:clamp(24px,5vw,38px);line-height:1.18;margin:0 0 12px;color:#e8eaf0}

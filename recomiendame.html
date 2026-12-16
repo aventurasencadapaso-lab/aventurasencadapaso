@@ -845,7 +845,8 @@ var PREGS=[
      ["largo","Todo el día","De cuatro horas para arriba"],
      ["","Me da igual",""]]},
  {k:"dureza",p:"¿Cómo lo quieres de duro?",s:"Sé sincero contigo mismo, que luego hay que volver.",
-  o:[["Fácil","Suave","Para ir hablando"],
+  o:[["llano","Lo más llano posible","Sin cuestas, aunque sean kilómetros"],
+     ["Fácil","Suave","Para ir hablando"],
      ["Media","Normalito","Se suda, pero se disfruta"],
      ["Difícil","Duro","Desnivel y piernas"],
      ["Extrema","Muy duro","Solo si sabes lo que haces"],
@@ -902,7 +903,7 @@ function rato(d){
      d.indexOf("varios días")>=0||d.indexOf("más de 4")>=0) return "largo";
   return "";
 }
-var AFLOJA=[["gente","lo de la gente"],["paisaje","el paisaje"],["rato","la duraci\u00f3n"],["dureza","la dificultad"]];
+var AFLOJA=[["gente","lo de la gente"],["paisaje","el paisaje"],["rato","la duraci\u00f3n"],["dureza","lo de las cuestas"]];
 function calcula(){
   var guardado={}, k;
   for(k in R) guardado[k]=R[k];
@@ -923,7 +924,18 @@ function busca(){
       if(ok.indexOf(r.tipo)<0) continue;
       pts+=3;
     }
-    if(R.dureza){ if(r.dificultad===R.dureza){pts+=3; por.push("dificultad "+r.dificultad.toLowerCase());} else continue; }
+    if(R.dureza==="llano"){
+      // Aqui no vale la etiqueta de dificultad: muchas rutas son "Media" por
+      // el sol o el piso suelto, no por subir. Usamos el desnivel real del
+      // track, que es lo que de verdad pregunta quien quiere algo llano.
+      // Miramos TAMBIEN la bajada: hay travesias con 29 m de subida y
+      // 1.400 de bajada, que de llanas no tienen nada y destrozan rodillas.
+      if(r.subida===undefined || r.bajada===undefined) continue;
+      if(r.subida>160 || r.bajada>160) continue;
+      if(r.dificultad==="Difícil" || r.dificultad==="Extrema") continue;
+      pts+=3+Math.max(0,(320-(r.subida+r.bajada))/120);
+      por.push(r.subida+" m de subida y "+r.bajada+" de bajada en todo el recorrido");
+    } else if(R.dureza){ if(r.dificultad===R.dureza){pts+=3; por.push("dificultad "+r.dificultad.toLowerCase());} else continue; }
     if(R.rato){ var g=rato(r.duracion); if(g===R.rato){pts+=2; por.push(r.duracion.toLowerCase());} else if(g){continue;} }
     if(R.paisaje){
       var amb=r.amb||[];
