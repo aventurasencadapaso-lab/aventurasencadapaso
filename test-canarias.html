@@ -3,8 +3,8 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <meta name="description" content="Pon a prueba lo que sabes de Canarias: dos tests, uno de historia y otro de territorio, con 10 preguntas cada uno y la explicación de cada respuesta. Comparte tu resultado.">
- <title>¿Cuánto sabes de Canarias? Test de historia y territorio</title>
+ <meta name="description" content="Pon a prueba lo que sabes de Canarias: cinco temas (historia, territorio, fauna y flora, comida y palabras canarias) con tres niveles de dificultad y la explicación de cada respuesta. Comparte tu resultado.">
+ <title>¿Cuánto sabes de Canarias? Test de historia, territorio, naturaleza, comida y palabras canarias</title>
  <link rel="canonical" href="https://aventurasencadapaso.com/test-canarias.html">
  <link rel="icon" type="image/png" href="logo-aventuras.png">
  <link rel="manifest" href="manifest.json">
@@ -198,6 +198,33 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
 .tc-op.mal{border-color:#e53935;background:rgba(229,57,53,.08);color:#e8eaf0}
 .tc-expl{background:#070f1c;border-left:3px solid #1cff6b;border-radius:0 12px 12px 0;padding:15px 17px;margin-bottom:18px;display:none}
 .tc-expl.ver{display:block}
+    #tc-juego,#tc-fin,#tc-modos,#tc-niveles{scroll-margin-top:94px}
+    /* Pantalla de eleccion de nivel */
+    .tc-niveles{max-width:760px;margin:26px auto 40px;padding:0 18px}
+    .tc-volver{display:inline-flex;align-items:center;gap:8px;background:none;border:none;color:#8a8fa0;font:inherit;font-size:14px;cursor:pointer;padding:6px 0;margin-bottom:10px}
+    .tc-volver:hover{color:#1cff6b}
+    .tc-niv__t{font-size:24px;margin:0 0 4px;color:#e8eaf0}
+    .tc-niv__d{margin:0 0 20px;color:#8a8fa0;font-size:15px}
+    .tc-nivs{display:grid;gap:13px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .tc-niv{display:flex;flex-direction:column;align-items:flex-start;gap:5px;text-align:left;
+      background:#0b1220;border:1px solid #1a2436;border-left:4px solid var(--niv,#1cff6b);
+      border-radius:12px;padding:16px 17px;cursor:pointer;font:inherit;color:#e8eaf0;transition:border-color .15s,background .15s}
+    .tc-niv:hover:not(:disabled){background:#101a2b;border-color:var(--niv,#1cff6b);border-left-color:var(--niv,#1cff6b)}
+    .tc-niv__n{font-family:Orbitron,sans-serif;font-size:16px;letter-spacing:.06em;text-transform:uppercase}
+    .tc-niv__x{font-size:14px;color:#aeb4c2;line-height:1.45}
+    .tc-niv__q{font-size:12.5px;color:#7d8394;margin-top:3px}
+    .tc-niv__h{font-size:12.5px;color:#1cff6b;margin-top:3px}
+    .tc-niv--vacio{opacity:.45;cursor:not-allowed}
+    .tc-niv--hecho{background:#0a1a12}
+    /* Abreviaturas explicables: en ambar, con una interrogacion que abre una ventanita */
+    .tc-abr{display:inline;font:inherit;color:#ffd34d;background:none;border:none;padding:0;margin:0;cursor:pointer;border-bottom:1px dashed rgba(255,211,77,.55);line-height:inherit}
+    .tc-abr:hover,.tc-abr:focus-visible{color:#fff0b8;border-bottom-color:#fff0b8}
+    .tc-abr__i{display:inline-block;margin-left:4px;width:14px;height:14px;line-height:14px;border-radius:50%;background:#ffd34d;color:#07101c;font-size:10px;font-weight:700;text-align:center;vertical-align:1px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+    .tc-pop{position:fixed;z-index:9999;width:290px;max-width:calc(100vw - 20px);background:#0d1726;border:1px solid #2f4160;border-radius:12px;box-shadow:0 14px 38px rgba(0,0,0,.65);padding:13px 34px 14px 15px}
+    .tc-pop__t{display:block;color:#ffd34d;font-size:13.5px;font-weight:700;line-height:1.4;margin:0 0 7px}
+    .tc-pop__d{margin:0;color:#c8ccd8;font-size:13px;line-height:1.6}
+    .tc-pop__x{position:absolute;top:5px;right:6px;width:26px;height:26px;background:none;border:none;color:#8a8fa0;font-size:19px;line-height:1;cursor:pointer;padding:0}
+    .tc-pop__x:hover{color:#e8eaf0}
 .tc-expl__v{font-family:Orbitron,sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;margin:0 0 8px;color:#1cff6b}
 .tc-expl__v.no{color:#e53935}
 .tc-expl p{margin:0;color:#c8ccd8;font-size:14px;line-height:1.7}
@@ -218,6 +245,31 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
   text-decoration:none;transition:.15s}
 .tc-comp a:hover,.tc-comp button:hover{border-color:#1cff6b;color:#1cff6b}
 .tc-fin__acc{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+    .tc-avance{max-width:620px;margin:0 auto 18px;padding:12px 18px;border-radius:12px;
+      background:rgba(28,255,107,.07);border:1px solid rgba(28,255,107,.25);
+      color:#c8ccd8;font-size:13.5px;line-height:1.6;text-align:center}
+    .tc-avance strong{color:#1cff6b}
+    .tc-avance button{background:none;border:none;color:#6b7687;text-decoration:underline;
+      cursor:pointer;font-size:12.5px;font-family:inherit;padding:0;margin-left:6px}
+    .tc-avance button:hover{color:#c8ccd8}
+    .tc-modo--hecho{border-color:rgba(28,255,107,.35)}
+    .tc-modo__hecho{display:block;margin-top:10px;color:#1cff6b;font-size:11px;
+      font-family:Orbitron,sans-serif;letter-spacing:1px;text-transform:uppercase}
+/* ── Tarjeta compartible ─────────────────────────────────────────────
+       Genera la imagen del resultado con canvas, sin librerías ni imágenes
+       externas: así no depende de nada y el canvas nunca se "ensucia", que
+       es lo que impediría descargarlo o compartirlo. */
+    .tc-img{margin:0 0 22px}
+    .tc-img__fmt{display:flex;gap:8px;justify-content:center;margin-bottom:12px}
+    .tc-img__fmt button{background:transparent;border:1px solid rgba(255,255,255,.18);
+      color:#8a8fa0;border-radius:999px;padding:7px 16px;font-family:Orbitron,sans-serif;
+      font-size:10px;letter-spacing:1.2px;text-transform:uppercase;cursor:pointer;transition:all .2s}
+    .tc-img__fmt button[aria-pressed="true"]{border-color:#1cff6b;color:#1cff6b;background:rgba(28,255,107,.08)}
+    .tc-img__prev{display:block;margin:0 auto 14px;border-radius:14px;
+      border:1px solid rgba(255,255,255,.12);box-shadow:0 14px 40px rgba(0,0,0,.5);
+      max-height:300px;width:auto;max-width:100%}
+    .tc-img__acc{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+    .tc-img__nota{margin:12px 0 0;color:#6b7687;font-size:12px;line-height:1.6}
 .tc-repaso{text-align:left;max-width:560px;margin:26px auto 0;border-top:1px solid rgba(255,255,255,.08);padding-top:18px}
 .tc-otros{max-width:560px;margin:26px auto 0;border-top:1px solid rgba(255,255,255,.08);padding-top:18px}
 .tc-otros h3{font-family:Orbitron,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#6b7687;margin:0 0 12px}
@@ -402,12 +454,13 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
     <span class="tc-hero__label"><i class="fas fa-brain"></i> Test de Canarias</span>
     <h1 class="tc-hero__h1">¿Cuánto sabes de Canarias?</h1>
     <p class="tc-hero__desc">
-      Cuatro temas, preguntas al azar en cada partida y la explicación de cada respuesta.
+      Cinco temas, tres niveles y preguntas al azar en cada partida, con la explicación de cada respuesta.
       Elige por dónde empiezas.
     </p>
   </div>
 
-  <div class="tc-modos" id="tc-modos">
+  <p class="tc-avance tc-oculto" id="tc-avance"></p>
+      <div class="tc-modos" id="tc-modos">
     <button class="tc-modo" data-modo="historia">
       <i class="fas fa-landmark tc-modo__i"></i>
       <h2 class="tc-modo__t">Historia y cultura</h2>
@@ -428,6 +481,18 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
       <h2 class="tc-modo__t">Comida y bebida</h2>
       Mojo, papas arrugadas, guachinches, quesos y el vino que crece en ceniza.
     </button>
+    <button class="tc-modo" data-modo="palabras">
+      <i class="fas fa-comments tc-modo__i"></i>
+      <h2 class="tc-modo__t">Palabras y dichos</h2>
+      Cholas, cotufas, un ños a tiempo y las palabras que dejan a medio mundo con cara rara.
+    </button>
+  </div>
+
+  <div class="tc-niveles tc-oculto" id="tc-niveles">
+    <button type="button" class="tc-volver" id="tc-volver"><i class="fas fa-arrow-left" aria-hidden="true"></i> Cambiar de tema</button>
+    <h2 class="tc-niv__t" id="tc-niv-t"></h2>
+    <p class="tc-niv__d">Elige hasta dónde quieres apretar.</p>
+    <div class="tc-nivs" id="tc-nivs"></div>
   </div>
 
   <div class="tc-juego tc-oculto" id="tc-juego">
@@ -459,6 +524,18 @@ img:not(.site-logo__img), video, iframe, table { max-width: 100% !important; }
         <button id="tc-copiar" aria-label="Copiar resultado"><i class="fas fa-link"></i></button>
       </div>
 
+        <div class="tc-img" id="tc-img">
+          <div class="tc-img__fmt">
+            <button type="button" id="tc-f916" aria-pressed="true">Historia 9:16</button>
+            <button type="button" id="tc-f11" aria-pressed="false">Publicación 1:1</button>
+          </div>
+          <img class="tc-img__prev" id="tc-prev" alt="Tu resultado, listo para compartir">
+          <div class="tc-img__acc">
+            <button class="tc-btn" id="tc-compartir"><i class="fas fa-share-nodes"></i> Compartir imagen</button>
+            <button class="tc-btn tc-btn--ghost" id="tc-descargar"><i class="fas fa-download"></i> Descargar</button>
+          </div>
+          <p class="tc-img__nota" id="tc-img-nota">En el móvil puedes mantener pulsada la imagen para guardarla.</p>
+        </div>
       <div class="tc-fin__acc">
         <button class="tc-btn" id="tc-otra"><i class="fas fa-rotate-right"></i> Otra ronda</button>
         <a class="tc-btn tc-btn--ghost" href="buscador-aventuras.html"><i class="fas fa-compass"></i> Ver rutas</a>
@@ -911,7 +988,7 @@ function googleTranslateElementInit() {
 <script id="tc-script">
 (function(){
 "use strict";
-var BANCO={"historia": [{"p": "¿Cómo se llamaba el pueblo que habitaba Tenerife antes de la conquista?", "o": ["Guanches", "Bimbaches", "Majos", "Canarios"], "c": 0, "e": "Guanches. El nombre se ha popularizado para todos los aborígenes canarios, pero en origen designaba solo a los de Tenerife: los de El Hierro eran bimbaches, los de Lanzarote y Fuerteventura majos.", "f": null}, {"p": "¿Qué isla fue la última en caer en la conquista castellana?", "o": ["Gran Canaria", "La Palma", "Tenerife", "La Gomera"], "c": 2, "e": "Tenerife, en 1496. Fue la que más resistió, con victorias aborígenes tan sonadas como la primera batalla de Acentejo.", "f": null}, {"p": "La erupción que creó el paisaje de Timanfaya duró seis años. ¿Cuándo fue?", "o": ["1480-1486", "1730-1736", "1824-1830", "1909-1915"], "c": 1, "e": "De 1730 a 1736. Sepultó una cuarta parte de Lanzarote, incluidos los pueblos más fértiles, y dejó el malpaís que hoy es Parque Nacional.", "f": "rutas/timanfaya-ruta-volcanes.html"}, {"p": "¿En qué año declaró la UNESCO el Silbo Gomero Patrimonio Inmaterial de la Humanidad?", "o": ["1999", "2005", "2009", "2014"], "c": 2, "e": "En 2009. Es el único lenguaje silbado del mundo practicado por una comunidad amplia, y se enseña en los colegios de La Gomera.", "f": null}, {"p": "El Garoé era un árbol sagrado para los bimbaches. ¿Qué les daba?", "o": ["Madera para las barcas", "Agua", "Fruta todo el año", "Tinte para la ropa"], "c": 1, "e": "Agua. Atrapaba la humedad del mar de nubes en sus hojas y goteaba a unos estanques. El original cayó en un temporal en 1610.", "f": "rutas/ruta-agua-garoe-hierro.html"}, {"p": "¿De qué isla era César Manrique?", "o": ["Gran Canaria", "Tenerife", "Lanzarote", "La Palma"], "c": 2, "e": "De Lanzarote, nacido en Arrecife en 1919. Su pelea para que la isla no se llenara de hormigón es la razón de que hoy se vea como se ve.", "f": null}, {"p": "¿Qué volcán entró en erupción en La Palma en 2021?", "o": ["Teneguía", "San Juan", "Tajogaite", "San Antonio"], "c": 2, "e": "El Tajogaite, en Cumbre Vieja. Estuvo 85 días en erupción, de septiembre a diciembre de 2021, y fue la más larga registrada en la isla.", "f": "rutas/tajogaite-erupcion.html"}, {"p": "El gofio es seña de identidad canaria. ¿Qué es exactamente?", "o": ["Un queso curado", "Harina de cereal tostado", "Una salsa picante", "Un pescado en salazón"], "c": 1, "e": "Harina de cereal tostado, normalmente millo o trigo. Los aborígenes ya lo comían y sigue en la mesa canaria cinco siglos después.", "f": null}, {"p": "¿Qué insecto se criaba en las tuneras y llegó a ser el gran negocio de Canarias en el siglo XIX?", "o": ["La cochinilla", "La abeja negra", "El gusano de seda", "La langosta del desierto"], "c": 0, "e": "La cochinilla, de la que se extrae el carmín. Lanzarote todavía conserva tuneras de aquella época, y el tinte ha vuelto a usarse como colorante natural.", "f": null}, {"p": "¿Cómo se llama el órgano de gobierno propio de cada isla?", "o": ["Diputación", "Cabildo insular", "Consell", "Junta insular"], "c": 1, "e": "El Cabildo insular, creado en 1912. Es una figura única de Canarias y es quien gestiona carreteras, senderos y espacios naturales.", "f": null}, {"p": "¿Cuál es la capital de Canarias?", "o": ["Las Palmas de Gran Canaria", "Santa Cruz de Tenerife", "Las dos, compartida", "San Cristóbal de La Laguna"], "c": 2, "e": "Las dos. La capitalidad es compartida entre Las Palmas de Gran Canaria y Santa Cruz de Tenerife, y la Presidencia va alternando entre ambas.", "f": null}, {"p": "La lucha canaria se practica sobre una superficie circular de arena. ¿Cómo se llama?", "o": ["El ruedo", "El terrero", "La era", "El corro"], "c": 1, "e": "El terrero. Es deporte tradicional con reglas propias, y lo que se busca no es la fuerza bruta sino hacer que el contrario toque el suelo.", "f": null}, {"p": "¿Qué ciudad canaria es Patrimonio de la Humanidad por su trazado urbano?", "o": ["Santa Cruz de La Palma", "San Cristóbal de La Laguna", "Teguise", "Betancuria"], "c": 1, "e": "San Cristóbal de La Laguna, desde 1999. Su plano sin murallas sirvió de modelo para muchas ciudades coloniales americanas.", "f": null}, {"p": "¿Qué isla fue la primera capital de Canarias tras la conquista?", "o": ["Gran Canaria", "Tenerife", "Lanzarote", "Fuerteventura"], "c": 2, "e": "Lanzarote, con Teguise como capital del archipiélago durante siglos. Por eso sufrió tantos ataques de piratas.", "f": "rutas/santa-barbara-teguise.html"}, {"p": "Garachico era el gran puerto de Tenerife hasta que lo arrasó un volcán. ¿Cuándo?", "o": ["1646", "1706", "1798", "1824"], "c": 1, "e": "En 1706. La colada del Trevejo bajó hasta el mar y cegó el puerto, y la villa nunca recuperó su peso comercial.", "f": "rutas/garachico-pr-tf-43.html"}], "terreno": [{"p": "¿Cuánto mide el Teide?", "o": ["3.055 m", "3.420 m", "3.715 m", "4.102 m"], "c": 2, "e": "3.715 metros. Es el pico más alto de España y, medido desde el fondo oceánico, una de las mayores elevaciones del planeta.", "f": "rutas/teide-montana-blanca.html"}, {"p": "¿Cuántas islas habitadas tiene Canarias?", "o": ["Siete", "Ocho", "Nueve", "Seis"], "c": 1, "e": "Ocho. La Graciosa es oficialmente la octava desde 2018; antes se la consideraba un islote dependiente de Lanzarote.", "f": "lagraciosa.html"}, {"p": "¿En qué isla está el Parque Nacional de Garajonay?", "o": ["La Palma", "El Hierro", "La Gomera", "Tenerife"], "c": 2, "e": "En La Gomera. Protege el mejor bosque de laurisilva que queda, un tipo de selva que cubría el Mediterráneo hace millones de años.", "f": "rutas/garajonay-cima-gomera.html"}, {"p": "¿Cuál es el pico más alto de Gran Canaria?", "o": ["Roque Nublo", "Pico de las Nieves", "Roque Bentayga", "Morro de la Agujereada"], "c": 1, "e": "El Pico de las Nieves, con 1.949 metros. El Roque Nublo es más famoso y más fotogénico, pero se queda en 1.813.", "f": "rutas/pico-nieves-ascenso.html"}, {"p": "¿Dónde está el Roque de los Muchachos?", "o": ["Tenerife", "La Palma", "Gran Canaria", "El Hierro"], "c": 1, "e": "En La Palma, a 2.426 metros. Arriba está uno de los mejores observatorios astronómicos del mundo, gracias a un cielo protegido por ley.", "f": "rutas/roque-muchachos-cumbre.html"}, {"p": "El mar de nubes canario se forma por un fenómeno concreto. ¿Cuál?", "o": ["La inversión térmica con los alisios", "El viento del Sáhara", "Las corrientes frías de Canarias", "La evaporación de los barrancos"], "c": 0, "e": "La inversión térmica. Los alisios traen aire húmedo que choca con una capa de aire cálido en altura y se queda atrapado como un techo de algodón.", "f": "rutas/mirador-chipeque-tenerife.html"}, {"p": "¿Cuál es el punto más alto de Fuerteventura?", "o": ["Montaña Tindaya", "Pico de la Zarza", "Morro Velosa", "Montaña Cardón"], "c": 1, "e": "El Pico de la Zarza, 807 metros, en la península de Jandía. Desde arriba se ve la playa de Cofete entera.", "f": "rutas/pico-zarza-fuerte.html"}, {"p": "¿Qué isla es Reserva de la Biosfera entera y referente mundial en energía renovable?", "o": ["La Gomera", "El Hierro", "La Palma", "La Graciosa"], "c": 1, "e": "El Hierro. Su central hidroeólica de Gorona del Viento ha llegado a cubrir la demanda eléctrica de la isla durante semanas seguidas.", "f": "elhierro.html"}, {"p": "La Caldera de Taburiente, ¿qué es realmente?", "o": ["Un cráter de impacto", "Un enorme circo de erosión", "Una caldera de explosión", "Un valle glaciar"], "c": 1, "e": "Un circo de erosión. No la formó una explosión: se la ha ido comiendo el agua durante cientos de miles de años sobre un edificio volcánico antiguo.", "f": "rutas/caldera-taburiente-brecitos.html"}, {"p": "¿Qué isla es la más antigua geológicamente?", "o": ["Tenerife", "Fuerteventura", "La Palma", "El Hierro"], "c": 1, "e": "Fuerteventura, con unos 20 millones de años. Por eso está tan erosionada y es tan llana comparada con las occidentales.", "f": "fuerteventura.html"}, {"p": "¿Y la más joven?", "o": ["El Hierro", "La Palma", "La Gomera", "Lanzarote"], "c": 0, "e": "El Hierro, con poco más de un millón de años. Es la más pequeña de las occidentales y la que tiene el volcanismo más reciente.", "f": "elhierro.html"}, {"p": "¿Qué es un malpaís?", "o": ["Una zona de dunas", "Una colada de lava sin erosionar", "Un barranco sin salida", "Un suelo salino"], "c": 1, "e": "Una colada de lava reciente, rugosa y sin suelo, donde casi nada crece. El Malpaís de la Arena en Fuerteventura y el de Güímar en Tenerife son buenos ejemplos.", "f": "rutas/malpais-guimar.html"}, {"p": "¿Dónde está el Barranco de Masca?", "o": ["Gran Canaria", "La Gomera", "Tenerife", "La Palma"], "c": 2, "e": "En Tenerife, en el macizo de Teno. El descenso hasta la playa está regulado: hay que reservar, pagar y llevar casco.", "f": "rutas/masca-barranco.html"}, {"p": "Las dunas de Maspalomas, ¿de dónde viene su arena?", "o": ["Del Sáhara", "Sobre todo de restos marinos de la propia isla", "De la erosión de los barrancos", "De un antiguo río"], "c": 1, "e": "Sobre todo de sedimentos marinos, conchas y organismos triturados de la plataforma de la isla, no del Sáhara como se suele decir.", "f": "rutas/dunas-maspalomas-gc.html"}, {"p": "¿Qué isla tiene el Charco de los Clicos, esa laguna verde junto al mar?", "o": ["Fuerteventura", "Lanzarote", "Gran Canaria", "La Graciosa"], "c": 1, "e": "Lanzarote, en El Golfo. El color verde se lo da un alga que vive en un agua muy salina, dentro de un cráter medio comido por el mar.", "f": "rutas/mirador-charcoclicos-lanzarote.html"}], "naturaleza": [{"p": "¿Qué ave es el símbolo natural de Canarias?", "o": ["El canario silvestre", "El cernícalo", "La pardela cenicienta", "El guirre"], "c": 0, "e": "El canario silvestre. Es verdoso y discreto, nada que ver con el amarillo de jaula, que es fruto de siglos de cría selectiva.", "f": null}, {"p": "El drago canario puede vivir siglos. ¿Qué tiene de raro su savia?", "o": ["Es dulce", "Se vuelve roja al aire", "Brilla de noche", "Huele a azufre"], "c": 1, "e": "Se vuelve roja al contacto con el aire, y de ahí lo de sangre de drago. Se usó durante siglos como tinte y como remedio.", "f": "rutas/drago-milenario-gomera.html"}, {"p": "¿Qué es la laurisilva?", "o": ["Un pinar de altura", "Un bosque de niebla subtropical", "Un matorral costero", "Un bosque plantado"], "c": 1, "e": "Un bosque de niebla subtropical, reliquia de los que cubrían el Mediterráneo hace millones de años. Vive del mar de nubes, no de la lluvia.", "f": "rutas/cubo-galga-lapalma.html"}, {"p": "¿Qué lagarto gigante estuvo a punto de extinguirse en El Hierro?", "o": ["El lagarto de Salmor", "El perenquén", "El lisneja", "El lagarto tizón"], "c": 0, "e": "El lagarto gigante de El Hierro, llamado de Salmor. Se creía extinguido hasta que en 1974 se encontró una pequeña población en un risco.", "f": "rutas/roques-salmor-hierro.html"}, {"p": "El pino canario tiene una habilidad poco común entre las coníferas. ¿Cuál?", "o": ["Da frutos comestibles", "Rebrota después de un incendio", "Crece bajo el agua", "Pierde la hoja en invierno"], "c": 1, "e": "Rebrota tras el fuego. Su corteza gruesa protege el tronco y vuelve a echar hojas desde la madera quemada, cosa rarísima en un pino.", "f": null}, {"p": "¿Qué mamífero marino se ve con más frecuencia entre Tenerife y La Gomera?", "o": ["El cachalote", "El calderón tropical", "La orca", "La ballena azul"], "c": 1, "e": "El calderón tropical. Hay una población residente todo el año en esa franja de mar, una de las pocas del mundo tan estables.", "f": null}, {"p": "La tabaiba y el cardón son plantas típicas del piso bajo canario. ¿De qué se defienden así?", "o": ["Del frío", "De la sequía", "Del viento salino", "De los insectos"], "c": 1, "e": "De la sequía. Son suculentas: almacenan agua y reducen la superficie de hoja al mínimo para no perderla.", "f": null}, {"p": "¿Qué tienen de especial los cielos de La Palma?", "o": ["Están protegidos por una ley", "No llueve nunca", "No hay nubes en verano", "Se ven auroras"], "c": 0, "e": "Están protegidos por ley desde 1988, la llamada Ley del Cielo, que limita el alumbrado y las rutas aéreas para proteger el observatorio.", "f": "rutas/roque-muchachos-cumbre.html"}], "gastro": [{"p": "¿Con qué se hace el mojo picón?", "o": ["Pimienta palmera y ajo", "Tomate y cebolla", "Cilantro y perejil", "Pimentón y vinagre de Jerez"], "c": 0, "e": "Con pimienta picona, ajo, comino, aceite y vinagre. El verde lleva cilantro o perejil y acompaña al pescado; el rojo, a la carne y a las papas.", "f": null}, {"p": "Las papas arrugadas se cuecen de una forma concreta. ¿Cuál?", "o": ["Al vapor", "En mucha agua con sal gorda", "Al horno con sal", "Fritas y luego hervidas"], "c": 1, "e": "Hervidas en poca agua con mucha sal, hasta que el agua se evapora y la piel queda arrugada y salada. Antiguamente se usaba agua del mar.", "f": null}, {"p": "¿Qué es el queso majorero?", "o": ["Un queso de cabra de Fuerteventura", "Un queso de oveja de Lanzarote", "Un queso fresco de La Palma", "Un queso ahumado de El Hierro"], "c": 0, "e": "Queso de cabra majorera, de Fuerteventura, con Denominación de Origen. Muchos se untan con gofio, pimentón o aceite al madurar.", "f": null}, {"p": "¿Qué es un guachinche?", "o": ["Una bodega familiar donde se come", "Un mercado de pescado", "Una fiesta de barrio", "Un tipo de barco"], "c": 0, "e": "Una casa de comidas familiar, típica del norte de Tenerife, donde se vendía el vino de la propia cosecha con algo de comer. Hoy está regulado.", "f": null}, {"p": "El vino de La Geria, en Lanzarote, crece en unas condiciones muy particulares. ¿Cuáles?", "o": ["En invernaderos", "En hoyos cavados en el picón", "En bancales de piedra", "Bajo la sombra de palmeras"], "c": 1, "e": "En hoyos excavados en la ceniza volcánica, cada uno con su muro de piedra para parar el viento. La ceniza atrapa el rocío y riega la cepa.", "f": "rutas/la-geria-vinedos.html"}, {"p": "¿Qué pescado da nombre a uno de los platos más conocidos de la cocina canaria?", "o": ["La vieja", "El atún rojo", "La sama", "El bocinegro"], "c": 0, "e": "La vieja, sancochada y con papas y mojo. Es un pescado de roca muy apreciado en las islas y poco conocido fuera.", "f": null}, {"p": "El bienmesabe canario, ¿qué lleva?", "o": ["Almendra, huevo y azúcar", "Plátano y canela", "Gofio y miel", "Queso y limón"], "c": 0, "e": "Almendra molida, yema de huevo, azúcar y limón. Es un dulce de origen conventual y en La Palma y Tenerife es casi obligatorio probarlo.", "f": null}, {"p": "¿Qué es el ron miel?", "o": ["Ron con miel de palma", "Ron con miel de abeja", "Ron envejecido en barrica de miel", "Un licor de caña"], "c": 1, "e": "Ron mezclado con miel de abeja. No confundir con la miel de palma gomera, que se saca de la savia de la palmera y es otra cosa.", "f": null}]};
+var BANCO={"historia":[{"p":"¿Cómo se llamaba el pueblo que habitaba Tenerife antes de la conquista?","o":["Guanches","Bimbaches","Majos","Canarios"],"c":0,"e":"Guanches. El nombre se ha popularizado para todos los aborígenes canarios, pero en origen designaba solo a los de Tenerife: los de El Hierro eran bimbaches, los de Lanzarote y Fuerteventura majos.","f":null,"n":1},{"p":"¿Qué isla fue la última en caer en la conquista castellana?","o":["Gran Canaria","La Palma","Tenerife","La Gomera"],"c":2,"e":"Tenerife, en 1496. Fue la que más resistió, con victorias aborígenes tan sonadas como la primera batalla de Acentejo.","f":null,"n":2},{"p":"La erupción que creó el paisaje de Timanfaya duró seis años. ¿Cuándo fue?","o":["1480-1486","1730-1736","1824-1830","1909-1915"],"c":1,"e":"De 1730 a 1736. Sepultó una cuarta parte de Lanzarote, incluidos los pueblos más fértiles, y dejó el malpaís que hoy es Parque Nacional.","f":"rutas/timanfaya-ruta-volcanes.html","n":3},{"p":"¿En qué año declaró la UNESCO el Silbo Gomero Patrimonio Inmaterial de la Humanidad?","o":["1999","2005","2009","2014"],"c":2,"e":"En 2009. Es el único lenguaje silbado del mundo practicado por una comunidad amplia, y se enseña en los colegios de La Gomera.","f":null,"n":3},{"p":"El Garoé era un árbol sagrado para los bimbaches. ¿Qué les daba?","o":["Madera para las barcas","Agua","Fruta todo el año","Tinte para la ropa"],"c":1,"e":"Agua. Atrapaba la humedad del mar de nubes en sus hojas y goteaba a unos estanques. El original cayó en un temporal en 1610.","f":"rutas/ruta-agua-garoe-hierro.html","n":2},{"p":"¿De qué isla era César Manrique?","o":["Gran Canaria","Tenerife","Lanzarote","La Palma"],"c":2,"e":"De Lanzarote, nacido en Arrecife en 1919. Su pelea para que la isla no se llenara de hormigón es la razón de que hoy se vea como se ve.","f":null,"n":1},{"p":"¿Qué volcán entró en erupción en La Palma en 2021?","o":["Teneguía","San Juan","Tajogaite","San Antonio"],"c":2,"e":"El Tajogaite, en Cumbre Vieja. Estuvo 85 días en erupción, de septiembre a diciembre de 2021, y fue la más larga registrada en la isla.","f":"rutas/tajogaite-erupcion.html","n":1},{"p":"El gofio es seña de identidad canaria. ¿Qué es exactamente?","o":["Un queso curado","Harina de cereal tostado","Una salsa picante","Un pescado en salazón"],"c":1,"e":"Harina de cereal tostado, normalmente millo o trigo. Los aborígenes ya lo comían y sigue en la mesa canaria cinco siglos después.","f":null,"n":1},{"p":"¿Qué insecto se criaba en las tuneras y llegó a ser el gran negocio de Canarias en el siglo XIX?","o":["La cochinilla","La abeja negra","El gusano de seda","La langosta del desierto"],"c":0,"e":"La cochinilla, de la que se extrae el carmín. Lanzarote todavía conserva tuneras de aquella época, y el tinte ha vuelto a usarse como colorante natural.","f":null,"n":2},{"p":"¿Cómo se llama el órgano de gobierno propio de cada isla?","o":["Diputación","Cabildo insular","Consell","Junta insular"],"c":1,"e":"El Cabildo insular, creado en 1912. Es una figura única de Canarias y es quien gestiona carreteras, senderos y espacios naturales.","f":null,"n":1},{"p":"¿Cuál es la capital de Canarias?","o":["Las Palmas de Gran Canaria","Santa Cruz de Tenerife","Las dos, compartida","San Cristóbal de La Laguna"],"c":2,"e":"Las dos. La capitalidad es compartida entre Las Palmas de Gran Canaria y Santa Cruz de Tenerife, y la Presidencia va alternando entre ambas.","f":null,"n":1},{"p":"La lucha canaria se practica sobre una superficie circular de arena. ¿Cómo se llama?","o":["El ruedo","El terrero","La era","El corro"],"c":1,"e":"El terrero. Es deporte tradicional con reglas propias, y lo que se busca no es la fuerza bruta sino hacer que el contrario toque el suelo.","f":null,"n":2},{"p":"¿Qué ciudad canaria es Patrimonio de la Humanidad por su trazado urbano?","o":["Santa Cruz de La Palma","San Cristóbal de La Laguna","Teguise","Betancuria"],"c":1,"e":"San Cristóbal de La Laguna, desde 1999. Su plano sin murallas sirvió de modelo para muchas ciudades coloniales americanas.","f":null,"n":2},{"p":"¿Qué isla fue la primera capital de Canarias tras la conquista?","o":["Gran Canaria","Tenerife","Lanzarote","Fuerteventura"],"c":2,"e":"Lanzarote, con Teguise como capital del archipiélago durante siglos. Por eso sufrió tantos ataques de piratas.","f":"rutas/santa-barbara-teguise.html","n":3},{"p":"Garachico era el gran puerto de Tenerife hasta que lo arrasó un volcán. ¿Cuándo?","o":["1646","1706","1798","1824"],"c":1,"e":"En 1706. La colada del Trevejo bajó hasta el mar y cegó el puerto, y la villa nunca recuperó su peso comercial.","f":"rutas/garachico-pr-tf-43.html","n":3},{"p":"¿Qué es el silbo gomero?","o":["Un idioma que se habla silbando","Un baile de La Gomera","Un instrumento de viento","Una llamada para el ganado"],"c":0,"e":"Un lenguaje silbado. Reproduce el español silbando, y se oye de un barranco a otro: en La Gomera eso era el teléfono.","n":1},{"p":"¿Qué es el timple?","o":["Un instrumento de cuerda pequeño","Un tambor de piel de cabra","Una flauta de caña","Un par de castañuelas grandes"],"c":0,"e":"Un guitarrillo de cinco cuerdas y sonido agudo, de unos cuarenta centímetros. Es el instrumento canario por excelencia y en Lanzarote tiene museo propio.","n":1},{"p":"Antes de cruzar hacia América, Colón salió de un puerto canario. ¿De cuál?","o":["San Sebastián de La Gomera","Santa Cruz de Tenerife","Las Palmas","Arrecife"],"c":0,"e":"De San Sebastián de La Gomera, el 6 de septiembre de 1492. Fue la última tierra que pisó antes del océano.","n":1},{"p":"¿Cuántas provincias tiene Canarias?","o":["Dos","Una","Tres","Siete, una por isla"],"c":0,"e":"Dos: Las Palmas y Santa Cruz de Tenerife. Por eso hay dos capitales y dos de casi todo.","n":1},{"p":"¿Qué fiesta llena las calles de Santa Cruz y Las Palmas cada febrero?","o":["El Carnaval","La Semana Santa","Las Fallas","San Juan"],"c":0,"e":"El Carnaval. Es la fiesta grande de las dos capitales y una de las más multitudinarias de España.","n":1},{"p":"¿Qué era un mencey?","o":["Un rey aborigen de Tenerife","Un sacerdote guanche","Un guerrero elegido","Un tipo de cueva"],"c":0,"e":"Un rey guanche. Tenerife estaba repartida en menceyatos, cada uno con el suyo, y por eso la conquista de la isla fue tan larga.","n":1},{"p":"¿Cuánto duró la conquista castellana de Canarias?","o":["Casi un siglo, de 1402 a 1496","Tres años","Unos veinte años","Más de dos siglos"],"c":0,"e":"De 1402 a 1496, prácticamente todo el siglo XV. Empezó por Lanzarote y acabó por Tenerife.","n":2},{"p":"¿Quién empezó la conquista, en 1402?","o":["Un normando, Jean de Béthencourt","Los Reyes Católicos en persona","Un almirante portugués","Alonso Fernández de Lugo"],"c":0,"e":"Jean de Béthencourt, un noble normando, junto a Gadifer de La Salle. Desembarcaron en Lanzarote y fundaron Betancuria, en Fuerteventura, que lleva su nombre.","n":2},{"p":"Antes del plátano, Canarias vivió de otros dos cultivos de exportación. ¿Cuáles?","o":["La caña de azúcar y la vid","El café y el cacao","El trigo y la cebada","El algodón y el lino"],"c":0,"e":"Primero la caña de azúcar y después el vino, el famoso canary que bebían en Inglaterra. Luego vino la cochinilla y por último el plátano.","n":2},{"p":"¿Qué son las chácaras?","o":["Unas castañuelas grandes de madera","Unos zapatos de baile","Unas campanas de ermita","Unos cencerros de cabra"],"c":0,"e":"Unas castañuelas grandes, mucho más que las peninsulares. Marcan el ritmo en el folclore de La Gomera y El Hierro, junto al tambor.","n":2},{"p":"La conquista de Tenerife tuvo una derrota castellana muy sonada. ¿Dónde?","o":["En Acentejo","En La Laguna","En Candelaria","En Anaga"],"c":0,"e":"En Acentejo, en 1494. A Fernández de Lugo le costó un desastre, volvió al año siguiente con más gente y entonces sí ganó, en La Laguna y en el mismo Acentejo.","n":2},{"p":"Los primeros habitantes de El Hierro tenían su propio nombre. ¿Cuál?","o":["Bimbaches","Guanches","Majos","Benahoaritas"],"c":0,"e":"Bimbaches. Guanches eran los de Tenerife; en La Palma, benahoaritas; en Lanzarote y Fuerteventura, majos. Llamarlos a todos guanches es un atajo.","n":2},{"p":"¿Qué isla fue la primera en caer en la conquista?","o":["Lanzarote","Gran Canaria","Fuerteventura","El Hierro"],"c":0,"e":"Lanzarote, en 1402. Después Fuerteventura y El Hierro, y mucho más tarde las demás: Gran Canaria, La Palma y Tenerife resistieron casi un siglo más.","n":2},{"p":"Durante siglos el meridiano cero del mundo no pasaba por Greenwich. ¿Por dónde pasaba?","o":["Por El Hierro","Por Cádiz","Por París","Por las Azores"],"c":0,"e":"Por la Punta de la Orchilla, en El Hierro, el extremo occidental del mundo conocido. Lo fijó Ptolomeo en el siglo II y se usó hasta 1884. Por eso a El Hierro la llaman la isla del Meridiano.","n":3},{"p":"¿Quién decidió en 1634 que el meridiano cero debía estar en El Hierro?","o":["El cardenal Richelieu","El rey de Castilla","La Royal Society","El Papa"],"c":0,"e":"Richelieu, que reunió a astrónomos y matemáticos para fijar un meridiano universal. Eligieron la Punta de la Orchilla, que además separaba limpiamente el Viejo Mundo del Nuevo.","n":3},{"p":"¿En qué fecha exacta terminó la conquista de Tenerife, y con ella la de Canarias?","o":["El 25 de julio de 1496","El 12 de octubre de 1492","El 1 de mayo de 1402","El 3 de agosto de 1500"],"c":0,"e":"El 25 de julio de 1496, cuando los menceyes se rindieron a Alonso Fernández de Lugo. Tenerife fue la última isla en caer.","n":3},{"p":"Colón, desde La Gomera, vio una cosa en Tenerife que asustó a su tripulación. ¿Qué?","o":["Un volcán en erupción","Una tormenta de arena","Un barco fantasma","Un eclipse"],"c":0,"e":"El volcán. Lo anotó en su diario, y el CSIC le ha dedicado un estudio entero para averiguar qué erupción fue exactamente la que vio en 1492.","n":3},{"p":"La primera villa que fundaron los conquistadores en Canarias sigue en pie. ¿Cuál es?","o":["Betancuria, en Fuerteventura","La Laguna, en Tenerife","Teguise, en Lanzarote","Telde, en Gran Canaria"],"c":0,"e":"Betancuria, que lleva el nombre de Béthencourt. Se fundó tierra adentro, lejos de la costa, precisamente para que no la vieran los piratas.","n":3},{"p":"El timple tiene cinco cuerdas, pero en algunas islas existe uno de cuatro con otro nombre. ¿Cuál?","o":["Contra en las occidentales y requinto en las orientales","Tiple en todas","Bandurria","Charanga"],"c":0,"e":"En La Palma y Tenerife lo llaman contra; en las islas orientales, requinto. Mismo instrumento, una cuerda menos y dos nombres.","n":3},{"p":"El faro que marca el antiguo meridiano cero, en Punta de la Orchilla, es más moderno de lo que parece. ¿De cuándo es?","o":["Se construyó entre 1924 y 1933","Del siglo XVI","De 1884, el año del cambio","De los años setenta"],"c":0,"e":"Se levantó entre 1924 y 1933, cuarenta años después de que el meridiano se mudara a Greenwich. Es el edificio civil más importante de El Hierro.","n":3},{"p":"¿Cómo se llamaban los aborígenes de La Palma?","o":["Benahoaritas","Bimbaches","Majos","Canarii"],"c":0,"e":"Benahoaritas, de Benahoare, el nombre que le daban a la isla. Su mencey más conocido, Tanausú, resistió en la Caldera de Taburiente hasta que lo engañaron para negociar.","n":3}],"terreno":[{"p":"¿Cuánto mide el Teide?","o":["3.055 m","3.420 m","3.715 m","4.102 m"],"c":2,"e":"3.715 metros. Es el pico más alto de España y, medido desde el fondo oceánico, una de las mayores elevaciones del planeta.","f":"rutas/teide-montana-blanca.html","n":1},{"p":"¿Cuántas islas habitadas tiene Canarias?","o":["Siete","Ocho","Nueve","Seis"],"c":1,"e":"Ocho. La Graciosa es oficialmente la octava desde 2018; antes se la consideraba un islote dependiente de Lanzarote.","f":"lagraciosa.html","n":1},{"p":"¿En qué isla está el Parque Nacional de Garajonay?","o":["La Palma","El Hierro","La Gomera","Tenerife"],"c":2,"e":"En La Gomera. Protege el mejor bosque de laurisilva que queda, un tipo de selva que cubría el Mediterráneo hace millones de años.","f":"rutas/garajonay-cima-gomera.html","n":1},{"p":"¿Cuál es el pico más alto de Gran Canaria?","o":["Roque Nublo","Pico de las Nieves","Roque Bentayga","Morro de la Agujereada"],"c":1,"e":"El Pico de las Nieves, con 1.949 metros. El Roque Nublo es más famoso y más fotogénico, pero se queda en 1.813.","f":"rutas/pico-nieves-ascenso.html","n":2},{"p":"¿Dónde está el Roque de los Muchachos?","o":["Tenerife","La Palma","Gran Canaria","El Hierro"],"c":1,"e":"En La Palma, a 2.426 metros. Arriba está uno de los mejores observatorios astronómicos del mundo, gracias a un cielo protegido por ley.","f":"rutas/roque-muchachos-cumbre.html","n":1},{"p":"El mar de nubes canario se forma por un fenómeno concreto. ¿Cuál?","o":["La inversión térmica con los alisios","El viento del Sáhara","Las corrientes frías de Canarias","La evaporación de los barrancos"],"c":0,"e":"La inversión térmica. Los alisios traen aire húmedo que choca con una capa de aire cálido en altura y se queda atrapado como un techo de algodón.","f":"rutas/mirador-chipeque-tenerife.html","n":2},{"p":"¿Cuál es el punto más alto de Fuerteventura?","o":["Montaña Tindaya","Pico de la Zarza","Morro Velosa","Montaña Cardón"],"c":1,"e":"El Pico de la Zarza, 807 metros, en la península de Jandía. Desde arriba se ve la playa de Cofete entera.","f":"rutas/pico-zarza-fuerte.html","n":3},{"p":"¿Qué isla es Reserva de la Biosfera entera y referente mundial en energía renovable?","o":["La Gomera","El Hierro","La Palma","La Graciosa"],"c":1,"e":"El Hierro. Su central hidroeólica de Gorona del Viento ha llegado a cubrir la demanda eléctrica de la isla durante semanas seguidas.","f":"elhierro.html","n":2},{"p":"La Caldera de Taburiente, ¿qué es realmente?","o":["Un cráter de impacto","Un enorme circo de erosión","Una caldera de explosión","Un valle glaciar"],"c":1,"e":"Un circo de erosión. No la formó una explosión: se la ha ido comiendo el agua durante cientos de miles de años sobre un edificio volcánico antiguo.","f":"rutas/caldera-taburiente-brecitos.html","n":3},{"p":"¿Qué isla es la más antigua geológicamente?","o":["Tenerife","Fuerteventura","La Palma","El Hierro"],"c":1,"e":"Fuerteventura, con unos 20 millones de años. Por eso está tan erosionada y es tan llana comparada con las occidentales.","f":"fuerteventura.html","n":2},{"p":"¿Y la más joven?","o":["El Hierro","La Palma","La Gomera","Lanzarote"],"c":0,"e":"El Hierro, con poco más de un millón de años. Es la más pequeña de las occidentales y la que tiene el volcanismo más reciente.","f":"elhierro.html","n":2},{"p":"¿Qué es un malpaís?","o":["Una zona de dunas","Una colada de lava sin erosionar","Un barranco sin salida","Un suelo salino"],"c":1,"e":"Una colada de lava reciente, rugosa y sin suelo, donde casi nada crece. El Malpaís de la Arena en Fuerteventura y el de Güímar en Tenerife son buenos ejemplos.","f":"rutas/malpais-guimar.html","n":2},{"p":"¿Dónde está el Barranco de Masca?","o":["Gran Canaria","La Gomera","Tenerife","La Palma"],"c":2,"e":"En Tenerife, en el macizo de Teno. El descenso hasta la playa está regulado: hay que reservar, pagar y llevar casco.","f":"rutas/masca-barranco.html","n":1},{"p":"Las dunas de Maspalomas, ¿de dónde viene su arena?","o":["Del Sáhara","Sobre todo de restos marinos de la propia isla","De la erosión de los barrancos","De un antiguo río"],"c":1,"e":"Sobre todo de sedimentos marinos, conchas y organismos triturados de la plataforma de la isla, no del Sáhara como se suele decir.","f":"rutas/dunas-maspalomas-gc.html","n":3},{"p":"¿Qué isla tiene el Charco de los Clicos, esa laguna verde junto al mar?","o":["Fuerteventura","Lanzarote","Gran Canaria","La Graciosa"],"c":1,"e":"Lanzarote, en El Golfo. El color verde se lo da un alga que vive en un agua muy salina, dentro de un cráter medio comido por el mar.","f":"rutas/mirador-charcoclicos-lanzarote.html","n":2},{"p":"La Graciosa es la octava isla. ¿Dónde está?","o":["Al norte de Lanzarote","Entre Tenerife y La Gomera","Al sur de Fuerteventura","Al oeste de La Palma"],"c":0,"e":"Justo al norte de Lanzarote, separada por el estrecho de El Río. Se ve entera desde el Mirador del Río.","n":1},{"p":"¿En qué isla está el Parque Nacional de Timanfaya?","o":["Lanzarote","Fuerteventura","Gran Canaria","La Palma"],"c":0,"e":"En Lanzarote. Es el paisaje que dejaron las erupciones del siglo XVIII, y sigue tan pelado que parece recién hecho.","n":1},{"p":"¿Qué es la calima?","o":["Polvo en suspensión que llega del Sáhara","Una niebla del mar","Un viento frío del norte","Una lluvia muy fina"],"c":0,"e":"Polvo africano en el aire. Tapa el sol, lo pone todo anaranjado, sube la temperatura y deja una capa fina encima del coche.","n":1},{"p":"¿Cuál es la isla más grande de Canarias?","o":["Tenerife","Gran Canaria","Fuerteventura","La Palma"],"c":0,"e":"Tenerife, con unos 2.034 km². Fuerteventura es la segunda y Gran Canaria la tercera.","n":1},{"p":"¿Dónde está el Roque Nublo?","o":["Gran Canaria","Tenerife","La Gomera","El Hierro"],"c":0,"e":"En el centro de Gran Canaria, a unos 1.800 m. Es el símbolo de la isla y se ve desde media cumbre.","n":1},{"p":"¿Qué continente tiene Canarias más cerca?","o":["África","Europa","América","Ninguno: está en mitad del Atlántico"],"c":0,"e":"África. Fuerteventura está a unos 100 km de la costa africana: más cerca de Marruecos que de cualquier otra isla del archipiélago occidental.","n":1},{"p":"¿Qué es la Cueva del Viento, en Icod?","o":["Un tubo volcánico","Una cueva marina","Un refugio aborigen","Una mina antigua"],"c":0,"e":"Un tubo volcánico: el conducto que dejó la lava al vaciarse por dentro mientras la superficie ya se había enfriado.","n":1},{"p":"¿Cómo se forma un tubo volcánico?","o":["La lava se vacía por dentro y deja el conducto","Lo excava el agua de lluvia","Es una grieta de un terremoto","Lo hicieron los aborígenes"],"c":0,"e":"La colada se enfría por fuera y forma una costra, pero por dentro la lava sigue corriendo. Cuando deja de manar, el conducto se vacía y queda el túnel.","n":2},{"p":"Los alisios son el viento que manda en Canarias. ¿De dónde soplan?","o":["Del nordeste","Del sur","Del oeste","Del sureste"],"c":0,"e":"Del nordeste. Por eso el norte de las islas está verde y el sur seco: la humedad se queda en la primera ladera que encuentra.","n":2},{"p":"¿Qué isla tiene el Mar de las Calmas?","o":["El Hierro","La Gomera","Lanzarote","Gran Canaria"],"c":0,"e":"El Hierro, en su costa sur. Se llama así porque queda resguardado del oleaje, y es uno de los mejores sitios de buceo de Europa.","n":2},{"p":"El Golfo, en El Hierro, es un valle enorme con forma de media luna. ¿Cómo se formó?","o":["Por un derrumbe gigante de la isla","Por la erosión de un río","Por un cráter que explotó","Por el desgaste del mar"],"c":0,"e":"Por un deslizamiento: media isla se vino abajo de golpe y se fue al fondo del mar. Lo que ves es la cicatriz, y el valle es lo que quedó al pie.","n":2},{"p":"¿En qué isla está la playa de Cofete?","o":["Fuerteventura","Lanzarote","Gran Canaria","Tenerife"],"c":0,"e":"En Fuerteventura, en la península de Jandía. Son doce kilómetros de arena con la montaña detrás y ninguna carretera asfaltada.","n":2},{"p":"La Cueva del Viento tiene un récord. ¿Cuál?","o":["Es el mayor tubo volcánico de Europa","Es la cueva más profunda de España","Es la cueva con más pinturas rupestres","Es la cueva más visitada del mundo"],"c":0,"e":"El mayor de Europa, con más de 18 kilómetros topografiados. En el ranking mundial las fuentes discrepan entre el quinto y el sexto puesto, por detrás de varios tubos de Hawái, pero en Europa no hay ninguno que se le acerque.","n":3},{"p":"La Cueva del Viento tiene una estructura que no se ha descrito en ningún otro sitio del mundo. ¿Cuál?","o":["Tres niveles de galerías superpuestos","Un lago interior salado","Hielo permanente","Una salida al mar"],"c":0,"e":"Tres pisos de galerías, uno encima de otro y conectados entre sí. De los 18,5 km solo se visitan 200 metros: el resto queda para la ciencia.","n":3},{"p":"¿Qué volcán formó la Cueva del Viento, y hace cuánto?","o":["El Pico Viejo, hace unos 27.000 años","El Teide, hace 500 años","Timanfaya, hace 300 años","Un volcán submarino, hace un millón de años"],"c":0,"e":"Las lavas de la primera fase eruptiva del Pico Viejo, hace unos 27.000 años. Dentro se han encontrado casi 200 especies, muchas que no viven en ningún otro sitio.","n":3},{"p":"El Teide es el pico más alto de España. Pero si lo mides desde su base, en el fondo del mar, ¿qué puesto ocupa en el mundo?","o":["El tercer volcán más alto","El primero","El décimo","El vigésimo"],"c":0,"e":"El tercero del mundo medido desde el fondo oceánico. Lo que asoma son 3.715 metros, pero por debajo del agua queda mucho más volcán.","n":3},{"p":"¿Cuándo dejó La Graciosa de ser un islote para ser oficialmente la octava isla?","o":["En 2018","En 1982","En 2005","En 2023"],"c":0,"e":"El 26 de junio de 2018, cuando el Senado aprobó la moción por unanimidad. Fue una pelea de años de sus propios vecinos, que no llegan a 750.","n":3},{"p":"El himno de Canarias cambió una palabra en 2026 por La Graciosa. ¿Cuál?","o":["De 'siete peñas' a 'ocho peñas'","De 'siete islas' a 'ocho islas'","De 'mis Islas Canarias' a 'nuestras Islas Canarias'","De 'repartido' a 'repartidas'"],"c":0,"e":"De 'siete peñas' a 'ocho peñas'. El verso queda 'Repartido en ocho peñas late el pulso de mi alma'. Lo aprobó el Parlamento por unanimidad en la Ley 2/2026, de 27 de mayo, y el 30 de mayo, Día de Canarias, ya se cantó así.","n":3},{"p":"¿Cuál es el punto más occidental de España?","o":["La Punta de la Orchilla, en El Hierro","Finisterre, en Galicia","La Punta de Teno, en Tenerife","La Punta de Jandía, en Fuerteventura"],"c":0,"e":"La Punta de la Orchilla, en El Hierro. Durante siglos fue también el final del mundo conocido y por ahí pasaba el meridiano cero.","n":3},{"p":"El Archipiélago Chinijo lo forman varias islas e islotes. ¿Cuál es la mayor?","o":["La Graciosa","Alegranza","Montaña Clara","Lobos"],"c":0,"e":"La Graciosa, con unos 29 km². Le siguen Alegranza y Montaña Clara, más los roques del Este y del Oeste. Lobos no pertenece: ese está entre Lanzarote y Fuerteventura.","n":3},{"p":"¿Qué altura máxima tiene La Graciosa?","o":["266 metros","12 metros","870 metros","1.200 metros"],"c":0,"e":"266 metros, en las Agujas Grandes. Es una isla casi llana, de arena y conos bajos, sin una sola carretera asfaltada.","n":3}],"naturaleza":[{"p":"¿Qué ave es el símbolo natural de Canarias?","o":["El canario silvestre","El cernícalo","La pardela cenicienta","El guirre"],"c":0,"e":"El canario silvestre. Es verdoso y discreto, nada que ver con el amarillo de jaula, que es fruto de siglos de cría selectiva.","f":null,"n":1},{"p":"El drago canario puede vivir siglos. ¿Qué tiene de raro su savia?","o":["Es dulce","Se vuelve roja al aire","Brilla de noche","Huele a azufre"],"c":1,"e":"Se vuelve roja al contacto con el aire, y de ahí lo de sangre de drago. Se usó durante siglos como tinte y como remedio.","f":"rutas/drago-milenario-gomera.html","n":2},{"p":"¿Qué es la laurisilva?","o":["Un pinar de altura","Un bosque de niebla subtropical","Un matorral costero","Un bosque plantado"],"c":1,"e":"Un bosque de niebla subtropical, reliquia de los que cubrían el Mediterráneo hace millones de años. Vive del mar de nubes, no de la lluvia.","f":"rutas/cubo-galga-lapalma.html","n":1},{"p":"¿Qué lagarto gigante estuvo a punto de extinguirse en El Hierro?","o":["El lagarto de Salmor","El perenquén","El lisneja","El lagarto tizón"],"c":0,"e":"El lagarto gigante de El Hierro, llamado de Salmor. Se creía extinguido hasta que en 1974 se encontró una pequeña población en un risco.","f":"rutas/roques-salmor-hierro.html","n":2},{"p":"El pino canario tiene una habilidad poco común entre las coníferas. ¿Cuál?","o":["Da frutos comestibles","Rebrota después de un incendio","Crece bajo el agua","Pierde la hoja en invierno"],"c":1,"e":"Rebrota tras el fuego. Su corteza gruesa protege el tronco y vuelve a echar hojas desde la madera quemada, cosa rarísima en un pino.","f":null,"n":2},{"p":"¿Qué mamífero marino se ve con más frecuencia entre Tenerife y La Gomera?","o":["El cachalote","El calderón tropical","La orca","La ballena azul"],"c":1,"e":"El calderón tropical. Hay una población residente todo el año en esa franja de mar, una de las pocas del mundo tan estables.","f":null,"n":2},{"p":"La tabaiba y el cardón son plantas típicas del piso bajo canario. ¿De qué se defienden así?","o":["Del frío","De la sequía","Del viento salino","De los insectos"],"c":1,"e":"De la sequía. Son suculentas: almacenan agua y reducen la superficie de hoja al mínimo para no perderla.","f":null,"n":2},{"p":"¿Qué tienen de especial los cielos de La Palma?","o":["Están protegidos por una ley","No llueve nunca","No hay nubes en verano","Se ven auroras"],"c":0,"e":"Están protegidos por ley desde 1988, la llamada Ley del Cielo, que limita el alumbrado y las rutas aéreas para proteger el observatorio.","f":"rutas/roque-muchachos-cumbre.html","n":3},{"p":"¿Qué es el tajinaste rojo?","o":["Una planta con una lanza de flores rojas","Un pájaro de las cumbres","Un pez de los charcos","Un tipo de lava"],"c":0,"e":"Una planta sin ramas, con forma de lanza, que puede llegar a los tres metros. La llaman también sangre del Teide, y en primavera tiñe de rojo Las Cañadas.","n":1},{"p":"¿Qué árbol es el símbolo vegetal de Canarias?","o":["La palmera canaria","El pino canario","El drago","El laurel"],"c":0,"e":"La palmera canaria (Phoenix canariensis). Lo dice una ley de 1991, que repartió un animal y una planta a cada isla y al archipiélago entero.","n":1},{"p":"¿Dónde está el Drago Milenario?","o":["En Icod de los Vinos","En Teror","En Haría","En Vallehermoso"],"c":0,"e":"En Icod de los Vinos, al norte de Tenerife. Mide unos 22 metros y es el drago más grande que se conoce.","n":1},{"p":"¿Cuántos parques nacionales hay en Canarias?","o":["Cuatro","Uno","Dos","Siete"],"c":0,"e":"Cuatro: Teide, Caldera de Taburiente, Garajonay y Timanfaya. De los dieciséis que hay en toda España, cuatro están aquí.","n":1},{"p":"La pardela cenicienta, ¿qué tipo de animal es?","o":["Un ave marina","Un pez","Una tortuga","Un murciélago"],"c":0,"e":"Un ave marina que se pasa la vida en mar abierto y solo vuelve a tierra para criar. Canarias es una de sus grandes casas de cría.","n":1},{"p":"El bosque de laurisilva vive casi siempre mojado. ¿De dónde saca el agua?","o":["De la niebla que traen los alisios","De los ríos de la cumbre","Del rocío del amanecer","De pozos subterráneos"],"c":0,"e":"De la niebla. Los alisios empujan el mar de nubes contra la ladera y las hojas van peinando esa humedad, gota a gota. Por eso se le llama lluvia horizontal.","n":1},{"p":"¿Qué protege el Parque Nacional de Garajonay?","o":["Un bosque de laurisilva","Un campo de lava","Un acantilado marino","Unas dunas"],"c":0,"e":"La mayor mancha de laurisilva que queda, en La Gomera. Un bosque de niebla que ya existía cuando Europa era otra cosa.","n":1},{"p":"Canarias es uno de los mejores sitios de Europa para ver una cosa. ¿Cuál?","o":["Ballenas y delfines","Osos","Flamencos","Focas monje"],"c":0,"e":"Cetáceos. En el canal entre Tenerife y La Gomera hay calderones y delfines mulares todo el año, sin que tengan que migrar.","n":1},{"p":"¿Qué es la retama del Teide?","o":["El arbusto que domina la cumbre","Un musgo de las paredes","Un ave de presa","Una piedra volcánica"],"c":0,"e":"El arbusto que manda en lo alto del Teide. Aguanta un frío y una sequedad que acabarían con casi cualquier otra planta.","n":1},{"p":"¿Qué es un lagarto tizón?","o":["Un lagarto común en Tenerife","Un pez de roca","Un escarabajo negro","Un tipo de lagartija importada"],"c":0,"e":"El lagarto que te cruzas en cualquier sendero de Tenerife. De tizón le viene el nombre: los machos tiran a negro.","n":1},{"p":"¿De qué se alimenta sobre todo el pinzón azul?","o":["De piñones del pino canario","De insectos","De frutos de la laurisilva","De néctar de flores"],"c":0,"e":"De las semillas del pino canario. Tiene el pico ancho y fuerte precisamente para eso, y por eso solo vive donde hay pinar.","n":2},{"p":"Las palomas turqué y rabiche, ¿dónde viven?","o":["Solo en la laurisilva","En los acantilados del sur","En los pinares de cumbre","En los pueblos, como las demás"],"c":0,"e":"Solo en el monteverde. Son endémicas de Canarias y dependen por completo de ese bosque: se comen sus frutos y le reparten las semillas.","n":2},{"p":"¿Qué es el angelote?","o":["Un tiburón que se entierra en la arena","Un pez de colores de los charcos","Una medusa grande","Un ave marina blanca"],"c":0,"e":"Un tiburón plano que se esconde bajo la arena esperando a que pase la cena. Está en peligro crítico en todo el mundo y aquí lo llaman el lince ibérico de los mares.","n":2},{"p":"Hay dos islas donde no hay laurisilva. ¿Cuáles?","o":["Lanzarote y Fuerteventura","El Hierro y La Gomera","Tenerife y Gran Canaria","La Palma y El Hierro"],"c":0,"e":"Lanzarote y Fuerteventura: son las más secas y los alisios no les dejan bastante humedad. La laurisilva necesita niebla, y allí no la hay.","n":2},{"p":"Cada otoño los cabildos piden apagar luces por las noches. ¿Por qué?","o":["Los pollos de pardela se desorientan y caen","Para ahorrar electricidad","Para ver mejor las estrellas","Por las tortugas que desovan"],"c":0,"e":"Porque en octubre y noviembre las crías de pardela hacen su primer vuelo de noche, las luces las deslumbran y acaban en el suelo sin poder despegar. Solo en Tenerife se han llegado a recoger más de 3.300 en un otoño.","n":2},{"p":"¿Cuántos años se le calculan al Drago Milenario de Icod?","o":["Entre 800 y 1.000","Unos 200","Unos 3.000","Más de 5.000"],"c":0,"e":"Entre 800 y 1.000, que ya es decir. Lo de milenario es más apodo que medida: los dragos no hacen anillos de crecimiento, así que la edad siempre es una estimación.","n":2},{"p":"En la Caldera de Bandama crece un arbusto que no existe en ningún otro sitio del mundo. ¿Cómo se llama?","o":["Dama de Bandama","Tajinaste de Bandama","Cardón del cráter","Verode de Tafira"],"c":0,"e":"La Dama de Bandama (Parolinia glabriuscula). Un arbusto que cabe entero dentro de un agujero de un kilómetro, y fuera de ahí no hay.","n":2},{"p":"Las palomas turqué y rabiche hacen una cosa que las demás palomas no hacen. ¿Cuál?","o":["Ponen un solo huevo","Anidan en el suelo","No vuelan de noche","Crían dos veces al año"],"c":0,"e":"Ponen un huevo y no dos. En un bosque cerrado, con poca comida y pocos depredadores, sale más a cuenta criar uno bien que dos a medias.","n":3},{"p":"La violeta del Teide no crece a cualquier altura. ¿A partir de cuál?","o":["Por encima de los 2.200 m","Por encima de los 800 m","Por encima de los 1.200 m","A cualquier altura del parque"],"c":0,"e":"Por encima de los 2.200 metros, sobre escorias y pumitas. Es de las plantas que viven más alto de España.","n":3},{"p":"El símbolo animal oficial de Gran Canaria sorprende a casi todo el mundo. ¿Cuál es?","o":["El perro de presa canario","El guirre","El lagarto gigante","La pardela"],"c":0,"e":"El perro de presa canario. Es el único símbolo animal de las islas que no es un animal salvaje.","n":3},{"p":"¿Qué ave es el símbolo oficial de La Palma?","o":["La graja","La pardela","El guirre","El pinzón azul"],"c":0,"e":"La graja, el cuervo de pico rojo que anda por los riscos de la isla. El pinzón azul es el de Tenerife.","n":3},{"p":"La retama del Teide se llama Cytisus supranubius. ¿Qué significa ese apellido?","o":["Por encima de las nubes","De flor blanca","De la montaña sagrada","Que resiste la nieve"],"c":0,"e":"Por encima de las nubes, que es justo donde vive: el mar de nubes se queda abajo y ella florece al sol, en un sitio donde casi nada aguanta.","n":3},{"p":"El angelote sobrevive en Canarias y casi en ningún otro sitio. ¿Por qué aquí sí?","o":["Porque aquí no se faena con arrastre","Porque el agua está más caliente","Porque no tiene depredadores","Porque se reproduce más rápido"],"c":0,"e":"Porque en estas aguas no hay pesca de arrastre, que es lo que lo barrió del resto del Atlántico. No es que a Canarias le sobre suerte: es que le faltan redes de fondo.","n":3},{"p":"Al lagarto gigante de El Hierro se le ha llegado a llamar algo muy concreto. ¿Qué?","o":["La especie de lagarto más rara del mundo","El reptil más grande de Europa","El lagarto más venenoso","El único lagarto que nada"],"c":0,"e":"La especie de lagarto más rara del mundo. Se le dio por extinguido y reapareció en los riscos de Tibataje, en El Hierro.","n":3},{"p":"La laurisilva es un bosque que en Europa casi desapareció. ¿De qué época es un resto?","o":["De la Era Terciaria","De la última glaciación","De la época romana","De la conquista castellana"],"c":0,"e":"De la Era Terciaria. Cubría buena parte del Mediterráneo, las glaciaciones se lo llevaron por delante y aquí, con un clima que apenas cambió, aguantó.","n":3},{"p":"El tajinaste rojo se llama Echium wildpretii por alguien. ¿Por quién?","o":["Un horticultor suizo del Jardín Botánico","Un rey de España","Un botánico inglés que lo pintó","Un pastor que lo encontró"],"c":0,"e":"Por Hermann Wildpret, jardinero mayor del Jardín Botánico de La Orotava en el siglo XIX. Su bisnieto, Wolfredo Wildpret, acabó siendo uno de los grandes botánicos de Canarias.","n":3},{"p":"¿Qué parte del territorio de Canarias está protegida ambientalmente?","o":["Alrededor de la mitad","Un 10 %","Un 25 %","Más del 80 %"],"c":0,"e":"Cerca de la mitad del suelo del archipiélago tiene alguna figura de protección. Entre parques nacionales, parques naturales, reservas y monumentos, cuesta andar por Canarias sin pisar algo protegido.","n":3},{"p":"La hubara canaria es el ave símbolo de una isla. ¿De cuál?","o":["Fuerteventura","La Gomera","Tenerife","La Palma"],"c":0,"e":"De Fuerteventura. Es un ave de llano, de las que corren antes que volar, y necesita justo el terreno abierto que más se urbaniza.","n":3}],"gastro":[{"p":"¿Con qué se hace el mojo picón?","o":["Pimienta palmera y ajo","Tomate y cebolla","Pimentón y vinagre de Jerez","Guindilla y perejil"],"c":0,"e":"Pimienta palmera (o picona) majada con ajo, aceite, vinagre y sal. El pimentón es un atajo moderno, no la receta de siempre.","n":1},{"p":"Las papas arrugadas se cuecen de una forma concreta. ¿Cuál?","o":["En mucha agua con sal gorda","Al vapor, sin sal","Fritas en aceite abundante","Al horno envueltas en papel"],"c":0,"e":"Se cuecen con mucha sal gorda y poca agua, y al final se dejan secar al fuego para que la piel quede arrugada y salada.","n":1},{"p":"¿Qué es el queso majorero?","o":["Un queso de cabra de Fuerteventura","Un queso de oveja de Lanzarote","Un queso fresco de vaca de La Palma","Un queso ahumado de El Hierro"],"c":0,"e":"De cabra majorera, en Fuerteventura. 'Majorero' es el gentilicio de la isla.","n":1},{"p":"¿Qué es un guachinche?","o":["Una bodega familiar donde se come","Un mercado de productos del campo","Una romería con comida","Un puesto de pescado en el muelle"],"c":0,"e":"Nació en el norte de Tenerife: casas que vendían su propio vino y servían algo de comer. Hoy están regulados y tienen temporada y carta limitadas.","n":1},{"p":"¿Qué es el ron miel?","o":["Ron con miel de abeja","Ron envejecido en barrica de pino","Ron con miel de palma","Aguardiente de caña sin filtrar"],"c":0,"e":"Ron y miel de abeja. El Ronmiel de Canarias es uno de los pocos productos canarios con Indicación Geográfica Protegida.","n":1},{"p":"En Canarias, ¿qué es el millo?","o":["El maíz","El trigo","La cebada","El mijo"],"c":0,"e":"Millo es maíz. De ahí el gofio de millo, la piña de millo (la mazorca) y el frangollo.","n":1},{"p":"¿Cuál es el ingrediente que define al mojo verde?","o":["El cilantro","La lechuga","El pimiento verde","La albahaca"],"c":0,"e":"Cilantro, majado con ajo, aceite y vinagre. Hay quien lo hace con perejil, pero el verde de toda la vida es de cilantro.","n":1},{"p":"¿Qué es un barraquito?","o":["Un café en capas con leche condensada y licor","Un vino dulce de postre","Un bocadillo de carne adobada","Un licor de plátano"],"c":0,"e":"Leche condensada, licor, café, leche y espuma, servido sin remover para que se vean las capas, con canela y piel de limón por encima.","n":1},{"p":"¿Qué es el quesillo canario?","o":["Un flan hecho con leche condensada","Un queso fresco muy tierno","Un queso pequeño de postre","Una cuajada con miel"],"c":0,"e":"A pesar del nombre no lleva queso: es un flan de huevo y leche condensada, con los agujeritos que le dan el nombre.","n":1},{"p":"¿Qué verdura da nombre a uno de los potajes más típicos de Canarias?","o":["Los berros","Las acelgas","Las espinacas","Los grelos"],"c":0,"e":"El potaje de berros, con piña de millo, papas y costillas. Los berros crecen en las galerías y los nacientes de agua.","n":1},{"p":"¿Cuál es el gran cultivo de exportación de Canarias?","o":["El plátano","La naranja","La uva","El olivo"],"c":0,"e":"El plátano, protegido por la IGP 'Plátano de Canarias'. Antes fueron la caña de azúcar, el vino y la cochinilla.","n":1},{"p":"¿Qué es el conejo en salmorejo?","o":["Conejo guisado en un adobo de vino, ajo y especias","Conejo con la sopa fría andaluza","Conejo al horno con miel de palma","Conejo frito con gofio"],"c":0,"e":"Nada que ver con el salmorejo cordobés: aquí el salmorejo es un adobo de vino, ajo, pimienta, tomillo y pimentón en el que se macera el conejo antes de guisarlo.","n":1},{"p":"El vino de La Geria, en Lanzarote, crece en unas condiciones muy particulares. ¿Cuáles?","o":["En hoyos cavados en el picón","En terrazas de piedra junto al mar","Bajo malla, para protegerlo del sol","En invernaderos de plástico"],"c":0,"e":"Cada cepa va en un hoyo abierto en la ceniza volcánica, rodeado de un muro de piedra en media luna que la protege del viento. El picón retiene la humedad de la noche.","n":2},{"p":"¿Qué pescado da nombre a uno de los platos más conocidos de la cocina canaria?","o":["La vieja","La lubina","El atún","La merluza"],"c":0,"e":"La vieja sancochada con papas y mojo. Es un pez loro de los fondos rocosos, muy apreciado en las islas.","n":2},{"p":"El bienmesabe canario, ¿qué lleva?","o":["Almendra, huevo y azúcar","Plátano y chocolate","Gofio y miel de palma","Queso fresco y canela"],"c":0,"e":"Almendra molida, huevo, azúcar y limón. En Tejeda, en Gran Canaria, tiene fama propia.","n":2},{"p":"En una carta canaria, ¿qué es una piña de millo?","o":["Una mazorca de maíz","Una piña tropical pequeña","Un pan redondo de maíz","Un racimo de plátanos"],"c":0,"e":"La mazorca. Va en el potaje de berros y en las papas con costillas, y despista a todo el que la pide esperando fruta.","n":2},{"p":"El almogrote es una pasta de queso curado. ¿De qué isla?","o":["La Gomera","Lanzarote","Fuerteventura","Gran Canaria"],"c":0,"e":"De La Gomera. Se raspa queso de cabra muy curado y se maja con ajo, pimienta picona y aceite hasta que queda una pasta para untar.","n":2},{"p":"¿Qué es el frangollo?","o":["Un postre de harina de millo con leche, limón y pasas","Un guiso de carne con garbanzos","Un pan de trigo y miel","Una sopa de pescado con gofio"],"c":0,"e":"Harina gruesa de millo cocida con leche, canela, limón, pasas y almendras. Se toma frío, a veces con miel de palma por encima.","n":2},{"p":"La quesadilla es el dulce más conocido de una isla. ¿De cuál?","o":["El Hierro","La Palma","La Gomera","Tenerife"],"c":0,"e":"De El Hierro, y nada que ver con la mexicana: es un pastelito de queso fresco herreño con matalahúva (anís), limón y canela, con forma de flor.","n":2},{"p":"¿Qué es un escaldón?","o":["Gofio amasado con caldo o potaje caliente","Un guiso de papas muy picante","Pescado cocido en agua de mar","Un pan tostado con mojo"],"c":0,"e":"Se hace de dos maneras. La espesa lleva el potaje entero, con sus trozos de costilla y verdura escachados, y encima queso de cabra, cebolla cruda y los dos mojos; esa es la de la provincia de Santa Cruz de Tenerife. La otra va solo con el caldo y menos gofio, así que queda más suelta.","n":2},{"p":"¿Qué pescado lleva tradicionalmente el sancocho canario?","o":["Cherne salado","Sardinas frescas","Pulpo","Bacalao fresco"],"c":0,"e":"Cherne (o corvina) en salazón, desalado y cocido con papas y batata, con mojo y pella de gofio. Plato de Semana Santa.","n":2},{"p":"La miel de palma se hace en una sola isla. ¿En cuál?","o":["La Gomera","La Palma","El Hierro","Fuerteventura"],"c":0,"e":"En La Gomera. Los guaraperos trepan a la palmera canaria para sacarle el guarapo (la savia) y luego se cuece durante horas hasta que espesa.","n":2},{"p":"¿Qué son las jareas?","o":["Pescado abierto y secado al sol y al viento","Papas cortadas muy finas y fritas","Tiras de carne de cabra en adobo","Higos secos ensartados"],"c":0,"e":"Pescado (viejas, caballas) abierto en canal, salado y puesto a secar al aire. Era la forma de guardarlo antes de las neveras.","n":2},{"p":"Canarias produce el único café que se cultiva comercialmente en Europa. ¿Dónde?","o":["El Valle de Agaete, en Gran Canaria","El Valle de La Orotava, en Tenerife","El Valle de Aridane, en La Palma","El Valle Gran Rey, en La Gomera"],"c":0,"e":"En el Valle de Agaete, al noroeste de Gran Canaria, bajo la sombra de aguacateros y naranjeros. Es el cafetal más al norte del mundo.","n":2},{"p":"El gofio es prehispánico, pero el millo llegó de América. ¿Con qué cereal lo hacían los aborígenes?","o":["Cebada","Trigo","Centeno","Avena"],"c":0,"e":"Con cebada. El trigo y sobre todo el millo son posteriores a la conquista; hoy el de millo manda en las islas orientales y el de trigo en las occidentales.","n":3},{"p":"Las Papas Antiguas de Canarias llevan un sello europeo. ¿Es DOP o IGP, y cuántas variedades ampara?","o":["DOP, 29 variedades","IGP, 29 variedades","DOP, 8 variedades","IGP, 12 variedades"],"c":0,"e":"Denominación de Origen Protegida, que ampara 29 variedades llamadas 'antiguas', 'de color' o 'de la tierra'. Fue la primera DOP de papas de España.","n":3},{"p":"El queso majorero fue el primero de España en algo. ¿En qué?","o":["El primer queso de cabra con Denominación de Origen","El primero en exportarse a América","El primer queso con sello ecológico","El primero elaborado con cuajo vegetal"],"c":0,"e":"En 1996 fue la primera Denominación de Origen Protegida de Canarias y la primera de España para un queso de cabra.","n":3},{"p":"Un queso canario con DOP se cuaja sin cuajo animal. ¿Cuál y con qué?","o":["El de Flor de Guía, con flor de cardo","El palmero, con jugo de higuera","El majorero, con flor de tabaiba","El herreño, con vinagre de vino"],"c":0,"e":"El queso de Flor de Guía, en Gran Canaria, es el único queso de Canarias que cuaja la leche con un coagulante vegetal: la infusión de la flor del cardo. De ahí su nombre.","n":3},{"p":"El vino de tea de La Palma coge su sabor de un envase muy concreto. ¿De cuál?","o":["Barricas de corazón de pino canario","Tinajas de barro enterradas","Toneles de castaño tostado","Odres de piel de cabra"],"c":0,"e":"De barricas ('pipas') hechas con la tea, el corazón resinoso del pino canario. Solo se autoriza en la subzona norte de la isla y con un máximo de seis meses en la madera.","n":3},{"p":"Shakespeare mencionó el vino de Canarias en varias obras. ¿En cuál está la cita más famosa?","o":["Enrique IV","Hamlet","Macbeth","El rey Lear"],"c":0,"e":"En la segunda parte de Enrique IV, donde se dice de él que es 'un vino maravillosamente penetrante que perfuma la sangre'. Lo llamaba 'canary' y 'sack', y también lo cita en Las alegres comadres de Windsor y en Noche de Reyes.","n":3},{"p":"La miel de palma no puede llamarse 'miel' en la etiqueta. ¿Por qué?","o":["La norma europea reserva la palabra para la miel de abeja","Lleva azúcar añadido","No se filtra","Se elabora fuera de la Unión Europea"],"c":0,"e":"Porque la definición europea de miel solo admite la de abeja. En el bote aparece como savia de palma o sirope de palma, aunque en las islas nadie la llama de otra forma.","n":3},{"p":"El postre Príncipe Alberto, ¿de qué isla salió?","o":["La Palma","Tenerife","Gran Canaria","La Gomera"],"c":0,"e":"De La Palma, donde lo creó la repostera Matilde Arroyo. Es una crema de chocolate con almendra y avellana sobre bizcocho mojado en café.","n":3},{"p":"La IGP Plátano de Canarias solo ampara los cultivos hasta cierta altura. ¿Cuál?","o":["Por debajo de los 500 metros","Por debajo de los 200 metros","Por debajo de los 800 metros","No hay límite de altura"],"c":0,"e":"Solo los terrenos agrarios por debajo de los 500 metros sobre el nivel del mar. Por encima no cuaja bien la fruta.","n":3},{"p":"Te sirven un escaldón con unos trozos grandes de cebolla cruda en la orilla del plato. ¿Para qué son?","o":["Para usarlos de cuchara","Para quitarle el picante al mojo","Para que el gofio no se enfríe","Para adornar: no se comen"],"c":0,"e":"De cuchara. Se coge el gajo de cebolla, se usa para llevarse el escaldón a la boca y después te comes la cebolla. Esto no se aprende leyendo una receta: se aprende sentado a la mesa.","n":3},{"p":"El almogrote gomero desciende de una salsa medieval española. ¿Cuál?","o":["El almodrote","El alioli","El salmorejo","El adobo"],"c":0,"e":"El almodrote, muy común en la España medieval: queso curado, ajos asados y aceite. El almogrote le añadió el tomate, que entonces no existía en Europa.","n":3},{"p":"El barraquito debe su nombre a algo muy concreto. ¿A qué?","o":["Al apodo de un cliente de un bar de Santa Cruz","A la barra de los bares donde se servía","Al barranco de donde venía la leche","A un barco que traía el licor"],"c":0,"e":"A Sebastián Rubio, apodado 'Barraquito', cliente habitual del Bar Imperial de Santa Cruz de Tenerife, que pedía siempre su café con leche condensada, licor, piel de limón y canela.","n":3}],"palabras":[{"p":"¿Qué es una guagua?","o":["Un autobús","Un taxi compartido","Una furgoneta de reparto","Un barco entre islas"],"c":0,"e":"El autobús. Es seguramente la palabra canaria más conocida fuera de las islas, y se usa igual en Cuba, Puerto Rico y Santo Domingo.","n":1},{"p":"¿Qué son las cotufas?","o":["Palomitas de maíz","Papas fritas de bolsa","Chochos o altramuces","Castañas asadas"],"c":0,"e":"Las palomitas de maíz, las de ver una película. Es de las primeras palabras que pilla cualquiera que venga de fuera.","n":1},{"p":"En Canarias, ¿qué son las cholas?","o":["Las chanclas","Las zapatillas de deporte","Las botas de monte","Los calcetines gordos"],"c":0,"e":"Las chanclas, sobre todo las de playa. A las de andar por casa se les dice 'cholas de levantar'. En la península la misma palabra significa otra cosa muy distinta.","n":1},{"p":"Si un canario suelta un \"¡ños!\", ¿qué está expresando?","o":["Sorpresa","Agradecimiento","Despedida","Hambre"],"c":0,"e":"Sorpresa, y según el tono también fastidio. Se considera una forma recortada de una palabra bastante más gruesa, igual que pasa con 'concio'.","n":1},{"p":"Te invitan a \"un enyesque\". ¿A qué te invitan?","o":["A una tapa o aperitivo","A una copa de ron","A dar un paseo","A echar una siesta"],"c":0,"e":"A picar algo: una tapa, un aperitivo. Palabra muy de bar y muy viva, documentada en la prensa canaria ya en los años treinta.","n":2},{"p":"\"Está en la gaveta de arriba\". ¿Dónde está?","o":["En el cajón de arriba","En el armario del pasillo","En la azotea","En el estante más alto de la cocina"],"c":0,"e":"En el cajón. Gaveta es el cajón corredizo de cualquier mueble, y en Canarias no se dice casi de otra forma.","n":2},{"p":"\"Chacho, ¿tú viste eso?\". ¿Qué está haciendo ese \"chacho\"?","o":["Llamar la atención o marcar sorpresa","Insultar con cariño","Pedir perdón","Decir que se va"],"c":0,"e":"Es una fórmula para dirigirse a alguien de tú a tú, llamar su atención o marcar sorpresa. Sale de 'muchacho', comiéndose la primera sílaba.","n":2},{"p":"¿Qué es un baifo?","o":["Una cría de cabra","Un pez de charco","Un viento del sur","Un tipo de queso"],"c":0,"e":"El cabrito, la cría de la cabra. Es una de las pocas palabras de los aborígenes que sigue en uso diario y está recogida en el diccionario de la Academia.","n":2},{"p":"Las palomitas de maíz no se llaman igual en todas las islas. ¿Cómo es el reparto?","o":["Cotufas en las occidentales y roscas en las orientales","Roscas en las occidentales y cotufas en las orientales","Cotufas en las siete islas","Roscas solo en La Gomera"],"c":0,"e":"Cotufas en Tenerife, La Gomera, La Palma y El Hierro; roscas en Gran Canaria, Lanzarote y Fuerteventura. El diccionario de la RAE avisa además de que la Academia dio 'cotufa' por palabra general de toda España, 'lo cual no parece cierto'.","n":3},{"p":"\"A Juan se le fue el baifo\". ¿Qué hizo Juan?","o":["Metió la pata diciendo lo que no debía","Se quedó dormido","Se fue sin pagar","Perdió una apuesta"],"c":0,"e":"Se le escapó lo que no tenía que decir. Es de las expresiones que más desconciertan a quien no es de aquí, porque el baifo no pinta nada en la frase.","n":3},{"p":"De estas cuatro, ¿cuál viene de la lengua de los aborígenes canarios?","o":["Perenquén","Guagua","Gaveta","Enyesque"],"c":0,"e":"Perenquén, la lagartija de pared. Guagua llegó de América, y gaveta y enyesque son de origen peninsular y portugués.","n":3},{"p":"Aquí una chola es una chancla. ¿Qué significa esa misma palabra en la península?","o":["La cabeza","Una moneda antigua","Una silla baja","Una chaqueta"],"c":0,"e":"La cabeza, de donde sale lo de 'estar mal de la chola'. Aquí, en cambio, es calzado: la misma palabra, dos caminos distintos.","n":3},{"p":"En Gran Canaria, a los globos de inflar se les llama de otra forma. ¿Cuál?","o":["Sopladeras","Infladeras","Bufaderas","Resopladeras"],"c":0,"e":"Sopladeras, de soplar. Tiene gracia que el diccionario de la RAE la daba por casi perdida hace años, y en Gran Canaria se sigue oyendo tan tranquila.","n":3},{"p":"¿Qué es un pulóver?","o":["Una sudadera o un suéter fino","Una camiseta","Una gorra","Un abrigo grueso"],"c":0,"e":"Una sudadera o un suéter finito, de los de echarse por encima. Viene del inglés 'pull over', de ponérselo por la cabeza, como 'naife', el cuchillo del plátano, que sale de 'knife'.","n":2},{"p":"Alguien destapa una olla, pone cara rara y suelta un \"¡fo!\". ¿Qué pasa?","o":["Que huele mal","Que está muy caliente","Que se ha quemado","Que falta sal"],"c":0,"e":"Fo es asco, y casi siempre mal olor. Es tan canaria que cruzó el Atlántico: también se usa en Puerto Rico.","n":1},{"p":"\"Dame un fisco de pan\". ¿Cuánto pan te están pidiendo?","o":["Un trocito","Media barra","Una barra entera","Las migas del plato"],"c":0,"e":"Un fisco es una pizca, un pedacito. También se oye fisquito, que es todavía menos.","n":1},{"p":"Te invitan a un tenderete. ¿A qué vas?","o":["A una fiesta con comida, bebida y cantar","A un mercadillo de artesanía","A una reunión de vecinos","A tender la ropa"],"c":0,"e":"A pasarlo bien: se come, se bebe, se charla y se canta. Lo del puesto de mercado es el tenderete peninsular, aquí es otra cosa.","n":1},{"p":"¿Qué es un chinijo?","o":["Algo o alguien muy pequeño","Un pescado de charco","Un guiso de fiesta","Un viento flojo"],"c":0,"e":"Muy pequeño, y muchas veces un niño chico. Por eso las islas pequeñas al norte de Lanzarote son el Archipiélago Chinijo.","n":1},{"p":"En una pastelería canaria pides un queque. ¿Qué te dan?","o":["Un bizcocho","Un helado","Un café con leche","Un bocadillo"],"c":0,"e":"Un bizcocho. Viene directo del inglés 'cake', de los años en que las islas comerciaban con Inglaterra.","n":1},{"p":"¿Qué es un machango?","o":["Un mono","Un pájaro grande","Un perro sin dueño","Un muñeco de nieve"],"c":0,"e":"Un mono o macaco. Y de ahí, al que hace el payaso se le dice que hace machangadas.","n":1},{"p":"\"Se fue de belingo\". ¿Qué hizo?","o":["Se fue de juerga","Se fue a dormir","Se marchó enfadado","Se fue a trabajar"],"c":0,"e":"De fiesta. Al que no falta en ninguna se le llama belingueador, palabra que ya recogía el diccionario hace décadas.","n":1},{"p":"Si te llaman tolete, ¿qué te están diciendo?","o":["Que eres tonto","Que eres muy alto","Que llegas tarde","Que eres tacaño"],"c":0,"e":"Que eres bobo o un poco ridículo. No es el insulto más fuerte del repertorio canario, pero tampoco es un piropo.","n":1},{"p":"\"Tengo un jilorio que no veo\". ¿Qué le pasa?","o":["Tiene mucha hambre","Tiene mucho sueño","Tiene mucho frío","Tiene mucha prisa"],"c":0,"e":"Hambre, y de la buena. Es una de las palabras que llegaron a las islas desde la costa de África.","n":2},{"p":"En Canarias, ¿a quién se le llamaba choni?","o":["Al extranjero","Al que llega tarde","Al que presume","Al forastero de otra isla"],"c":0,"e":"Al extranjero, sobre todo al inglés, y con retintín. Sale del nombre Johnny, de los años del comercio con Inglaterra. En la península la palabra significa otra cosa completamente distinta.","n":2},{"p":"¿Qué es un mago en Canarias?","o":["Un campesino","Un curandero","Un pastor de cabras","Un pescador"],"c":0,"e":"El campesino. Nada de magia: por eso el traje tradicional de las romerías es el traje de mago.","n":2},{"p":"Te das un golpe y te sale un totufo. ¿Qué te ha salido?","o":["Un chichón","Un moratón","Un rasguño","Una ampolla"],"c":0,"e":"Un chichón, un bulto. También se dice tufo a secas.","n":2},{"p":"En La Palma, ¿qué son los cotubelos?","o":["Los nudillos de los dedos","Los tobillos","Los codos","Los talones"],"c":0,"e":"Los nudillos. Viene del portugués 'cotovelo', que allí es el codo. Y aquí está la trampa: el codo palmero se sigue llamando codo.","n":2},{"p":"El guirre es un ave canaria. ¿De qué tipo?","o":["Una carroñera","Un ave marina","Un ave de corral","Un pájaro cantor"],"c":0,"e":"Es el alimoche canario, una rapaz carroñera. Y la palabra es de las pocas que nos quedan de la lengua de los aborígenes.","n":2},{"p":"¿Qué es un guachimán?","o":["Un vigilante","Un pescador de caña","Un conductor de guagua","Un vendedor ambulante"],"c":0,"e":"El vigilante o guarda. Otro préstamo del inglés, esta vez de 'watchman', que se usó sobre todo en Tenerife.","n":2},{"p":"En una casa canaria antigua, ¿qué eran los teniques?","o":["Las tres piedras del fogón","Las vigas del techo","Los escalones de la entrada","Las tejas del tejado"],"c":0,"e":"Cada una de las tres piedras sobre las que se ponía el caldero al fuego. Es palabra antigua y de todas las islas, con variantes como chénique o chinique.","n":3},{"p":"El Archipiélago Chinijo, al norte de Lanzarote, se llama así por algo. ¿Por qué?","o":["Porque chinijo significa pequeño","Por un jefe aborigen llamado Chinijo","Porque allí nace el viento","Por una planta que solo crece allí"],"c":0,"e":"Porque lo forman islas pequeñas, y chinijo es justo eso: muy pequeño. La Graciosa, Alegranza, Montaña Clara y los roques.","n":3},{"p":"Las papas quineguas deben su nombre a algo inesperado. ¿A qué?","o":["A un rey de Inglaterra","A un barco que naufragó","A un pueblo de Gran Canaria","A un agricultor que las trajo"],"c":0,"e":"A Eduardo VII: la variedad inglesa 'King Edward' acabó en quineguas de tanto oírla mal. También se escribe chineguas.","n":3},{"p":"De estas cuatro palabras canarias, ¿cuál NO viene del inglés?","o":["Gaveta","Queque","Naife","Piche"],"c":0,"e":"Gaveta, que es palabra del castellano de siempre. Las otras tres son recuerdos del comercio con Inglaterra: queque de 'cake', naife de 'knife' y piche, el asfalto, de 'pitch'.","n":3},{"p":"\"Cho Juan\", \"cha María\". ¿Qué quieren decir ese cho y esa cha?","o":["Señor y señora","Primo y prima","Viejo y vieja","Padrino y madrina"],"c":0,"e":"Son tratamientos de respeto, el equivalente a don y doña de pueblo. Salen de tío y tía: la te se fue ablandando hasta quedarse en che.","n":3},{"p":"¿Qué expresa alguien que suelta un \"¡Ángela María!\"?","o":["Sorpresa o que cae en la cuenta de algo","Que tiene prisa","Que se despide","Que algo huele mal"],"c":0,"e":"Sorpresa, admiración, protesta o ese momento en que por fin lo entiendes. El diccionario la da por bastante extendida, pero con fronteras claras.","n":3},{"p":"En las romerías se repite mucho: \"de mago se va vestido, no disfrazado\". ¿Qué quiere decir?","o":["Que el traje tradicional no es un disfraz de carnaval","Que hay que ir con ropa de abrigo","Que no se puede ir con ropa de calle","Que el traje lo tiene que coser uno mismo"],"c":0,"e":"Que el traje de mago es ropa de campesino, no un disfraz. Los cabildos y ayuntamientos llevan años repitiéndolo para que no se confunda con el carnaval.","n":3}]};
 
 var RANGOS=[
  [100,"Esto es nivel maestro","Diez de diez. O eres de aquí de toda la vida o te has pateado el archipiélago entero."],
@@ -920,28 +997,152 @@ var RANGOS=[
  [40,"Más turista que isleño","Te suena todo, pero de lejos. Hay archipiélago de sobra ahí fuera esperándote."],
  [0,"Te queda Canarias entera por descubrir","Y eso, bien mirado, es la mejor noticia posible. Por algún sitio hay que empezar."]
 ];
-var NOMBRES={historia:"Historia de Canarias",terreno:"Territorio de Canarias",naturaleza:"Fauna y Flora de Canarias",gastro:"Comida Canaria"};
-var URL="https://aventurasencadapaso.com/test-canarias.html";
+var NOMBRES={historia:"Historia de Canarias",terreno:"Territorio de Canarias",naturaleza:"Fauna y Flora de Canarias",gastro:"Comida Canaria",palabras:"Palabras Canarias"};
+var URL="https://aventurasencadapaso.com/test-canarias.html"; var URL_OBJ=window.URL||window.webkitURL;
 var ronda=[],idx=0,aciertos=0,modo="",fallos=[];
 
 function $(id){return document.getElementById(id);}
 function baraja(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
 
-function empieza(m){
-  modo=m; ronda=baraja(BANCO[m]).slice(0,Math.min(10,BANCO[m].length)); idx=0; aciertos=0; fallos=[];
+function empieza(m,nv){
+  modo=m; nivel=nv;
+  var pozo=delNivel(m,nv);
+  ronda=baraja(pozo).slice(0,Math.min(POR_RONDA,pozo.length));
+  idx=0; aciertos=0; fallos=[];
   $("tc-modos").classList.add("tc-oculto");
+  $("tc-niveles").classList.add("tc-oculto");
   $("tc-fin").classList.add("tc-oculto");
   $("tc-juego").classList.remove("tc-oculto");
   pinta();
   $("tc-juego").scrollIntoView({behavior:"smooth",block:"start"});
 }
 
+/* ---- Abreviaturas explicables -------------------------------------------
+   Las preguntas se guardan en texto plano (se pintan con textContent, sin
+   HTML) y es AQUI donde se marcan las siglas del glosario. Para anadir una
+   abreviatura nueva basta con meterla en ABREV: no hay que tocar ninguna
+   pregunta. Lista cerrada a proposito: con un patron generico de mayusculas
+   acabaria poniendole una interrogacion a "Enrique IV" o al "siglo XIX".
+   NUNCA se marcan las opciones de respuesta: pulsar la interrogacion
+   contaria como responder. Si una sigla hace falta para elegir, va en el
+   enunciado.                                                             */
+var ABREV={
+  "DOP":{t:"Denominación de Origen Protegida",
+         d:"Sello de calidad de la Unión Europea. Es el más exigente: todas las fases (producir, transformar y elaborar) tienen que hacerse en la zona, y la calidad del producto tiene que deberse a ese sitio en concreto."},
+  "IGP":{t:"Indicación Geográfica Protegida",
+         d:"Sello de calidad de la Unión Europea, un punto menos estricto que la DOP: basta con que al menos una de las fases de producción se haga en la zona."},
+  "UNESCO":{t:"Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura",
+         d:"El organismo de la ONU que, entre otras cosas, declara los Patrimonios de la Humanidad."}
+};
+
+var POP=null, POPDE=null;
+
+function cierraPop(){
+  if(POP && POP.parentNode) POP.parentNode.removeChild(POP);
+  POP=null;
+  if(POPDE){ POPDE.setAttribute("aria-expanded","false"); POPDE=null; }
+}
+
+function colocaPop(btn,d){
+  var r=btn.getBoundingClientRect(), m=10;
+  var w=d.offsetWidth, h=d.offsetHeight;
+  // Horizontal: centrada en la palabra, sin salirse de la pantalla.
+  var x=r.left+r.width/2-w/2;
+  if(x<m) x=m;
+  if(x+w>window.innerWidth-m) x=window.innerWidth-m-w;
+  // Vertical: debajo del BLOQUE entero, no de la palabra. Si se coloca justo
+  // debajo de la palabra, tapa el resto del enunciado que estas leyendo.
+  // Puede tapar las opciones, pero esas todavia no las vas a pulsar.
+  var bloque=btn.parentNode;
+  while(bloque && bloque.id!=="tc-preg" && bloque.id!=="tc-texto") bloque=bloque.parentNode;
+  var ref=bloque?bloque.getBoundingClientRect():r;
+  var y=ref.bottom+9;
+  if(y+h>window.innerHeight-m) y=ref.top-h-9;         // si no cabe, encima del bloque
+  if(y<m) y=m;
+  if(y+h>window.innerHeight-m) y=window.innerHeight-m-h;  // bloque mas alto que la pantalla
+  if(y<m) y=m;
+  d.style.left=Math.round(x)+"px";
+  d.style.top=Math.round(y)+"px";
+}
+
+function abrePop(btn,k){
+  if(POPDE===btn){ cierraPop(); return; }   // segundo toque: cierra
+  cierraPop();
+  var a=ABREV[k]; if(!a) return;
+  var d=document.createElement("div");
+  d.className="tc-pop";
+  d.setAttribute("role","dialog");
+  d.setAttribute("aria-label",k);
+  var t=document.createElement("strong"); t.className="tc-pop__t"; t.textContent=a.t; d.appendChild(t);
+  var pp=document.createElement("p"); pp.className="tc-pop__d"; pp.textContent=a.d; d.appendChild(pp);
+  var x=document.createElement("button");
+  x.type="button"; x.className="tc-pop__x"; x.setAttribute("aria-label","Cerrar");
+  x.innerHTML="&times;";
+  x.addEventListener("click",function(e){ e.stopPropagation(); cierraPop(); });
+  d.appendChild(x);
+  d.addEventListener("click",function(e){ e.stopPropagation(); });
+  document.body.appendChild(d);
+  POP=d; POPDE=btn; btn.setAttribute("aria-expanded","true");
+  colocaPop(btn,d);
+}
+
+function botonAbrev(k){
+  var b=document.createElement("button");
+  b.type="button"; b.className="tc-abr";
+  b.setAttribute("aria-label","Qué significa "+k);
+  b.setAttribute("aria-expanded","false");
+  b.appendChild(document.createTextNode(k));
+  var i=document.createElement("span");
+  i.className="tc-abr__i"; i.textContent="?"; i.setAttribute("aria-hidden","true");
+  b.appendChild(i);
+  b.addEventListener("click",function(e){ e.stopPropagation(); abrePop(b,k); });
+  return b;
+}
+
+function marcaAbrev(cont){
+  if(!cont) return;
+  var claves=[]; for(var k in ABREV){ if(ABREV.hasOwnProperty(k)) claves.push(k); }
+  if(!claves.length) return;
+  claves.sort(function(a,b){ return b.length-a.length; });  // las largas primero
+  var patron=new RegExp("(^|[^0-9A-Za-z\u00c0-\u024f])("+claves.join("|")+")(?![0-9A-Za-z\u00c0-\u024f])","g");
+  // Recorro primero y modifico despues: tocar el arbol mientras se recorre lo rompe.
+  var nodos=[], w=document.createTreeWalker(cont,NodeFilter.SHOW_TEXT,null,false), n;
+  while((n=w.nextNode())) nodos.push(n);
+  var vistas={};
+  nodos.forEach(function(nodo){
+    var s=nodo.nodeValue;
+    if(!s || s.indexOf(" ")<0 && s.length<2) { /* sigue igual */ }
+    var re=new RegExp(patron.source,"g"), m, trozos=[], ult=0, hay=false;
+    while((m=re.exec(s))!==null){
+      var k=m[2];
+      if(vistas[k]) continue;        // solo la primera aparicion de cada sigla
+      vistas[k]=true; hay=true;
+      var ini=m.index+m[1].length;
+      if(ini>ult) trozos.push(document.createTextNode(s.slice(ult,ini)));
+      trozos.push(botonAbrev(k));
+      ult=ini+k.length;
+    }
+    if(!hay) return;
+    if(ult<s.length) trozos.push(document.createTextNode(s.slice(ult)));
+    var frag=document.createDocumentFragment();
+    trozos.forEach(function(t){ frag.appendChild(t); });
+    nodo.parentNode.replaceChild(frag,nodo);
+  });
+}
+
+document.addEventListener("click",cierraPop);
+document.addEventListener("keydown",function(e){ if(e.key==="Escape"||e.keyCode===27) cierraPop(); });
+window.addEventListener("resize",cierraPop);
+window.addEventListener("scroll",cierraPop,true);  // true: tambien el scroll de .tc-expl
+
 function pinta(){
   var q=ronda[idx];
   $("tc-cuenta").textContent=(idx+1)+" / "+ronda.length;
   $("tc-acierto").textContent=aciertos+(aciertos===1?" acierto":" aciertos");
   $("tc-barra").style.width=Math.round(idx/ronda.length*100)+"%";
+  cierraPop();
   $("tc-preg").textContent=q.p;
+  marcaAbrev($("tc-preg"));
   $("tc-expl").classList.remove("ver");
   $("tc-sig").classList.add("tc-oculto");
   var cont=$("tc-ops"); cont.innerHTML="";
@@ -968,6 +1169,7 @@ function responde(elegida,boton){
   v.textContent=bien?"Correcto":"No era esa";
   v.className="tc-expl__v"+(bien?"":" no");
   var t=$("tc-texto"); t.textContent=q.e;
+  marcaAbrev(t);
   if(q.f){
     t.appendChild(document.createTextNode(" "));
     var a=document.createElement("a");
@@ -996,32 +1198,321 @@ function siguiente(){
   else { termina(); }
 }
 
-var ICONOS={historia:["fas fa-landmark","#ffc107"],terreno:["fas fa-mountain-sun","#00bcd4"],naturaleza:["fas fa-leaf","#1cff6b"],gastro:["fas fa-utensils","#ff6f00"]};
-var CORTOS={historia:"Historia y cultura",terreno:"Territorio",naturaleza:"Fauna y flora",gastro:"Comida y bebida"};
-var HECHOS={};
+var ICONOS={historia:["fas fa-landmark","#ffc107"],terreno:["fas fa-mountain-sun","#00bcd4"],naturaleza:["fas fa-leaf","#1cff6b"],gastro:["fas fa-utensils","#ff6f00"],palabras:["fas fa-comments","#b06cff"]};
+var CORTOS={historia:"Historia y cultura",terreno:"Territorio",naturaleza:"Fauna y flora",gastro:"Comida y bebida",palabras:"Palabras y dichos"};
+var TEMAS=["historia","terreno","naturaleza","gastro","palabras"];
+var NIVELES=[
+  {n:1,t:"Fácil",   d:"Para ir calentando.",            c:"#1cff6b"},
+  {n:2,t:"Medio",   d:"Hay que haber vivido un poco.",  c:"#ffd34d"},
+  {n:3,t:"Difícil", d:"De nota. Aquí se separa el grano.", c:"#ff7a59"}
+];
+var POR_RONDA=8;
+function delNivel(m,n){ return BANCO[m].filter(function(q){ return q.n===n; }); }
+var nivel=1;
+var CLAVE_TEST="aventuras-test";
+/* Guardamos solo que temas ha hecho la persona y que nota saco. Nada mas:
+   ni fechas, ni identificadores, ni nada que salga del movil. Es lo mismo
+   que ya hace la web con el idioma y el tema claro/oscuro. */
+var HECHOS=(function(){
+  try{
+    var v=localStorage.getItem(CLAVE_TEST);
+    var o=v?JSON.parse(v):{};
+    /* Antes se guardaba por tema ("gastro"). Ahora por tema y nivel
+       ("gastro|2"), porque un tema son tres partidas distintas. Lo viejo
+       se descarta: inventarle un nivel a una partida que no lo tenia seria
+       mentirle a la persona sobre lo que ha hecho. */
+    var limpio={};
+    for(var k in o){ if(o.hasOwnProperty(k) && k.indexOf("|")>0) limpio[k]=o[k]; }
+    return limpio;
+  }catch(e){ return {}; }
+})();
+function clave(m,n){ return m+"|"+n; }
+function guardaHechos(){
+  try{ localStorage.setItem(CLAVE_TEST, JSON.stringify(HECHOS)); }catch(e){}
+}
+function olvidaHechos(){
+  HECHOS={};
+  try{ localStorage.removeItem(CLAVE_TEST); }catch(e){}
+  pintaModos();
+}
+
+/* Marca en la pantalla inicial los temas ya hechos y lo que llevas. */
+function pintaModos(){
+  var hechos=0, total=TEMAS.length*NIVELES.length;
+  TEMAS.forEach(function(m){
+    var b=document.querySelector('.tc-modo[data-modo="'+m+'"]');
+    if(!b) return;
+    var vieja=b.querySelector(".tc-modo__hecho");
+    if(vieja) vieja.remove();
+    b.classList.remove("tc-modo--hecho");
+    var n=0;
+    NIVELES.forEach(function(L){ if(HECHOS[clave(m,L.n)]) n++; });
+    hechos+=n;
+    if(n){
+      if(n===NIVELES.length) b.classList.add("tc-modo--hecho");
+      var e=document.createElement("span");
+      e.className="tc-modo__hecho";
+      e.textContent = n===NIVELES.length ? "Los tres niveles hechos" : ("Hecho "+n+" de "+NIVELES.length+" niveles");
+      b.appendChild(e);
+    }
+  });
+  var av=$("tc-avance");
+  if(av){
+    if(hechos===0){ av.classList.add("tc-oculto"); }
+    else{
+      av.classList.remove("tc-oculto");
+      var faltan=total-hechos;
+      av.innerHTML = (faltan===0
+        ? '<strong>Los has hecho los quince.</strong> Puedes repetir el que quieras: las preguntas salen en otro orden.'
+        : '<strong>Llevas '+hechos+' de '+total+'.</strong> Te '+(faltan===1?'falta uno':'faltan '+faltan)+'.')
+        + ' <button type="button" id="tc-olvidar">Empezar de cero</button>';
+      $("tc-olvidar").onclick=olvidaHechos;
+    }
+  }
+}
+
+function nombreNivel(){
+  for(var i=0;i<NIVELES.length;i++){ if(NIVELES[i].n===nivel) return NIVELES[i].t; }
+  return "";
+}
+
+function alMenu(){
+  cierraPop();
+  $("tc-fin").classList.add("tc-oculto");
+  $("tc-juego").classList.add("tc-oculto");
+  $("tc-niveles").classList.add("tc-oculto");
+  $("tc-modos").classList.remove("tc-oculto");
+  pintaModos();
+  $("tc-modos").scrollIntoView({behavior:"smooth",block:"start"});
+}
+
+function abreNiveles(m){
+  modo=m;
+  $("tc-modos").classList.add("tc-oculto");
+  $("tc-juego").classList.add("tc-oculto");
+  $("tc-fin").classList.add("tc-oculto");
+  $("tc-niveles").classList.remove("tc-oculto");
+  $("tc-niv-t").textContent=NOMBRES[m];
+  pintaNiveles();
+  $("tc-niveles").scrollIntoView({behavior:"smooth",block:"start"});
+}
+
+function pintaNiveles(){
+  var cont=$("tc-nivs"); cont.innerHTML="";
+  NIVELES.forEach(function(L){
+    var hay=delNivel(modo,L.n).length;
+    var hecho=HECHOS[clave(modo,L.n)];
+    var b=document.createElement("button");
+    b.type="button";
+    b.className="tc-niv"+(hecho?" tc-niv--hecho":"")+(hay?"":" tc-niv--vacio");
+    b.style.setProperty("--niv", L.c);
+    if(!hay){ b.disabled=true; }
+
+    var t=document.createElement("span"); t.className="tc-niv__n";
+    t.textContent=L.t; t.style.color=L.c; b.appendChild(t);
+
+    var d=document.createElement("span"); d.className="tc-niv__x";
+    d.textContent=L.d; b.appendChild(d);
+
+    var q=document.createElement("span"); q.className="tc-niv__q";
+    if(!hay){ q.textContent="Todavía sin preguntas"; }
+    else if(hay<POR_RONDA){ q.textContent=hay+(hay===1?" pregunta por ahora":" preguntas por ahora"); }
+    else { q.textContent=POR_RONDA+" preguntas de "+hay; }
+    b.appendChild(q);
+
+    if(hecho){
+      var h=document.createElement("span"); h.className="tc-niv__h";
+      h.textContent="Ya lo hiciste: "+hecho; b.appendChild(h);
+    }
+    b.addEventListener("click",function(){ empieza(modo,L.n); });
+    cont.appendChild(b);
+  });
+}
 
 function pintaOtros(){
   var grid=$("tc-otros-grid"); grid.innerHTML="";
-  var pendientes=0, orden=["historia","terreno","naturaleza","gastro"];
-  orden.forEach(function(m){
+  var pendientes=0;
+  TEMAS.forEach(function(m){
     if(m===modo) return;
-    var hecho=HECHOS[m];
-    if(!hecho) pendientes++;
+    var n=0;
+    NIVELES.forEach(function(L){ if(HECHOS[clave(m,L.n)]) n++; });
+    if(n<NIVELES.length) pendientes++;
     var b=document.createElement("button");
     b.type="button";
-    b.className="tc-otro"+(hecho?" tc-otro--hecho":"");
+    b.className="tc-otro"+(n===NIVELES.length?" tc-otro--hecho":"");
     var i=document.createElement("i");
     i.className=ICONOS[m][0]; i.style.color=ICONOS[m][1]; i.setAttribute("aria-hidden","true");
     b.appendChild(i);
     var caja=document.createElement("span");
     caja.appendChild(document.createTextNode(CORTOS[m]));
-    var n=document.createElement("span"); n.className="tc-otro__n";
-    n.textContent = hecho ? ("Ya lo hiciste: "+hecho) : "Sin hacer";
-    caja.appendChild(n); b.appendChild(caja);
-    b.addEventListener("click",function(){ empieza(m); });
+    var e=document.createElement("span"); e.className="tc-otro__n";
+    e.textContent = n ? (n+" de "+NIVELES.length+" niveles") : "Sin hacer";
+    caja.appendChild(e); b.appendChild(caja);
+    b.addEventListener("click",function(){ abreNiveles(m); });
     grid.appendChild(b);
   });
   $("tc-otros-t").textContent = pendientes ? (pendientes===1?"Te falta este":"Te faltan estos") : "Repite el que quieras";
+}
+
+/* ── Tarjeta de resultado para redes ───────────────────────────────────── */
+var FORMATO="916";
+
+function corta(ctx,txt,ancho){
+  var pal=txt.split(" "), li=[], ln="";
+  for(var i=0;i<pal.length;i++){
+    var p=ln?ln+" "+pal[i]:pal[i];
+    if(ctx.measureText(p).width>ancho && ln){ li.push(ln); ln=pal[i]; }
+    else ln=p;
+  }
+  if(ln) li.push(ln);
+  return li;
+}
+
+function dibujaTarjeta(){
+  var W = FORMATO==="916" ? 1080 : 1080;
+  var H = FORMATO==="916" ? 1920 : 1080;
+  var c = document.createElement("canvas");
+  c.width=W; c.height=H;
+  var x = c.getContext("2d");
+
+  // fondo
+  var g = x.createLinearGradient(0,0,0,H);
+  g.addColorStop(0,"#02070f"); g.addColorStop(.55,"#071325"); g.addColorStop(1,"#02070f");
+  x.fillStyle=g; x.fillRect(0,0,W,H);
+
+  // curvas de nivel de fondo
+  x.save(); x.globalAlpha=.10; x.strokeStyle="#1cff6b"; x.lineWidth=2;
+  for(var k=0;k<9;k++){
+    x.beginPath();
+    var base=H*(FORMATO==="916"?0.74:0.66)+k*34;
+    for(var px=0;px<=W;px+=12){
+      var y=base+Math.sin(px/190+k*0.6)*(34+k*4)+Math.sin(px/70+k)*7;
+      px===0?x.moveTo(px,y):x.lineTo(px,y);
+    }
+    x.stroke();
+  }
+  x.restore();
+
+  var cx=W/2;
+  var top = FORMATO==="916" ? 330 : 120;
+
+  // marca
+  x.textAlign="center"; x.fillStyle="#1cff6b";
+  x.font='700 30px Orbitron, Arial, sans-serif';
+  x.fillText("AVENTURAS EN CADA PASO", cx, top);
+
+  x.fillStyle="#6b7687";
+  x.font='400 30px Roboto, Arial, sans-serif';
+  x.fillText("¿Cuánto sabes de Canarias?", cx, top+52);
+
+  // tema
+  var tema=((NOMBRES[modo]||"")+" \u00b7 "+nombreNivel()).toUpperCase();
+  x.font='700 24px Orbitron, Arial, sans-serif';
+  var tw=x.measureText(tema).width;
+  var ty=top+(FORMATO==="916"?140:118);
+  x.fillStyle="rgba(28,255,107,.10)";
+  x.strokeStyle="rgba(28,255,107,.45)"; x.lineWidth=2;
+  var rx=cx-tw/2-28, rw=tw+56, rh=56;
+  if(x.roundRect){ x.beginPath(); x.roundRect(rx,ty-38,rw,rh,28); x.fill(); x.stroke(); }
+  else { x.fillRect(rx,ty-38,rw,rh); x.strokeRect(rx,ty-38,rw,rh); }
+  x.fillStyle="#1cff6b"; x.fillText(tema,cx,ty);
+
+  // nota grande
+  var ny = top + (FORMATO==="916" ? 480 : 360);
+  x.fillStyle="#1cff6b";
+  x.font='900 '+(FORMATO==="916"?240:190)+'px Orbitron, Arial, sans-serif';
+  x.fillText(aciertos+"/"+ronda.length, cx, ny);
+
+  // rango
+  var pc=Math.round(aciertos/ronda.length*100);
+  var r=RANGOS.filter(function(z){return pc>=z[0];})[0];
+  x.fillStyle="#e8eaf0";
+  x.font='700 '+(FORMATO==="916"?60:50)+'px Orbitron, Arial, sans-serif';
+  var ly=ny+(FORMATO==="916"?110:84);
+  corta(x,r[1],W-150).forEach(function(l,i){ x.fillText(l,cx,ly+i*(FORMATO==="916"?70:58)); });
+
+  // mensaje
+  if(FORMATO==="916"){
+    x.fillStyle="#8a8fa0"; x.font='400 38px Roboto, Arial, sans-serif';
+    var my=ly+170;
+    corta(x,r[2],W-220).slice(0,4).forEach(function(l,i){ x.fillText(l,cx,my+i*54); });
+  }
+
+  // gancho, solo en formato historia: llena el hueco y pide la accion
+  if(FORMATO==="916"){
+    x.fillStyle="#e8eaf0";
+    x.font='900 72px Orbitron, Arial, sans-serif';
+    x.fillText("\u00bfTe atreves?", cx, H-430);
+    x.fillStyle="#8a8fa0";
+    x.font='400 34px Roboto, Arial, sans-serif';
+    x.fillText(ronda.length+" preguntas. Menos de dos minutos.", cx, H-370);
+  }
+
+  // pie
+  x.fillStyle="#1cff6b";
+  x.font='700 '+(FORMATO==="916"?34:30)+'px Orbitron, Arial, sans-serif';
+  x.fillText("aventurasencadapaso.com", cx, H-(FORMATO==="916"?170:90));
+  x.fillStyle="#6b7687";
+  x.font='400 '+(FORMATO==="916"?30:26)+'px Roboto, Arial, sans-serif';
+  x.fillText("Haz el test y mide lo tuyo", cx, H-(FORMATO==="916"?118:52));
+
+  return c;
+}
+
+function tarjetaBlob(cb){
+  var c=dibujaTarjeta();
+  if(c.toBlob) c.toBlob(function(b){ cb(b,c); }, "image/png");
+  else cb(null,c);
+}
+
+function pintaTarjeta(){
+  var hacer=function(){
+    var c=dibujaTarjeta();
+    try{ $("tc-prev").src=c.toDataURL("image/png"); }catch(e){}
+  };
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(hacer, hacer);
+  else hacer();
+}
+
+function nombreArchivo(){
+  return "canarias-"+modo+"-"+nombreNivel().toLowerCase().replace(/[^a-z]/g,"")+"-"+aciertos+"de"+ronda.length+(FORMATO==="916"?"-9x16":"-1x1")+".png";
+}
+
+function montaTarjeta(){
+  pintaTarjeta();
+  var nota=$("tc-img-nota");
+
+  $("tc-f916").onclick=function(){ FORMATO="916";
+    this.setAttribute("aria-pressed","true"); $("tc-f11").setAttribute("aria-pressed","false"); pintaTarjeta(); };
+  $("tc-f11").onclick=function(){ FORMATO="11";
+    this.setAttribute("aria-pressed","true"); $("tc-f916").setAttribute("aria-pressed","false"); pintaTarjeta(); };
+
+  $("tc-descargar").onclick=function(){
+    tarjetaBlob(function(b,c){
+      var a=document.createElement("a");
+      a.download=nombreArchivo();
+      if(b){ var u=URL_OBJ.createObjectURL(b); a.href=u; a.click();
+             setTimeout(function(){ URL_OBJ.revokeObjectURL(u); },4000); }
+      else { a.href=c.toDataURL("image/png"); a.click(); }
+    });
+  };
+
+  $("tc-compartir").onclick=function(){
+    var texto="He sacado "+aciertos+"/"+ronda.length+" en el test de "+NOMBRES[modo]+" de Aventuras en Cada Paso. ¿Te atreves?";
+    tarjetaBlob(function(b){
+      if(b && navigator.canShare){
+        var fich=new File([b],nombreArchivo(),{type:"image/png"});
+        if(navigator.canShare({files:[fich]})){
+          navigator.share({files:[fich],text:texto+" "+URL}).catch(function(){});
+          return;
+        }
+      }
+      // Sin compartir nativo (casi todo el escritorio): descargamos y avisamos.
+      $("tc-descargar").click();
+      nota.textContent="Tu navegador no deja compartir la imagen directamente, así que te la hemos descargado. Súbela tú a la historia.";
+      nota.style.color="#1cff6b";
+    });
+  };
 }
 
 function termina(){
@@ -1033,7 +1524,7 @@ function termina(){
   var r=RANGOS.filter(function(x){return pc>=x[0];})[0];
   $("tc-rango").textContent=r[1];
   $("tc-mensaje").textContent=r[2];
-  var texto="He sacado "+aciertos+"/"+ronda.length+" en el test de "+NOMBRES[modo]+" de Aventuras en Cada Paso. \u00bfTe atreves?";
+  var texto="He sacado "+aciertos+"/"+ronda.length+" en el test de "+NOMBRES[modo]+" ("+nombreNivel()+") de Aventuras en Cada Paso. \u00bfTe atreves?";
   $("tc-wa").href="https://wa.me/?text="+encodeURIComponent(texto+" "+URL);
   $("tc-fb").href="https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(URL);
   $("tc-tw").href="https://twitter.com/intent/tweet?text="+encodeURIComponent(texto)+"&url="+encodeURIComponent(URL);
@@ -1043,7 +1534,9 @@ function termina(){
       navigator.clipboard.writeText(t).then(avisa,avisa);
     } else { avisa(); }
   };
-  HECHOS[modo]=aciertos+"/"+ronda.length;
+  montaTarjeta();
+  HECHOS[clave(modo,nivel)]=aciertos+"/"+ronda.length;
+  guardaHechos();
   pintaOtros();
   var lista=$("tc-repaso-lista"); lista.innerHTML="";
   if(fallos.length){
@@ -1074,14 +1567,12 @@ function avisa(){
 document.addEventListener("DOMContentLoaded",function(){
   var ms=document.querySelectorAll("#tc-modos .tc-modo");
   for(var i=0;i<ms.length;i++){
-    (function(b){b.addEventListener("click",function(){empieza(b.getAttribute("data-modo"));});})(ms[i]);
+    (function(b){b.addEventListener("click",function(){abreNiveles(b.getAttribute("data-modo"));});})(ms[i]);
   }
+  pintaModos();
   $("tc-sig").addEventListener("click",siguiente);
-  $("tc-otra").addEventListener("click",function(){
-    $("tc-fin").classList.add("tc-oculto");
-    $("tc-modos").classList.remove("tc-oculto");
-    $("tc-modos").scrollIntoView({behavior:"smooth",block:"center"});
-  });
+  $("tc-otra").addEventListener("click",function(){ alMenu(); });
+  $("tc-volver").addEventListener("click",function(){ alMenu(); });
 });
 })();
 </script>
