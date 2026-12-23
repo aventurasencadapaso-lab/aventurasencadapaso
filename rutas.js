@@ -1579,7 +1579,7 @@ var RUTAS = [
     duracion: "Varios días", distancia: 112.8,
     descripcion: "Gran ruta que rodea toda la isla por la costa norte. Acantilados, barrancos y pueblos remotos. Uno de los caminos más épicos de Canarias.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/san-sebastian-de-la-gomera",
-    altmax: 1045, altmin: 3, amb: ["verde", "pueblo", "barranco", "costa"],
+    altmax: 1045, altmin: 3, subida: 6756, bajada: 6758, amb: ["verde", "pueblo", "barranco", "costa"],
     lat: 28.09223, lng: -17.11185
   },
   {
@@ -1732,7 +1732,7 @@ var RUTAS = [
     duracion: "4-8 horas", distancia: 6.5,
     descripcion: "Ruta desde Agulo por senderos entre plataneras y dragos hasta miradores con vistas al Teide. El pueblo más fotogénico de La Gomera con arquitectura única.",
     enlace: "https://es.wikiloc.com/rutas/senderismo/espana/canarias/agulo",
-    altmax: 688, altmin: 184, amb: ["verde", "pueblo", "mirador"],
+    altmax: 688, altmin: 184, subida: 563, bajada: 555, amb: ["verde", "pueblo", "mirador"],
     lat: 28.18670, lng: -17.19611
   },
 
@@ -2531,7 +2531,7 @@ var RUTAS = [
     isla: "Tenerife", tipo: "Ciclismo", dificultad: "Extrema",
     duracion: "Más de 4h", distancia: 106.1,
     descripcion: "El gran clásico del ciclismo de carretera en Canarias, usado por equipos profesionales en pretemporada invernal. Ascenso desde el nivel del mar hasta el Parque Nacional del Teide.",
-    altmax: 2240, altmin: 31, amb: ["barranco", "costa"],
+    altmax: 2240, altmin: 31, subida: 2645, bajada: 2652, amb: ["barranco", "costa"],
     lat: 28.07954, lng: -16.73127
   },
   {
